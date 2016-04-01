@@ -1,5 +1,3 @@
-h1. Linux installation
-
 The installation below will be based on Debian/Ubuntu Linux distribution and will assume Apache is your web server and MySQL is your database.
 For simplicity let's assume that your initial vhost document root is */var/www/vhosts/concerto*.
 
