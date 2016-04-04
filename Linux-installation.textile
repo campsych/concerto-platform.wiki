@@ -51,5 +51,6 @@ h2. Installation steps:
 *php /var/www/vhosts/concerto/app/check.php*
 # Final Concerto setup:
 *cd /var/www/vhosts/concerto*
-*php app/console concerto:setup*
+*php app/console concerto:setup --starter-content*
+(--starter-content option is not required, add it only if you want to import Concerto starter content)
 *php app/console concerto:r:cache*
