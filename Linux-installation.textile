@@ -8,11 +8,13 @@ h3. Requirements:
 ** ctype needs to be enabled
 ** POSIX needs to be enabled
 ** php.ini needs to have the date.timezone setting
-* *MySQL v5.0+*
-* *R v3.0+*
+* *MySQL v5+*
+* *R v3+*
 ** rjson package
 ** RMySQL package (will require *libmysqlclient-dev* apt package)
 ** session package
+* *Apache v2+*
+** mod rewrite
 
 h3. Installation steps:
 
