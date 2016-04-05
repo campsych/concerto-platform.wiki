@@ -1,7 +1,7 @@
 The installation below will be based on Debian/Ubuntu Linux distribution and will assume Apache is your web server and MySQL is your database.
 For simplicity let's assume that your initial vhost document root is */var/www/vhosts/concerto*.
 
-h2. Requirements:
+h3. Requirements:
 
 * *PHP v5.4+*
 ** JSON needs to be enabled
@@ -14,7 +14,7 @@ h2. Requirements:
 ** RMySQL package (will require *libmysqlclient-dev* apt package)
 ** session package
 
-h2. Installation steps:
+h3. Installation steps:
 
 # Extract Concerto Platform source files into your vhost root directory
 # Set up your vhost
@@ -22,35 +22,35 @@ h2. Installation steps:
 ** make sure that your Directory directive contains *AllowOverride All*
 # Edit configuration files:
 ** copy config files:
-*cp /var/www/vhosts/concerto/app/config/parameters.yml.dist /var/www/vhosts/concerto/app/config/parameters.yml*
-*cp /var/www/vhosts/concerto/app/config/parameters_nodes.yml.dist /var/www/vhosts/concerto/app/config/parameters_nodes.yml*
-*cp /var/www/vhosts/concerto/app/config/parameters_test_runner.yml.dist /var/www/vhosts/concerto/app/config/parameters_test_runner.yml*
-*cp /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist*
+<notextile><pre>cp /var/www/vhosts/concerto/app/config/parameters.yml.dist /var/www/vhosts/concerto/app/config/parameters.yml
+cp /var/www/vhosts/concerto/app/config/parameters_nodes.yml.dist /var/www/vhosts/concerto/app/config/parameters_nodes.yml
+cp /var/www/vhosts/concerto/app/config/parameters_test_runner.yml.dist /var/www/vhosts/concerto/app/config/parameters_test_runner.yml
+cp /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist</pre></notextile>
 ** edit newly created files above
 # Install PHP dependencies
 ** install composer: 
-*curl -s http://getcomposer.org/installer | php*
+<notextile><pre>curl -s http://getcomposer.org/installer | php</pre></notextile>
 ** install PHP dependencies
-*php -dmemory_limit=1G composer.phar install --prefer-source --no-interaction*
+<notextile><pre>php -dmemory_limit=1G composer.phar install --prefer-source --no-interaction</pre></notextile>
 # Install js dependencies
 ** install npm
-*apt-get install npm*
+<notextile><pre>apt-get install npm</pre></notextile>
 ** install bower
-*npm install -g bower*
-*ln -s /usr/bin/nodejs /usr/bin/node*
+<notextile><pre>npm install -g bower
+ln -s /usr/bin/nodejs /usr/bin/node</pre></notextile>
 ** install js dependencies
-*cd /var/www/vhosts/concerto/src/Concerto/PanelBundle/Resources/public/angularjs*
-*bower install*
-*cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/public/angularjs*
-*bower install*
+<notextile><pre>cd /var/www/vhosts/concerto/src/Concerto/PanelBundle/Resources/public/angularjs
+bower install
+cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/public/angularjs
+bower install</pre></notextile>
 # Install Concerto R package
-*R CMD build /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5*
-*R CMD INSTALL /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5*
+<notextile><pre>R CMD build /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5
+R CMD INSTALL /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5</pre></notextile>
 # Check Symfony requirements (PHP framework)
 ** run check script and perform any recommended actions
-*php /var/www/vhosts/concerto/app/check.php*
+<notextile><pre>php /var/www/vhosts/concerto/app/check.php</pre></notextile>
 # Final Concerto setup:
-*cd /var/www/vhosts/concerto*
-*php app/console concerto:setup --starter-content*
-(--starter-content option is not required, add it only if you want to import Concerto starter content)
-*php app/console concerto:r:cache*
+<notextile><pre>cd /var/www/vhosts/concerto
+php app/console concerto:setup --starter-content
+php app/console concerto:r:cache</pre></notextile>
+(*<notextile>--starter-content</notextile>* option is not required, add it only if you want to import Concerto starter content)
