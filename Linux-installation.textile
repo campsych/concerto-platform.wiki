@@ -18,7 +18,12 @@ h3. Requirements:
 
 h3. Installation steps:
 
-# Extract Concerto Platform source files into your vhost root directory
+# Copy Concerto Platform source files into your vhost root directory either by:
+** Downloading ziped Concerto Platform source package and extracting it
+** or cloning git repository:
+<notextile><pre>git clone https://github.com/campsych/concerto-platform.git</pre></notextile>
+You need to have *git* installed to be able to do it, you can install it with:
+<notextile><pre>apt-get install git</pre></notextile>
 # Set up your vhost
 ** change your vhost document root to: */var/www/vhosts/concerto/web*
 ** make sure that your Directory directive contains *AllowOverride All*
