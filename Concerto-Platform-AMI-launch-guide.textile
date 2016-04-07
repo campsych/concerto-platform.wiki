@@ -66,7 +66,7 @@ h3. Connect with the instance through SSH (Optional)
 ** In *Host Name (or IP address)* field paste copied *Public IP*
 ** Press *Open* button
 ** Most probably, at this point you will get PuTTY security alert that the server's host key is not cached in registry. You can press *Yes* button, which means you trust this host.
-** You will be prompted with *login as:* message. Type
+** When prompted for login, type:
 <notextile><pre>ubuntu</pre></notextile>
 
 h3. Concerto Setup (Optional)
