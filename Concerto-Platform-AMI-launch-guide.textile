@@ -39,7 +39,7 @@ h3. Launch Instance
 ** Your browser should automatically start to download *pem* file with the name you entered
 ** Press *Launch Instances* button when done
 
-h3. Create your Private Key
+h3. Create your Private Key (Optional)
 
 # Download *PuTTY*, *PuTTYgen* and *Pageant* from: "http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html":http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
 # Run *PuTTYgen* application
@@ -54,7 +54,7 @@ h3. Create your Private Key
 ** Press *Add key*
 ** Select you recently created *ppk* file
 
-h3. Connect with the instance through SSH
+h3. Connect with the instance through SSH (Optional)
 
 # We need to know the IP of the instance we want to connect with. You can find it by:
 ** Signing in to your *Amazon Web Services Console* at: "https://aws.amazon.com/":https://aws.amazon.com/
@@ -66,3 +66,22 @@ h3. Connect with the instance through SSH
 ** In *Host Name (or IP address)* field paste copied *Public IP*
 ** Press *Open* button
 ** Most probably, at this point you will get PuTTY security alert that the server's host key is not cached in registry. You can press *Yes* button, which means you trust this host.
+** You will be prompted with *login as:* message. Type
+<notextile><pre>ubuntu</pre></notextile>
+
+Congratulations! You're now successfully connected with your instance.
+
+h3. Concerto Setup (Optional)
+
+# Update Concerto to latest version
+<notextile><pre>cd /var/www/html
+sudo sh update.sh</pre></notextile>
+# Import starter content
+<notextile><pre>php /var/www/html/concerto-platform/app/console concerto:content:import</pre></notextile>
+
+h3. Launch Concerto Platform Panel
+
+# You can log in to your Concerto Platform Panel by using your *Public IP* (see _Connect with the instance through SSH_ section of the guide on how to find it). Let's say your IP is 127.0.0.1 then your URL will be:
+http://127.0.0.1/admin
+default login: *admin*
+default password: *admin*
