@@ -53,6 +53,20 @@ R CMD INSTALL /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/conce
 <notextile><pre>php /var/www/vhosts/concerto/app/check.php</pre></notextile>
 # Final Concerto setup:
 <notextile><pre>cd /var/www/vhosts/concerto
-php app/console concerto:setup --starter-content
+php app/console concerto:setup
 php app/console concerto:r:cache</pre></notextile>
 (*<notextile>--starter-content</notextile>* option is not required, add it only if you want to import Concerto starter content)
+
+h3. Starter content (optional)
+
+You can import example content by running:
+<notextile><pre>cd /var/www/vhosts/concerto
+php app/console concerto:content:import</pre></notextile>
+
+h3. Launching Concerto Platform
+
+To log in into Concerto Platform panel go to: *http://yourdomain.com/admin*
+Default login: *admin*
+Default password: *admin*
+
+You should change your admin password immediately after logging in.
