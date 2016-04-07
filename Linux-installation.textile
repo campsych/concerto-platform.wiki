@@ -55,7 +55,6 @@ R CMD INSTALL /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/conce
 <notextile><pre>cd /var/www/vhosts/concerto
 php app/console concerto:setup
 php app/console concerto:r:cache</pre></notextile>
-(*<notextile>--starter-content</notextile>* option is not required, add it only if you want to import Concerto starter content)
 
 h3. Starter content (optional)
 
