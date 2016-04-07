@@ -49,7 +49,7 @@ h3. Create your Private Key
 ** When asked if you're sure, that you want to save this key without a passphrase to protect it click *Yes*
 ** Name your *ppk* file (PuTTY private key) and select a place where you want to save it
 ** Close *PuTTYgen* application
-** Open *Pageant* application (initially you won't see it's GUI, but you'll see it's icon in your system tray)
+# Run *Pageant* application (initially you won't see it's GUI, but you'll see it's icon in your system tray)
 ** Double click *Pageant* icon in system tray to open it's GUI
 ** Press *Add key*
 ** Select you recently created *ppk* file
