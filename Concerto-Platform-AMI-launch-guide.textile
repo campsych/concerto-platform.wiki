@@ -69,8 +69,6 @@ h3. Connect with the instance through SSH (Optional)
 ** You will be prompted with *login as:* message. Type
 <notextile><pre>ubuntu</pre></notextile>
 
-Congratulations! You're now successfully connected with your instance.
-
 h3. Concerto Setup (Optional)
 
 # Update Concerto to latest version
@@ -81,7 +79,9 @@ sudo sh update.sh</pre></notextile>
 
 h3. Launch Concerto Platform Panel
 
-# You can log in to your Concerto Platform Panel by using your *Public IP* (see _Connect with the instance through SSH_ section of the guide on how to find it). Let's say your IP is 127.0.0.1 then your URL will be:
+You can log in to your Concerto Platform Panel by using your *Public IP* (see _Connect with the instance through SSH_ section of the guide on how to find it). Let's say your IP is 127.0.0.1 then your URL will be:
 *http://127.0.0.1/admin*
 default login: *admin*
 default password: *admin*
+
+Congratulations! You've just set up your own server with Concerto Platform installed on it.
