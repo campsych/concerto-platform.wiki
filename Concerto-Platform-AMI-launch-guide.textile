@@ -1,0 +1,29 @@
+This guide will explain how to quickly launch your own Concerto Platform instance using Amazon Web Services.
+
+h3. Sign in to Amazon Web Services console
+
+# Sign in to *Amazon Web Services console* at: "https://aws.amazon.com/":https://aws.amazon.com/
+# Go to *EC2* dashboard 
+# Concerto Platform v5 AMI (Amazon Machine Image) is currently only available in *EU (Ireland)* region. Be sure to check in the upper-right corner if you're on *EU (Ireland)* region, otherwise you won't be able to locate the AMI.
+# Go to *Instances* section where you'll be able to launch your new instance
+# Create and start new instance by pressing *Launch Instance* button
+
+h3. Launch instance
+
+# Choose an Amazon Machine Image (AMI)
+** Go to *Community AMIs* tab
+** In the search box enter: *Concerto Platform v5*, it should find an AMI with following full name: *Concerto Platform v5 - Ubuntu 14.04 - ami-3c32b24f*
+** Select the AMI by pressing *Select* button next to it
+# Choose an Instance Type
+** Select any instance type from the list below (notice that there might be some instance types that are eligible for free tier)
+** Press *Next: Configure Instance Details* button
+# Configure Instance Details
+** Leave at defaults and press *Next: Add Storage*
+# Add Storage
+** Leave at defaults and press *Next: Tag Instance* 
+# Tag Instance
+** You should see a list of your instance tags. By default you will have a *Name* tag inserted. Enter a name for your instance in *Value* column field.
+** Press *Next: Configure Security Group* button when you're ready
+# Configure Security Group
+
+...WORK IN PROGRESS...
