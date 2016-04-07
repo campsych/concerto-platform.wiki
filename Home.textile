@@ -2,5 +2,5 @@ Welcome to Concerto Platform!
 
 Installation Guides:
 * "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation
-* "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Update-Concerto-Platform
+* "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Linux-Update
 * "AMI launch guide":https://github.com/campsych/concerto-platform/wiki/Concerto-Platform-AMI-launch-guide
