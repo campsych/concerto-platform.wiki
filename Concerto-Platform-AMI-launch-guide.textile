@@ -66,3 +66,4 @@ h3. Finalize Concerto Platform Setup
 ** Run *PuTTY* application
 ** In *Host Name (or IP address)* field paste copied *Public IP*
 ** Press *Open* button
+** Most probably, at this point you will get PuTTY security alert that the server's host key is not cached in registry. You can press *Yes* button, which means you trust this host.
