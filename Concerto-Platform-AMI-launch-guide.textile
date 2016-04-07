@@ -53,3 +53,16 @@ h3. Create your Private Key
 ** Double click *Pageant* icon in system tray to open it's GUI
 ** Press *Add key*
 ** Select you recently created *ppk* file
+
+h3. Finalize Concerto Platform Setup
+
+# Connect with the instance through SSH
+** We need to know the IP of the instance we want to connect with. You can find it by:
+*** Signing in to your *Amazon Web Services Console* at: "https://aws.amazon.com/":https://aws.amazon.com/
+*** Selecting *EU (Ireland)* region in the upper-right corner
+*** Go to *EC2* dashboard
+*** Go to *Instances* section, where you'll see list of all your instances
+*** Copy *Public IP* column value to your clipboard
+** Run *PuTTY* application
+** In *Host Name (or IP address)* field paste copied *Public IP*
+** Press *Open* button
