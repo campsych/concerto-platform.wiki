@@ -25,5 +25,16 @@ h3. Launch instance
 ** You should see a list of your instance tags. By default you will have a *Name* tag inserted. Enter a name for your instance in *Value* column field.
 ** Press *Next: Configure Security Group* button when you're ready
 # Configure Security Group
-
-...WORK IN PROGRESS...
+** Select *Create a new security group* option
+** Enter *Security group name*
+** Press *Add Rule* button, which will insert a new rule to your rules list
+** In newly inserted rule change it's *Type* to *HTTP*
+** Press *Review and Launch*
+# Review Instance Launch
+** Press *Launch* button
+# Select an existing key pair or create a new key pair
+** Select *Create a new key pair* option
+** Enter *Key pair name*
+** Press *Download Key Pair*
+** Your browser should automatically start to download *pem* file with the name you entered
+** Press *Launch Instances* button when done
