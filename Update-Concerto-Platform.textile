@@ -1,0 +1,7 @@
+Concerto Platform is in active development and is changing constantly. It's highly recommended to use the latest version of Concerto Platform. To perform an upgrade you need to:
+
+# Copy the latest source to your vhost root directory
+** If you installed it from zipped archive then you need to download latest zipped archive and overwrite all the files
+** If installed from *git* you need to type while in vhost root directory:
+<notextile><pre>git pull</pre></notextile>
+# 
