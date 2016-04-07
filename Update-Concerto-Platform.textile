@@ -1,7 +1,24 @@
-Concerto Platform is in active development and is changing constantly. It's highly recommended to use the latest version of Concerto Platform. To perform an upgrade you need to:
+Concerto Platform is in active development and is changing constantly. It's highly recommended to use the latest version of Concerto Platform. 
+Let's assume that you vhost root directory is */var/www/vhosts/concerto/*
+To perform an upgrade you need to:
 
+# Change your working directory to your vhost root directory:
+<notextile><pre>cd /var/www/vhosts/concerto/</pre></notextile>
 # Copy the latest source to your vhost root directory
 ** If you installed it from zipped archive then you need to download latest zipped archive and overwrite all the files
-** If installed from *git* you need to type while in vhost root directory:
+** If installed from *git* you need to enter:
 <notextile><pre>git pull</pre></notextile>
-# 
+# Install PHP dependencies
+<notextile><pre>php -dmemory_limit=1G composer.phar install --prefer-source --no-interaction</pre></notextile>
+# Install js dependencies
+<notextile><pre>cd /var/www/vhosts/concerto/src/Concerto/PanelBundle/Resources/public/angularjs
+bower install
+cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/public/angularjs
+bower install</pre></notextile>
+# Install Concerto R package
+<notextile><pre>R CMD build /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5
+R CMD INSTALL /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5</pre></notextile>
+# Final Concerto setup:
+<notextile><pre>
+php app/console concerto:setup
+php app/console concerto:r:cache</pre></notextile>
