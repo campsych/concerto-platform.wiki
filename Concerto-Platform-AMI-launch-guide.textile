@@ -1,6 +1,6 @@
 This guide will explain how to quickly launch your own Concerto Platform instance using Amazon Web Services.
 
-h3. Sign in to Amazon Web Services console
+h3. Sign in to Amazon Web Services Console
 
 # Sign in to *Amazon Web Services console* at: "https://aws.amazon.com/":https://aws.amazon.com/
 # Go to *EC2* dashboard 
@@ -8,7 +8,7 @@ h3. Sign in to Amazon Web Services console
 # Go to *Instances* section where you'll be able to launch your new instance
 # Create and start new instance by pressing *Launch Instance* button
 
-h3. Launch instance
+h3. Launch Instance
 
 # Choose an Amazon Machine Image (AMI)
 ** Go to *Community AMIs* tab
@@ -38,3 +38,18 @@ h3. Launch instance
 ** Press *Download Key Pair*
 ** Your browser should automatically start to download *pem* file with the name you entered
 ** Press *Launch Instances* button when done
+
+h3. Create your Private Key
+
+# Download *PuTTY*, *PuTTYgen* and *Pageant* from: "http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html":http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
+# Run *PuTTYgen* application
+** Go to *Conversion* tab and click on *Import key*
+** Select the *pem* file you downloaded earlier
+** Save the generated key by pressing *Save private key*
+** When asked if you're sure, that you want to save this key without a passphrase to protect it click *Yes*
+** Name your *ppk* file (PuTTY private key) and select a place where you want to save it
+** Close *PuTTYgen* application
+** Open *Pageant* application (initially you won't see it's GUI, but you'll see it's icon in your system tray)
+** Double click *Pageant* icon in system tray to open it's GUI
+** Press *Add key*
+** Select you recently created *ppk* file
