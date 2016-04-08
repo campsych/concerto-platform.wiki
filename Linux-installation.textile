@@ -13,6 +13,8 @@ h3. Requirements:
 ** rjson package
 ** RMySQL package (will require *libmysqlclient-dev* apt package)
 ** session package
+** digest (required for starter content to work)
+** catR (required for starter content to work)
 * *Apache v2+*
 ** mod rewrite
 
