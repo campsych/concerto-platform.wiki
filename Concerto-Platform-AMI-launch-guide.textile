@@ -18,7 +18,15 @@ h3. Launch Instance
 ** Select any instance type from the list below (notice that there might be some instance types that are eligible for free tier)
 ** Press *Next: Configure Instance Details* button
 # Configure Instance Details
-** Leave at defaults and press *Next: Add Storage*
+** At the bottom, expand *Advanced Details* section by clicking on it
+** Make sure that *User Data* field is set to be entered *As text*
+** Paste following script into *User Data*:
+<notextile><pre>#!/bin/bash
+export HOME=/root
+sh /var/www/html/update.sh
+php /var/www/html/concerto-platform/app/console concerto:content:import</pre></notextile>
+This script will update Concerto Platform to latest version and import starter content to your instance.
+** Press *Next: Add Storage* button
 # Add Storage
 ** Leave at defaults and press *Next: Tag Instance* 
 # Tag Instance
@@ -36,50 +44,15 @@ h3. Launch Instance
 ** Select *Create a new key pair* option
 ** Enter *Key pair name*
 ** Press *Download Key Pair*
-** Your browser should automatically start to download *pem* file with the name you entered
+** Your browser should automatically start to download *pem* file with the name you entered. Keep it somewhere safe as you will need it in the future for SSH access
 ** Press *Launch Instances* button when done
-
-h3. Create your Private Key (Optional)
-
-# Download *PuTTY*, *PuTTYgen* and *Pageant* from: "http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html":http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
-# Run *PuTTYgen* application
-** Go to *Conversion* tab and click on *Import key*
-** Select the *pem* file you downloaded earlier
-** Save the generated key by pressing *Save private key*
-** When asked if you're sure, that you want to save this key without a passphrase to protect it click *Yes*
-** Name your *ppk* file (PuTTY private key) and select a place where you want to save it
-** Close *PuTTYgen* application
-# Run *Pageant* application (initially you won't see it's GUI, but you'll see it's icon in your system tray)
-** Double click *Pageant* icon in system tray to open it's GUI
-** Press *Add key*
-** Select you recently created *ppk* file
-
-h3. Connect with the instance through SSH (Optional)
-
-# We need to know the IP of the instance we want to connect with. You can find it by:
-** Signing in to your *Amazon Web Services Console* at: "https://aws.amazon.com/":https://aws.amazon.com/
-** Selecting *EU (Ireland)* region in the upper-right corner
-** Go to *EC2* dashboard
-** Go to *Instances* section, where you'll see list of all your instances
-** Copy *Public IP* column value to your clipboard
-# Run *PuTTY* application
-** In *Host Name (or IP address)* field paste copied *Public IP*
-** Press *Open* button
-** Most probably, at this point you will get PuTTY security alert that the server's host key is not cached in registry. You can press *Yes* button, which means you trust this host.
-** When prompted for login, type:
-<notextile><pre>ubuntu</pre></notextile>
-
-h3. Concerto Setup (Optional)
-
-# Update Concerto to latest version
-<notextile><pre>cd /var/www/html
-sudo sh update.sh</pre></notextile>
-# Import starter content
-<notextile><pre>php /var/www/html/concerto-platform/app/console concerto:content:import</pre></notextile>
+# Launch Status
+** You should now be presented with a launch status page. Press *View Instances* button to go to the list of your instances.
 
 h3. Launch Concerto Platform Panel
 
-You can log in to your Concerto Platform Panel by using your *Public IP* (see _Connect with the instance through SSH_ section of the guide on how to find it). Let's say your IP is 127.0.0.1 then your URL will be:
+# Locate your newly created instance *Public IP* from your instance list
+# You can log in to your Concerto Platform Panel by using your *Public IP*. Let's say your Public IP is 127.0.0.1 then your URL will be:
 *http://127.0.0.1/admin*
 default login: *admin*
 default password: *admin*
