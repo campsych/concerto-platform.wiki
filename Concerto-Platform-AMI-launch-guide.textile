@@ -2,7 +2,7 @@ This guide will explain how to quickly launch your own Concerto Platform instanc
 
 h3. Sign in to Amazon Web Services Console
 
-# Sign in to *Amazon Web Services console* at: "https://aws.amazon.com/":https://aws.amazon.com/
+# Sign in to *Amazon Web Services console* at: "https://aws.amazon.com/":https://aws.amazon.com/ You will need a credit card and phone number (they will send a PIN) in order to confirm your account. We are going to show you how to set up a free instance so you should not be charged if you follow the instructions carefully.
 # Go to *EC2* dashboard 
 # Concerto Platform v5 AMI (Amazon Machine Image) is currently only available in *EU (Ireland)* region. Be sure to check in the upper-right corner if you're on *EU (Ireland)* region, otherwise you won't be able to locate the AMI.
 # Go to *Instances* section where you'll be able to launch your new instance
