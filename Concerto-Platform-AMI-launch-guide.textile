@@ -24,6 +24,7 @@ h3. Launch Instance
 <notextile><pre>#!/bin/bash
 export HOME=/root
 sh /var/www/html/update.sh
+Rscript -e "install.packages(c('catR','digest'), repos='https://www.stats.bris.ac.uk/R/')"
 php /var/www/html/concerto-platform/app/console concerto:content:import</pre></notextile>
 This script will update Concerto Platform to latest version and import starter content to your instance.
 ** Press *Next: Add Storage* button
