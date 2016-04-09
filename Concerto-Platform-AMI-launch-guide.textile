@@ -11,10 +11,7 @@ h3. Sign in to Amazon Web Services Console
 h3. Launch Instance
 
 # Choose an Amazon Machine Image (AMI)
-** Go to *Community AMIs* tab (see below highlighted in yellow)
-
-!http://concertoplatform.com/assets/img/github_wiki_images/community_amis_1.png!
-
+** Go to *Community AMIs* tab (see below highlighted in yellow) !http://concertoplatform.com/assets/img/github_wiki_images/community_amis_1.png!
 ** In the search box enter: *Concerto Platform v5*, it should find an AMI with following full name: *Concerto Platform v5 - Ubuntu 14.04 - ami-3c32b24f*
 ** Select the AMI by pressing *Select* button next to it
 # Choose an Instance Type
@@ -55,10 +52,7 @@ This script will update Concerto Platform to latest version and import starter c
 
 h3. Launch Concerto Platform Panel
 
-# Locate your newly created instance *Public IP* from your instance list (see screenshot below)
-
-!http://concertoplatform.com/assets/img/github_wiki_images/public_ip_1.png!
-
+# Locate your newly created instance *Public IP* from your instance list (see screenshot below)!http://concertoplatform.com/assets/img/github_wiki_images/public_ip_1.png!
 # You can log in to your Concerto Platform Panel by using your *Public IP*. Let's say your Public IP is 127.0.0.1 then your URL will be:
 *http://127.0.0.1/admin*
 default login: *admin*
