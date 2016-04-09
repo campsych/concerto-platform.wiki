@@ -4,7 +4,7 @@ h3. Sign in to Amazon Web Services Console
 
 # Sign in to *Amazon Web Services console* at: "https://aws.amazon.com/":https://aws.amazon.com/ You will need a credit card and phone number (they will send a PIN) in order to confirm your account. At the time of writing (April 2016), Amazon allow a certain amount of free usage for 12 months after creating an account. We are going to show you how to set up a free instance so you should not be charged if you follow the instructions carefully.
 # Go to *EC2* dashboard 
-# Concerto Platform v5 AMI (Amazon Machine Image) is currently only available in *EU (Ireland)* region. Be sure to check in the upper-right corner if you're on *EU (Ireland)* region, otherwise you won't be able to locate the AMI.
+# Concerto Platform v5 AMI (Amazon Machine Image) is currently only available in *EU (Ireland)* region. Be sure to check in the upper-right corner if you're on *EU (Ireland)* region (see screenshot below), otherwise you won't be able to locate the AMI.
 
 !http://concertoplatform.com/assets/img/github_wiki_images/eu_ireland_1.png!
 
@@ -21,7 +21,7 @@ h3. Launch Instance
 ** In the search box enter: *Concerto Platform v5*, it should find an AMI with following full name: *Concerto Platform v5 - Ubuntu 14.04 - ami-3c32b24f*
 ** Select the AMI by pressing *Select* button next to it
 # Choose an Instance Type
-** Select any instance type from the list below (notice that there might be some instance types that are eligible for free tier)
+** Select any instance type from the list below (notice that there should be some instance types that are eligible for free tier. *If you don't want to pay money then ensure you choose a free instance!*)
 ** Press *Next: Configure Instance Details* button
 # Configure Instance Details
 ** At the bottom, expand *Advanced Details* section by clicking on it
@@ -58,12 +58,15 @@ This script will update Concerto Platform to latest version and import starter c
 
 h3. Launch Concerto Platform Panel
 
-# Locate your newly created instance *Public IP* from your instance list
-# You can log in to your Concerto Platform Panel by using your *Public IP* (see screenshot below). Let's say your Public IP is 127.0.0.1 then your URL will be:
+# Locate your newly created instance *Public IP* from your instance list (see screenshot below)
+
+!http://concertoplatform.com/assets/img/github_wiki_images/public_ip_1.png!
+
+# You can log in to your Concerto Platform Panel by using your *Public IP*. Let's say your Public IP is 127.0.0.1 then your URL will be:
 *http://127.0.0.1/admin*
 default login: *admin*
 default password: *admin*
 
-!http://concertoplatform.com/assets/img/github_wiki_images/public_ip_1.png!
+
 
 Congratulations! You've just set up your own server with Concerto Platform installed on it.
