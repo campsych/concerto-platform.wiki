@@ -69,4 +69,4 @@ default password: *admin*
 
 
 
-Congratulations! You've just set up your own server with Concerto Platform installed on it.
+Congratulations! You've just set up your own independent server with Concerto Platform installed on it.
