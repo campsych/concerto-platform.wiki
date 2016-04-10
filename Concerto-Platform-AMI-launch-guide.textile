@@ -31,7 +31,7 @@ This script will update Concerto Platform to latest version and import starter c
 # Add Storage
 ** Leave at defaults and press *Next: Tag Instance* 
 # Tag Instance
-** You should see a list of your instance tags. By default you will have a *Name* tag inserted. Enter a name for your instance in *Value* column field.
+** You should see a list of your instance tags. By default you will have a *Name* tag inserted. Enter a name for your instance in *Value* column field (e.g. "My first Concerto instance").
 ** Press *Next: Configure Security Group* button when you're ready
 # Configure Security Group
 ** Select *Create a new security group* option
