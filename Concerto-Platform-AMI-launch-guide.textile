@@ -5,7 +5,7 @@ h3. Sign in to Amazon Web Services Console
 # Sign in to *Amazon Web Services console* at: "https://aws.amazon.com/":https://aws.amazon.com/ You will need a credit card and phone number (they will send a PIN) in order to confirm your account. At the time of writing (April 2016), Amazon allow a certain amount of free usage for 12 months after creating an account. We are going to show you how to set up a free instance so you should not be charged if you follow the instructions carefully.
 # Go to *EC2* dashboard 
 # Concerto Platform v5 AMI (Amazon Machine Image) is currently only available in *EU (Ireland)* region. Be sure to check in the upper-right corner if you're on *EU (Ireland)* region (see screenshot below), otherwise you won't be able to locate the AMI. !http://concertoplatform.com/assets/img/github_wiki_images/eu_ireland_1.png!
-# Go to *Instances* section where you'll be able to launch your new instance
+# Go to *Instances* section where you'll be able to launch your new instance. Currently this is available by clicking on *Compute*, and then *EC2 - Virtual Servers in the Cloud* !http://concertoplatform.com/assets/img/github_wiki_images/aws_services.png!
 # Create and start new instance by pressing *Launch Instance* button
 
 h3. Launch Instance
