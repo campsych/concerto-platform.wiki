@@ -43,7 +43,7 @@ This script will update Concerto Platform to latest version and import starter c
 ** Press *Launch* button
 # Select an existing key pair or create a new key pair
 ** Select *Create a new key pair* option
-** Enter *Key pair name*
+** Enter *Key pair name* (e.g. "my aws concerto key pair")
 ** Press *Download Key Pair*
 ** Your browser should automatically start to download *pem* file with the name you entered. Keep it somewhere safe as you will need it in the future for SSH access
 ** Press *Launch Instances* button when done
