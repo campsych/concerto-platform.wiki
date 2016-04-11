@@ -53,8 +53,9 @@ bower install
 cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/public/angularjs
 bower install</pre></notextile>
 # Install Concerto R package
-<notextile><pre>R CMD build /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5
-R CMD INSTALL /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5</pre></notextile>
+<notextile><pre>cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R
+R CMD build concerto5
+R CMD INSTALL concerto5</pre></notextile>
 # Check Symfony requirements (PHP framework)
 ** run check script and perform any recommended actions
 <notextile><pre>php /var/www/vhosts/concerto/app/check.php</pre></notextile>
