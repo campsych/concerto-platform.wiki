@@ -27,3 +27,9 @@ British English translation files are a good source for copying files, but of co
 *login.en_GB.yml* -> *login.pt_BR.yml*
 # Translate each phrase inside all dictionary files of newly created locale
 # Save your changes and send them back to us, either through git pull request (preferably), or by sending as your newly created translation files at: "przemek@concertoplatform.com":mailto:przemek@concertoplatform.com
+
+h3. Useful tools
+
+There is a useful command to debug your translation. You need to have a Concerto Platform set up and have a command line access to the system where it's installed on. By running (while in Concerto Platform installation root directory):
+<notextile><pre>php app/console debug:translation pt_BR --only-missing</pre></notextile>
+you will get a list of all phrases that are missing translation in pt_BR locale.
