@@ -14,7 +14,7 @@ Now, let's look at the contents of the yaml file itself.
   field:
     login: Login
     login.tooltip: Please enter your login id</pre></notextile>
-Each dictionary entry consist of phrase id and it's specific locale translation. Let's look at the example above, where *form.legend* is the id of the phrase and "*Please enter your credentials*" is British English translation. 
+Each dictionary entry consist of phrase id and its specific locale translation. Let's look at the example above, where *form.legend* is the id of the phrase and "*Please enter your credentials*" is British English translation. 
 
 h3. Translation Guide
 
