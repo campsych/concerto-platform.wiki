@@ -18,7 +18,7 @@ Each dictionary entry consist of phrase id and it's specific locale translation.
 
 h3. Translation Guide
 
-This guide will tell you what needs to be done, step by step, in order to add new translation for Concerto Platform. For demonstration purposes, let's assume that we'll be adding Brazilian Portuguese translation. The name of the locale for Brazilian Portuguese will be *pt_BR*.
+For demonstration purposes, let's assume that we'll be adding Brazilian Portuguese translation. The name of the locale for Brazilian Portuguese will be *pt_BR*.
 
 # Create a renamed copy of all translation files for both Concerto Platform bundles at:
 ** Panel translations location: "src/Concerto/PanelBundle/Resources/translations":https://github.com/campsych/concerto-platform/tree/master/src/Concerto/PanelBundle/Resources/translations
