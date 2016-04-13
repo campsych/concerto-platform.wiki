@@ -1,6 +1,6 @@
 h3. Translation Overview
 
-Concerto Platform translation is based on text based dictionary files in yaml format. Each language has it's own set of these. There are currently two bundles (panel and test runner) that have it's own set of dictionary files. You need to translate files for both to add new translation to Concerto Platform. 
+Concerto Platform translation is based on text based dictionary files in yaml format. Each language has its own set of these. There are currently two bundles (panel and test runner) that have separate dictionary files. You need to translate files for both to add a new translation to the Concerto Platform. 
 
 * Panel translations location: "src/Concerto/PanelBundle/Resources/translations":https://github.com/campsych/concerto-platform/tree/master/src/Concerto/PanelBundle/Resources/translations
 * Test runner translations location: "src/Concerto/TestBundle/Resources/translations":https://github.com/campsych/concerto-platform/tree/master/src/Concerto/TestBundle/Resources/translations
