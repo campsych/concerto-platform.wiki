@@ -1,1 +1,28 @@
-Concerto Platform translation is based on text based dictionary files in yaml format. Each language has it's own set of these. There are currently two bundles (panel and test runner) that have it's own set of dictionary files. Panel translations are located at: 
+h3. Translation Overview
+
+Concerto Platform translation is based on text based dictionary files in yaml format. Each language has it's own set of these. There are currently two bundles (panel and test runner) that have it's own set of dictionary files. You need to translate files for both to add new translation to Concerto Platform. 
+
+* Panel translations location: "src/Concerto/PanelBundle/Resources/translations":https://github.com/campsych/concerto-platform/tree/master/src/Concerto/PanelBundle/Resources/translations
+* Test runner translations location: "src/Concerto/TestBundle/Resources/translations":https://github.com/campsych/concerto-platform/tree/master/src/Concerto/TestBundle/Resources/translations
+
+Let's take a look at the name of dictionary file. E.g. *login.en_GB.yml*. It's first part *login*, tells us which section this dictionary files translates. In this example it's a login form. Next, after first dot, we have *en_GB* which describes the locale of the translation file. It's British English here. When adding new translation, this needs to be replaced with the name of new locale name of translation (e.g. pt_BR for Brazilian Portuguese).
+
+Now, let's look at the contents of the yaml file itself.
+<notextile><pre>form:
+  legend: Please enter your credentials
+  legend.tooltip: Enter your login and password
+  field:
+    login: Login
+    login.tooltip: Please enter your login id</pre></notextile>
+Each dictionary entry consist of phrase id and it's specific locale translation. Let's look at the example above, where *form.legend* is the id of the phrase and "*Please enter your credentials*" is British English translation. 
+
+h3. Translation Guide
+
+This guide will tell you what needs to be done, step by step, in order to add new translation for Concerto Platform. For demonstration purposes, let's assume that we'll be adding Brazilian Portuguese translation. The name of the locale for Brazilian Portuguese will be *pt_BR*.
+
+# Create a renamed copy of all translation files for both Concerto Platform bundles at:
+** Panel translations location: "src/Concerto/PanelBundle/Resources/translations":https://github.com/campsych/concerto-platform/tree/master/src/Concerto/PanelBundle/Resources/translations
+** Test runner translations location: "src/Concerto/TestBundle/Resources/translations":https://github.com/campsych/concerto-platform/tree/master/src/Concerto/TestBundle/Resources/translations
+British English translation files are a good source for copying files, but of course, it can be any other locale. We need to have a renamed copies, where the names of the new files is the name of the old files with locale part replaced with the new locale name, e.g.:
+*login.en_GB.yml* -> *login.pt_BR.yml*
+# Translate each phrase inside all dictionary files of newly created locale
