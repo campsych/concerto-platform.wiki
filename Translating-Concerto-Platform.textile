@@ -1,0 +1,1 @@
+Concerto Platform translation is based on text based dictionary files in yaml format. Each language has it's own set of these. There are currently two bundles (panel and test runner) that have it's own set of dictionary files. Panel translations are located at: 
