@@ -61,3 +61,8 @@ default password: *admin*
 
 
 Congratulations! You've just set up your own independent server with Concerto Platform installed on it.
+
+h3. Tips
+
+* You can install any R package you want, when logged in to SSH. For example if you want to install *catR* R package, enter following command:
+<notextile><pre>sudo Rscript -e "install.packages('catR',repos='https://www.stats.bris.ac.uk/R/')"</pre></notextile>
