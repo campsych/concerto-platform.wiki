@@ -15,7 +15,7 @@ h3. Launch Instance
 ** In the search box enter: *Concerto Platform v5*, it should find an AMI with following full name: *Concerto Platform v5 - Ubuntu 14.04 - ami-3c32b24f*
 ** Select the AMI by pressing *Select* button next to it
 # Choose an Instance Type
-** Select any instance type from the list (notice that there should be some instance types that are eligible for free tier. *If you don't want to pay money then ensure you choose a free instance!*)
+** Select any instance type from the list (notice that there should be some instance types that are eligible for free tier. *If you don't want to pay money then ensure you choose a free instance!* Please note that at the time of writing [May 2016] Amazon allows up to 750 hours per month. This equates to one free tier server running continuously. If you run multiple servers then you might go over the limit and Amazon will charge you. We cannot be responsible for any charges you incur.)
 ** Press *Next: Configure Instance Details* button
 # Configure Instance Details
 ** At the bottom, expand *Advanced Details* section by clicking on it
