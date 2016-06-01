@@ -4,5 +4,8 @@ Welcome to Concerto Platform!
 ** "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation
 ** "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Linux-Update
 ** "AMI launch guide":https://github.com/campsych/concerto-platform/wiki/Concerto-Platform-AMI-launch-guide
+* Video Tutorials for Simple Tests:
+** "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
+** "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
 * Translation:
 ** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
