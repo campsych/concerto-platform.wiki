@@ -12,7 +12,7 @@ Actually the e-mail address example above is very simple; it only checks if the 
 
 `grepl("\\<[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\>", as.character(email_address), ignore.case=TRUE)`
 
-Basically it checks that the email_address field contains something@something.something
+If you copy the code above into the 'validation' field then basically it'll check that the email_address field contains something@something.something
 
 **FAQs**
 Q. 
