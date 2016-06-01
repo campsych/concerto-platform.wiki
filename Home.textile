@@ -7,5 +7,7 @@ Welcome to Concerto Platform!
 * Video Tutorials for Simple Tests:
 ** "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 ** "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
+* In Depth Information and Guides:
+** "Validating a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
 * Translation:
 ** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
