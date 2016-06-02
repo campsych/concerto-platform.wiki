@@ -8,8 +8,8 @@ The critical point is that the 'validation' column needs to be an **R code condi
 
 If the form is not successfully validated then the 'validation alert' will be displayed in an error box. Multiple validation alerts could be displayed if the user has failed validation on multiple fields.
 
-
 **Q. How do I do better e-mail address validation?**
+
 Actually the e-mail address example above is very simple; it only checks if the user has entered anything, so the user could still enter 'test' as their e-mail address. But since you can put in any conditional statement, you can use any R function you want in there. Here's [some more advanced R e-mail address validation](http://www.r-bloggers.com/validating-email-adresses-in-r/) using grep:
 
 `grepl("\\<[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\>", as.character(email_address), ignore.case=TRUE)`
