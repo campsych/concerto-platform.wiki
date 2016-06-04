@@ -1,6 +1,6 @@
 To check for bugs in your test, click the 'Debug test' button. This will run the test and it won't be immediately obvious that anything different is happening from normal, but never fear!
 
-Bug checking in Concerto v5 is based around the browser JavaScript Console. In most browsers you can press F12 to bring up the Console, but if that doesn't work then check [this page](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers) for how to access it in your browser.
+Bug checking in Concerto v5 is based around the browser JavaScript Console. In most browsers you can press F12 to bring up the Console, but if that doesn't work then check [this page](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers) for how to access it in your browser. Here's what the console looks like when you're running a test:
 
 ![](http://www.davidstillwell.co.uk/images/concerto/console-log.png)
 
