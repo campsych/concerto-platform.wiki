@@ -4,7 +4,7 @@ Bug checking in Concerto v5 is based around the browser JavaScript Console. In m
 
 ![](http://www.davidstillwell.co.uk/images/concerto/console-log.png)
 
-Concerto will push to the Console anything that R normally outputs. For example, if the test code has 
+Concerto will push to the Console anything that R normally outputs. For example, if the test R code has 
 
 `print("whatever")`
 
