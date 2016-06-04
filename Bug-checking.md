@@ -12,7 +12,7 @@ then "[1] whatever" will be displayed in the Console.
 
 If R has any errors then they will also be sent to the Console. This is the key place to look for why your test isn't working.
 
-Concerto will also give an indication of what it's doing by printing milestones such as:
+Concerto will also give an indication of what it's doing by printing milestones such as the below which shows you that it's starting to run node ID 10:
 
 `[1] "running test #10..."`
 
