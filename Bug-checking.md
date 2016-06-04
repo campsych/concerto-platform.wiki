@@ -16,7 +16,7 @@ Concerto will also give an indication of what it's doing by printing milestones 
 
 `[1] "running test #10..."`
 
-And some Concerto starter content also gives you an indication of how it's working by outputting certain key information and data.
+Some Concerto starter content also gives you an indication of how it's working by outputting certain key information and data.
 
 If you're coding your own test and something isn't working, then it's recommended to print your variables to the Console so that you can see what's going on.
 
