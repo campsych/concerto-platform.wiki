@@ -1,0 +1,23 @@
+To check for bugs in your test, click the 'Debug test' button. This will run the test and it won't be immediately obvious that anything different is happening from normal, but never fear!
+
+Bug checking in Concerto v5 is based around the browser JavaScript Console. In most browsers you can press F12 to bring up the Console, but if that doesn't work then check [this page](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers) for how to access it in your browser.
+
+![](http://www.davidstillwell.co.uk/images/concerto/console-log.png)
+
+Concerto will push to the Console anything that R normally outputs. For example, if the test code has 
+
+`print("whatever")`
+
+then "[1] Whatever" will be displayed in the Console.
+
+If R has any errors then they will also be sent to the Console. This is the key place to look for why your test isn't working.
+
+Concerto will also give an indication of what it's doing by printing milestones such as:
+
+`[1] "running test #10..."`
+
+And some Concerto starter content also gives you an indication of how it's working by outputting certain key information and data.
+
+If you're coding your own test and something isn't working, then it's recommended to print your variables to the Console so that you can see what's going on.
+
+Please note that in order to access Debug mode, you have to be logged into Concerto, so the Console output is only available to test developers. This is necessary for security.
