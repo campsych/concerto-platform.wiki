@@ -35,7 +35,7 @@ This script will update Concerto Platform to latest version and import starter c
 ** Press *Next: Configure Security Group* button when you're ready
 # Configure Security Group
 ** Select *Create a new security group* option
-** Enter *Security group name*
+** Enter *Security group name* (e.g. "Concerto security group" - basically it saves the settings you have so that when you create a new Concerto instance in future you can select this group rather than creating a new one)
 ** Press *Add Rule* button, which will insert a new rule to your rules list
 ** In newly inserted rule change its *Type* to *HTTP*
 ** Press *Review and Launch* !http://concertoplatform.com/assets/img/github_wiki_images/security_group.png!
