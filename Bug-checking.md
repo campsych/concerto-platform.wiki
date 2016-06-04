@@ -8,7 +8,7 @@ Concerto will push to the Console anything that R normally outputs. For example,
 
 `print("whatever")`
 
-then "[1] Whatever" will be displayed in the Console.
+then "[1] whatever" will be displayed in the Console.
 
 If R has any errors then they will also be sent to the Console. This is the key place to look for why your test isn't working.
 
