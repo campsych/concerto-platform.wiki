@@ -69,7 +69,7 @@ h3. Starter content
 
 This gives you access to the nodes and wizards we've already created e.g. CAT node. It's technically optional if you want to create all of your own content from scratch, but we highly recommend it.
 
-You can import example content by running:
+Import example content by running:
 <notextile><pre>cd /var/www/vhosts/concerto
 php app/console concerto:content:import</pre></notextile>
 
