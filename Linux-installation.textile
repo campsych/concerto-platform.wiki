@@ -65,7 +65,9 @@ R CMD INSTALL concerto5</pre></notextile>
 php app/console concerto:setup
 php app/console concerto:r:cache</pre></notextile>
 
-h3. Starter content (optional)
+h3. Starter content
+
+This gives you access to the nodes and wizards we've already created e.g. CAT node. It's technically optional if you want to create all of your own content from scratch.
 
 You can import example content by running:
 <notextile><pre>cd /var/www/vhosts/concerto
