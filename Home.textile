@@ -1,6 +1,6 @@
 Welcome to Concerto Platform!
 
-Concerto v5 is in open beta right now. The build is stable but we're improving the UX for test creation and also adding more tutorial materials to this wiki. If you'd like newsletter updates on Concerto's improvements, enter your email at: "http://www.concertoplatform.com":ConcertoPlatform.com
+Concerto v5 is in open beta right now. The build is stable; you can install Concerto and create tests. Through the beta we're improving the UX for test creation and also adding more tutorial materials to this wiki. If you'd like newsletter updates on Concerto's improvements, enter your email at: "http://www.concertoplatform.com":ConcertoPlatform.com
 
 * Installation:
 ** "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation
