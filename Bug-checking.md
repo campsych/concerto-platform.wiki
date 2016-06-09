@@ -20,4 +20,4 @@ Some Concerto starter content also gives you an indication of how it's working b
 
 If you're coding your own test and something isn't working, then it's recommended to print your variables to the Console so that you can see what's going on.
 
-Please note that in order to access Debug mode, you have to be logged into Concerto, so the Console output is only available to test developers. This is necessary for security.
+Please note that in order to access Debug mode, you have to be logged into Concerto, so the Console output is only available to test developers. This is a good thing because it means that only you, the test developer, can see R's console output.
