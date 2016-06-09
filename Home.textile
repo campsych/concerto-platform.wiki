@@ -3,9 +3,9 @@ Welcome to Concerto Platform!
 Concerto v5 is in open beta right now. The build is stable; you can install Concerto and create tests, and we've already run projects testing thousands of people. Through the beta we're improving the UX for test creation and also adding more tutorial materials to this wiki. If you'd like newsletter updates on Concerto's improvements, enter your email at: "http://www.concertoplatform.com":ConcertoPlatform.com
 
 * Installation:
-** "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation
+** "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation (for server admins)
 ** "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Linux-Update
-** "AMI launch guide":https://github.com/campsych/concerto-platform/wiki/Concerto-Platform-AMI-launch-guide
+** "AMI launch guide":https://github.com/campsych/concerto-platform/wiki/Concerto-Platform-AMI-launch-guide (for beginners)
 * Video Tutorials for Simple Tests:
 ** "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 ** "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
