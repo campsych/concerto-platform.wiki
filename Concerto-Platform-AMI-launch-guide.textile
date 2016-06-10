@@ -1,4 +1,4 @@
-This guide will explain how to quickly launch your own Concerto Platform instance using a free server from Amazon Web Services.
+This guide will explain how to quickly launch your own Concerto Platform instance using a free trial server from Amazon Web Services.
 
 h3. Sign in to Amazon Web Services Console
 
