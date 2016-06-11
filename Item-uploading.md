@@ -2,13 +2,13 @@ There are two places to upload new items:
 1. As a data table within a specific node.
 2. As a data table that can be accessed from anywhere.
 
-## (1) Upload data within a specific node
+## (1) Upload items within a specific node
 * Nodes that require item banks will have sections in the wizard to input items. One option is to enter items 'directly.'
 * In this case you can either enter the items by typing in the boxes. Or you can upload items using the 'Upload CSV' button at the top of the page.
 * Uploading a CSV file will append data to the end of the existing table. In other words, if you want to completely replace your item bank then delete all the data first and then upload the new items.
 
-## (2) Upload data to the 'Data Tables' tab
-* You can upload items on the 'Data Tables' tab.
+## (2) Upload items to the 'Data Tables' tab
+* Go to the 'Data Tables' tab.
 * Click on the green 'Add New' button to add a new data table, then give it a name.
 * Once the new data table has been created, click on 'Upload CSV' at the bottom-right
 * 'restructure' means that the table columns and datatypes will be recreated based on the table being uploaded. Normally if you've changing an existing table then you should leave this unchecked. However, if you're uploading items for the first time then click on it.
