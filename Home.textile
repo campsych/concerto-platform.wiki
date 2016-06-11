@@ -10,7 +10,8 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 ** "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
 * In Depth Information and Guides on Test Creation:
-** "Bug checking":https://github.com/campsych/concerto-platform/wiki/Bug-checking
-** "Validating a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
+** "How to check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
+** "How to validate a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
+** "How to update items":https://github.com/campsych/concerto-platform/wiki/Item-uploading
 * Translation:
 ** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
