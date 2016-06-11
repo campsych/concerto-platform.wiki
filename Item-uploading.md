@@ -2,6 +2,8 @@ There are two places to upload new items:
 1. As a data table within a specific node.
 2. As a data table that can be accessed from anywhere.
 
+The second option is a little more tricky, but it has the advantage that the same item bank can be used across multiple nodes.
+
 ## (1) Upload items within a specific node
 * Nodes that require item banks will have sections in the wizard to input items. One option is to enter items 'directly.'
 * In this case you can either enter the items by typing in the boxes. Or you can upload items using the 'Upload CSV' button at the top of the page.
@@ -16,7 +18,8 @@ There are two places to upload new items:
 * Once you've uploaded your items, in order to use them in a test you need to go to the relevant node wizard
 * Enter the 'Type' of item bank as 'Custom'
 * You then need to map the columns so Concerto knows where to find the required data.
+* If you're not sure what the data should look like, a good rule of thumb is to add some items manually and then download the data table.
 
-The second option is a little more tricky, but it has the advantage that the same item bank can be used across multiple nodes.
+
 
 Unless you've changed the default, then Concerto will use MySQL tables to store data. Bear that in mind when you're choosing data types.
