@@ -1,6 +1,6 @@
 There are two places to upload new items:
 1. As a data table within a specific node.
-2. As a data table that can be accessed from anywhere.
+1. As a data table that can be accessed from anywhere.
 
 The second option is a little more tricky, but it has the advantage that the same item bank can be used across multiple nodes.
 
