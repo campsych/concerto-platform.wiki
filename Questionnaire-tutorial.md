@@ -1,8 +1,10 @@
-We're learning how to do video tutorials. I highly recommend running the tutorial in HD. You might also need to turn the volume up.
+This tutorial takes you through the process of creating a personality questionnaire using the questionnaire node, along with some simple feedback.
 
 ### Video Tutorial for Questionnaire
 
 [![Concerto v5 Questionnaire Tutorial](http://www.davidstillwell.co.uk/images/questionnaire_video_screenshot.png)](https://www.youtube.com/watch?v=qe_5Hh2ShOU "Concerto v5 Questionnaire Tutorial")
+
+We're learning how to do video tutorials. I highly recommend running the tutorial in HD. You might also need to turn the volume up.
 
 ### Written Tutorial for Questionnaire
 
