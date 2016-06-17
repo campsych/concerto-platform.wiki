@@ -8,6 +8,6 @@ We're learning how to do video tutorials. I highly recommend running the tutoria
 
 ### Written Tutorial for Questionnaire
 
-Aiden Loe has also created a written tutorial that takes you through the above:
+[Aiden Loe](http://www.psychometrics.cam.ac.uk/about-us/directory/aiden-loe) has also created a written tutorial that takes you through the above:
 
 Download it here: [Questionnaire Tutorial.pdf](http://www.davidstillwell.co.uk/images/concerto/Concerto_Basic_Test.pdf)
