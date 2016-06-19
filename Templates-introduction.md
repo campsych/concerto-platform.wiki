@@ -8,7 +8,7 @@ So each node produces HTML with classes, like this:
 
 Then if you go to the templates tab, edit the 'default_template', and switch to viewing the HTML code, you'll see that there is a lot of CSS code that determines how each element will appear. Code like:
 
-'.questionnaireButton {
+`.questionnaireButton {
 font-size: 12;
 background-color: red;
 }`
