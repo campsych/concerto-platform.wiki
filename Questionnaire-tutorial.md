@@ -10,4 +10,4 @@ We're learning how to do video tutorials. I highly recommend running the tutoria
 
 [Aiden Loe](http://www.psychometrics.cam.ac.uk/about-us/directory/aiden-loe) has also created a written tutorial that takes you through the above:
 
-Download it here: [Questionnaire Tutorial.pdf](http://www.davidstillwell.co.uk/images/concerto/Concerto_Basic_Test.pdf)
+Download it here: [Questionnaire Tutorial.pdf](http://www.davidstillwell.co.uk/images/concerto/Concerto%20Basic%20Test.pdf)
