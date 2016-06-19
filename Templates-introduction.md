@@ -1,6 +1,6 @@
 In Concerto v5 we've separated the styling from the HTML elements. What does this mean?
 
-Basically, the nodes that come with Concerto produce the HTML elements that are on the page. This includes things like "put a paragraph", "put a table", or "put a HTML form button." The template then defines how the element is styled, i.e. "make the paragraph font size 12," "make the table heading have a green background," or "make the form button bigger."
+Basically, the nodes that come with Concerto produce the HTML elements that are on the page. This includes things like "put a paragraph", "put a table", or "put a HTML form button." The template then defines how the element is styled, i.e. "make all the paragraphs font size 12," "make the table headings have a green background," or "make the form buttons bigger."
 
 So each node produces HTML with classes, like this:
 
