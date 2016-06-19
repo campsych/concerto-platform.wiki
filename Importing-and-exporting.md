@@ -2,7 +2,7 @@ Concerto uses the import/export functions to allow people to share tests or temp
 
 ### Exporting
 
-You can export various objects: tests, templates, data tables, and wizards. Press the export button next to the object that you want to export. It will ask if you want to export in compressed or text format. Compressed is normally best, unless you want to edit the text. Press Export and it will be downloaded to your computer. The file format is TestName.concerto
+You can export various objects: tests, templates, data tables, and wizards. Press the export button next to the object that you want to export. It will ask if you want to export in compressed or text format. Compressed is normally best, unless you want to edit the text manually in a program like Notepad. Press Export and it will be downloaded to your computer. The file format is TestName.concerto
 
 The only thing to bear in mind with exporting is if a test relies on other objects (e.g. you have a flow test which contains the Questionnaire node and the Info node), then export the highest level object, which would normally be the test that you actually run.
 
