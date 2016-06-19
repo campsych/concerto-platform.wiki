@@ -17,7 +17,7 @@ So if you want to change which elements are displayed on the page, you'll need t
 
 The best way to change how a page looks is:
 
-1. Go to the Templates tab, click to edit the default template, and Copy the default template into a new one (e.g. "My new template"
+1. Go to the Templates tab, click to edit the default template, and Copy the default template into a new one (e.g. "My new template")
 2. Switch to code mode, and change the CSS that you want to change
 3. On the Tests tab, edit your test, and change the 'create_template_definition' node so that it's using your new template.
 
