@@ -21,7 +21,7 @@ The best way to change how a page looks is:
 2. Switch to code mode, and change the CSS that you want to change
 3. On the Tests tab, edit your test, and change the 'create_template_definition' node so that it's using your new template.
 
-### Why is it good practice to separate styling from elements?
+### Why is it good practice to separate styling from HTML elements?
 
 By splitting the two apart, it means that if you want to apply a template style to multiple different nodes or multiple tests, it's easy to do and you know that each of them will be displayed in the same style. Additionally, if one person creates a beautiful template style sheet, then they can share it with other Concerto users and it will work on their test immediately.
 
