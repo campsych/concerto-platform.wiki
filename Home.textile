@@ -13,5 +13,6 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "How to check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
 ** "How to validate a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
 ** "How to upload items":https://github.com/campsych/concerto-platform/wiki/Item-uploading
+** "How templates work":https://github.com/campsych/concerto-platform/wiki/Templates-intro
 * Translation:
 ** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
