@@ -23,4 +23,4 @@ The best way to change how a page looks is:
 
 ### Why is it good practice to separate styling from elements?
 
-By splitting the two apart, it means that if you want to apply a template style to multiple different nodes or multiple tests, it's easy to do. It also ensures that all the styling is in the same place, so if you want to change how something looks you know where to go to do that.
+By splitting the two apart, it means that if you want to apply a template style to multiple different nodes or multiple tests, it's easy to do and you know that each of them will be displayed in the same style. It also ensures that all the styling is in the same place, so if you want to change how something looks you know where to go to do that.
