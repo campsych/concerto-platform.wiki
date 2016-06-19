@@ -12,7 +12,9 @@ There are import buttons on all of the pages, although Concerto will detect what
 
 The only tricky part of importing objects is if there is a naming conflict. e.g. you import a test called 'MyTest' and there's already a test with that name. Bear in mind that this applies to all the objects in an import, so if you are importing a flow test with a Questionnaire node and an Info node, then those objects will probably conflict with the default Questionnaire and Info nodes that come with Concerto.) In this case, you'll get an error like this:
 
-`Validation failed`
-    `Test#36: This name already exists in the system`
+![Validation failed: test already exists](http://www.davidstillwell.co.uk/images/concerto/validation_failed_already_exists.jpg)
+
 
 To avoid conflicts, add a suffix to the names of objects you import. To do that, when it asks for a name on the import screen, set the name like this {{name}}_suffix, e.g. {{name}}_v2 or {{name}}_imported
+
+![{{name}}_v2](http://www.davidstillwell.co.uk/images/concerto/name_v2.jpg)
