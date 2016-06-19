@@ -10,7 +10,7 @@ The only thing to bear in mind with exporting is if a test relies on other objec
 
 There are import buttons on all of the pages, although Concerto will detect what type of object it is (i.e. a test? a template? etc) so you can actually import it anywhere and it will be placed in the proper tab.
 
-The tricky part of importing objects is if there is a naming conflict. e.g. you import a test called 'MyTest' and there's already a test with that name. Bear in mind that this applies to all the objects in an import, so if you are importing a flow test with a Questionnaire node and an Info node, then those objects will probably conflict with the default Questionnaire and Info nodes that come with Concerto.) In this case, you'll get an error like this:
+The tricky part of importing objects is if there is a naming conflict. e.g. you import a test called 'MyTest' and there's already a test with that name. Bear in mind that this applies to all the objects in an import, so if you are importing a flow test with a Questionnaire node and an Info node, then those objects will probably conflict with the default Questionnaire and Info nodes that come with Concerto. In this case, you'll get an error like this:
 
 ![Validation failed: test already exists](http://www.davidstillwell.co.uk/images/concerto/validation_failed_already_exists.jpg)
 
