@@ -20,3 +20,7 @@ The best way to change how a page looks is:
 1. Go to the Templates tab, click to edit the default template, and Copy the default template into a new one (e.g. "My new template"
 2. Switch to code mode, and change the CSS that you want to change
 3. On the Tests tab, edit your test, and change the 'create_template_definition' node so that it's using your new template.
+
+### Why is it good practice to separate styling from elements?
+
+By splitting the two apart, it means that if you want to apply a template style to multiple different nodes or multiple tests, it's easy to do. It also ensures that all the styling is in the same place, so if you want to change how something looks you know where to go to do that.
