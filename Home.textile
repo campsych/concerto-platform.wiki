@@ -15,5 +15,20 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "How to upload items":https://github.com/campsych/concerto-platform/wiki/Item-uploading
 ** "How templates work":https://github.com/campsych/concerto-platform/wiki/Templates-introduction (how to change how your test looks)
 ** "How to import and export objects":https://github.com/campsych/concerto-platform/wiki/Importing-and-exporting (how to share your tests or templates with other Concerto developers)
+* Starter Content Nodes: (mostly still under construction)
+** "Info node":https://github.com/campsych/concerto-platform/wiki/Info-node
+** "Consent node":https://github.com/campsych/concerto-platform/wiki/Consent-node
+** "Form node":https://github.com/campsych/concerto-platform/wiki/Form-node
+** "Questionnaire node":https://github.com/campsych/concerto-platform/wiki/Questionnaire-node
+** "Linear Test node":https://github.com/campsych/concerto-platform/wiki/Linear-Test-node
+** "CAT Test node":https://github.com/campsych/concerto-platform/wiki/CAT-Test-node
+** "Feedback node":https://github.com/campsych/concerto-platform/wiki/Feedback-node
+** "If Statement node":https://github.com/campsych/concerto-platform/wiki/If-Statement-node
+** "Save Data node":https://github.com/campsych/concerto-platform/wiki/Save-Data-node
+** "Create Graph node":https://github.com/campsych/concerto-platform/wiki/Create-Graph-node
+** "Create Template Definition node":https://github.com/campsych/concerto-platform/wiki/Create-Template-Definition-node
+** "Start Session node":https://github.com/campsych/concerto-platform/wiki/Start-Session-node
+** "Merge Lists node":https://github.com/campsych/concerto-platform/wiki/Merge-Lists-node
+** "Random Branch node":https://github.com/campsych/concerto-platform/wiki/Random-Branch-node
 * Translation:
 ** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
