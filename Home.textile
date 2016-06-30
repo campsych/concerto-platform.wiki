@@ -15,7 +15,7 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "How to upload items":https://github.com/campsych/concerto-platform/wiki/Item-uploading
 ** "How templates work":https://github.com/campsych/concerto-platform/wiki/Templates-introduction (how to change how your test looks)
 ** "How to import and export objects":https://github.com/campsych/concerto-platform/wiki/Importing-and-exporting (how to share your tests or templates with other Concerto developers)
-* Starter Content Nodes: (mostly still under construction)
+* Starter Content Nodes: (wiki pages mostly still under construction)
 ** "Info node":https://github.com/campsych/concerto-platform/wiki/Info-node
 ** "Consent node":https://github.com/campsych/concerto-platform/wiki/Consent-node
 ** "Form node":https://github.com/campsych/concerto-platform/wiki/Form-node
