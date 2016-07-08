@@ -1,0 +1,13 @@
+### Purpose of Node
+
+To present polytomous questions (using Likert responses), one at a time, using a CAT algorithm to choose the next item and IRT to do the scoring.
+
+By default, data is stored in the 'default_polycat_response_table'
+
+Various stopping rules, or combinations of stopping rules, can be used to decide when to end the test.
+
+### Tips to Use Node
+
+
+### Examples
+
