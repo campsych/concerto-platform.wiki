@@ -8,6 +8,7 @@ Various stopping rules, or combinations of stopping rules, can be used to decide
 
 ### Tips to Use Node
 
+The node uses a 4PL IRT model. If you want to only use 2 PL then set all c (guessing parameter) values to 0 and all d (inattention parameter) values to 1. If you want to use 1 PL then the value of a (discrimination parameter) depends on the model you're using. You could set it to 1.7 (see: [http://www.rasch.org/rmt/rmt193h.htm](http://www.rasch.org/rmt/rmt193h.htm))
 
 ### Examples
 
