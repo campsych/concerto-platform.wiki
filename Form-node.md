@@ -6,5 +6,7 @@ Used to collect demographic or other data. You can use single line text input, m
 
 [How to validate your users' inputs.](https://github.com/campsych/concerto-platform/wiki/Field-validation)
 
+[How to convert long data to wide data](https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide)
+
 ### Examples
 
