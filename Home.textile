@@ -6,6 +6,9 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "AMI launch guide":https://github.com/campsych/concerto-platform/wiki/Concerto-Platform-AMI-launch-guide (for beginners. Click here to install Concerto on an online server and start making your own assessments)
 ** "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation (for server admins)
 ** "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Linux-Update
+* Collaboration:
+** "Pull Requests":https://github.com/campsych/concerto-platform/wiki/Pull-Requests
+** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
 * Video Tutorials for Simple Tests:
 ** "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 ** "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
@@ -33,5 +36,3 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "Start Session node":https://github.com/campsych/concerto-platform/wiki/Start-Session-node
 ** "Merge Lists node":https://github.com/campsych/concerto-platform/wiki/Merge-Lists-node
 ** "Random Branch node":https://github.com/campsych/concerto-platform/wiki/Random-Branch-node
-* Translation:
-** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
