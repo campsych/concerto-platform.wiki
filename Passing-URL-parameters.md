@@ -1,4 +1,4 @@
-Concerto can accept URL parameters. This can be extremely useful if you want to pass data into Concerto from another source. For example, you might send 1,000 people an email with a Concerto test URL and want each person to be identifiable from a unique ID in each person's URL.
+Concerto can accept URL parameters. This can be extremely useful if you want to pass data into Concerto from another source. For example, you might send 1,000 people an email with a Concerto test URL and want each person to be identifiable from a unique ID.
 
 e.g. http://www.concertotest.com/test/mytest?id=12345
 
