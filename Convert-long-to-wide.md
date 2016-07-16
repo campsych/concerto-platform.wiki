@@ -6,10 +6,6 @@ There are good reasons for this. Long format is better for databases because if 
 
 So how do you convert the resulting data to wide format, ready to analyse? Most statistical packages will have options for this. One way to do it in R is:
 
-`
 
-
-
-`
 
 And here's the example default_data_table.csv file.
