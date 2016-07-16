@@ -47,7 +47,7 @@ cp /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist /var/www/vhosts/c
 <notextile><pre>sudo apt-get install npm</pre></notextile>
 ** install bower
 <notextile><pre>sudo npm install -g bower
-ln -s /usr/bin/nodejs /usr/bin/node</pre></notextile>
+sudo ln -s /usr/bin/nodejs /usr/bin/node</pre></notextile>
 ** install js dependencies
 <notextile><pre>cd /var/www/vhosts/concerto/src/Concerto/PanelBundle/Resources/public/angularjs
 bower install
@@ -55,7 +55,7 @@ cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/public/angularjs
 bower install</pre></notextile>
 # Install Concerto R package
 <notextile><pre>cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R
-R CMD INSTALL concerto5</pre></notextile>
+sudo R CMD INSTALL concerto5</pre></notextile>
 # Check Symfony requirements (PHP framework)
 ** run check script and perform any recommended actions
 <notextile><pre>php /var/www/vhosts/concerto/app/check.php</pre></notextile>
