@@ -21,6 +21,8 @@ However, because the **save data** node expects a List R object, and the URL par
 
 `list(id=id)`
 
+![](http://www.davidstillwell.co.uk/images/concerto/string_to_list.jpg)
+
 Note that you need to replace **id** with the name of your URL variable.
 
 This will take the id character string and convert it to an R list object which is then put into the database by the save data node.
