@@ -1,6 +1,6 @@
 Concerto can accept URL parameters. This can be extremely useful if you want to pass data into Concerto from another source. For example, you might send 1,000 people a Concerto test URL and want each person to be identifiable from an ID in the URL.
 
-e.g. http://www.concertotest.com/tests/mytest?id=12345
+e.g. http://www.concertotest.com/test/mytest**?id=12345**
 
 On the test creation page, there's an expandable section called **Test input**. Click it to expand it.
 
