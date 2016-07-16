@@ -26,7 +26,7 @@ h3. Installation steps:
 ** or cloning git repository:
 <notextile><pre>git clone https://github.com/campsych/concerto-platform.git</pre></notextile>
 You need to have *git* installed to be able to do it, you can install it with:
-<notextile><pre>apt-get install git</pre></notextile>
+<notextile><pre>sudo apt-get install git</pre></notextile>
 # Set up your vhost
 ** change your vhost document root to: */var/www/vhosts/concerto/web*
 ** make sure that your Directory directive contains *AllowOverride All*
@@ -44,9 +44,9 @@ cp /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist /var/www/vhosts/c
 <notextile><pre>php -dmemory_limit=1G composer.phar install --prefer-source --no-interaction</pre></notextile>
 # Install js dependencies
 ** install npm
-<notextile><pre>apt-get install npm</pre></notextile>
+<notextile><pre>sudo apt-get install npm</pre></notextile>
 ** install bower
-<notextile><pre>npm install -g bower
+<notextile><pre>sudo npm install -g bower
 ln -s /usr/bin/nodejs /usr/bin/node</pre></notextile>
 ** install js dependencies
 <notextile><pre>cd /var/www/vhosts/concerto/src/Concerto/PanelBundle/Resources/public/angularjs
@@ -55,7 +55,6 @@ cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/public/angularjs
 bower install</pre></notextile>
 # Install Concerto R package
 <notextile><pre>cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R
-R CMD build concerto5
 R CMD INSTALL concerto5</pre></notextile>
 # Check Symfony requirements (PHP framework)
 ** run check script and perform any recommended actions
