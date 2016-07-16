@@ -21,6 +21,8 @@ h3. Requirements:
 
 h3. Installation steps:
 
+**Commands that are not prefixed with __sudo__ should not be run as root user.**
+
 # Copy Concerto Platform source files into your vhost root directory either by:
 ** Downloading ziped Concerto Platform source package and extracting it
 ** or cloning git repository:
