@@ -4,7 +4,7 @@ Concerto saves data in long format like this (Example from **default data table*
 
 There are good reasons for this. Long format is better for databases because if there's a new question you don't need to change the structure of the database. This is important if you've got a large dataset because it can take a long time to change the database structure, during which the database is unavailable for use. Also, imagine an adaptive test with 1,000 items in the item bank. You don't really want a data table 1000 columns wide, when each person might only answer 10 items.
 
-So how do you convert the resulting data to wide format, ready to analyse? Most statistical packages will have options for this. The R code to do it is:
+So how do you convert the resulting data to wide format, ready to analyse? Most statistical packages will have options for this. One way to do it in R is:
 
 `
 
