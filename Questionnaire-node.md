@@ -4,5 +4,6 @@ To display a questionnaire with Likert responses and then store the data. Respon
 
 ### Tips to Use Node
 
+[How to convert long data to wide data](https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide)
 
 ### Examples
