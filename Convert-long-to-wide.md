@@ -1,4 +1,4 @@
-Concerto saves data in long format like this (from Default Data Table):
+Concerto saves data in long format like this (Example from **default data table**):
 
 ![](http://www.davidstillwell.co.uk/images/concerto/long_data.jpg)
 
