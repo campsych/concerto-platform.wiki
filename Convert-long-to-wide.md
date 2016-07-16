@@ -7,5 +7,13 @@ There are good reasons for this. Long format is better for databases because if 
 So how do you convert the resulting data to wide format, ready to analyse? Most statistical packages will have options for this. One way to do it in R is:
 
 
+    #import data
+    mydata  = read.csv('C:/Users/David/Desktop/default_data_table.csv', as.is=TRUE, stringsAsFactors=FALSE) 
+    
+    #tidyr has a nice function to do reshaping
+    library(tidyr) 
+    
+    #convert to wide data
+    mydata_wide = spread(mydata, name, value) 
 
-And here's the example default_data_table.csv file.
+And here's the example [default_data_table.csv](http://www.davidstillwell.co.uk/images/concerto/default_data_table.csv) file.
