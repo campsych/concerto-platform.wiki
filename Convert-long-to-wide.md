@@ -1,0 +1,15 @@
+Concerto saves data in long format like this (from Default Data Table):
+
+http://www.davidstillwell.co.uk/images/concerto/long_data.jpg
+
+There a good reasons for this. Long format is better for databases because if there's a new question you don't need to change the structure of the database. This is important if you've got a large dataset because it can take a long time to change the database structure, during which the database is unavailable for use.
+
+So how do you convert it to wide format? Most statistical packages will have options for this. The R code to do it is:
+
+`
+
+
+
+`
+
+And here's the example default_data_table.csv file.
