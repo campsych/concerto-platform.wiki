@@ -1,6 +1,6 @@
 Concerto saves data in long format like this (from Default Data Table):
 
-http://www.davidstillwell.co.uk/images/concerto/long_data.jpg
+![](http://www.davidstillwell.co.uk/images/concerto/long_data.jpg)
 
 There a good reasons for this. Long format is better for databases because if there's a new question you don't need to change the structure of the database. This is important if you've got a large dataset because it can take a long time to change the database structure, during which the database is unavailable for use.
 
