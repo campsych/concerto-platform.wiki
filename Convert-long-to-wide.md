@@ -16,4 +16,4 @@ So how do you convert the resulting data to wide format, ready to analyse? Most 
     #convert to wide data
     mydata_wide = spread(mydata, name, value) 
 
-And here's the example [default_data_table.csv](http://www.davidstillwell.co.uk/images/concerto/default_data_table.csv) file.
+And here's the example [default_data_table.csv](http://www.davidstillwell.co.uk/images/concerto/default_data_table.csv) file that is screenshotted above.
