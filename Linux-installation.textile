@@ -9,7 +9,7 @@ h3. Requirements:
 ** POSIX needs to be enabled
 ** php.ini needs to have the date.timezone setting
 * *MySQL v5+*
-* *R v3+*
+* *R v3+* (all R packages should be installed as a root user)
 ** rjson package
 ** RMySQL package (will require *libmysqlclient-dev* apt package)
 ** session package
