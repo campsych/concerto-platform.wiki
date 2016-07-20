@@ -37,3 +37,7 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "Start Session node":https://github.com/campsych/concerto-platform/wiki/Start-Session-node
 ** "Merge Lists node":https://github.com/campsych/concerto-platform/wiki/Merge-Lists-node
 ** "Random Branch node":https://github.com/campsych/concerto-platform/wiki/Random-Branch-node
+* API
+** "Creating Authorized Client":https://github.com/campsych/concerto-platform/wiki/Creating-Authorized-Client
+** "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token
+** "API Requests":https://github.com/campsych/concerto-platform/wiki/API-Requests
