@@ -1,0 +1,2 @@
+By using Concerto Platform API you can perform **CRUD** (Create, Read, Update, Delete) operations on your data tables. You need to have valid *access token* to be able to do API requests. See "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token for how to obtain one.
+
