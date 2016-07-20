@@ -1,2 +1,61 @@
-By using Concerto Platform API you can perform **CRUD** (Create, Read, Update, Delete) operations on your data tables. You need to have valid *access token* to be able to do API requests. See "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token for how to obtain one.
+By using Concerto Platform API you can perform **CRUD** (Create, Read, Update, Delete) operations on your data tables. You need to have valid *access token* to be able to do API requests. 
+See "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token for how to obtain one.
 
+In each API request you make you need to include your *access token* in request header:
+*Authorization*: Bearer [your access token]
+Where *'Authorization'* is header key and 'Bearer [your access token]' is header value.
+
+
+Let's imagine we have a table named *responses* with following structure:
+
+* id (bigint)
+* answer (text)
+* date (date)
+* correct (boolean)
+
+h3. Reading Collection
+
+* Request:
+*GET /api/data/responses*
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with whole collection
+
+h3. Reading Specific Record
+
+* Request:
+*GET /api/data/responses/[id]*
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with single element: requested object
+
+h3. Inserting New Record
+
+* Request:
+*POST/PUT /api/data/responses*
+content type: application/json
+body: JSON object representing record to insert
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with single element: inserted object
+
+h3. Updating Existing Record
+
+* Request:
+*POST/PUT /api/data/responses/[id]*
+content type: application/json
+body: JSON object representing new field values of updated record
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with single element: updated record
+
+h3. Deleting Existing Record
+
+* Request:
+*DELETE /api/data/responses/[id]*
+* Success Response:
+code: 200
