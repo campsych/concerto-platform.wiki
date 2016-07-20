@@ -1,8 +1,8 @@
-If you encounter any issues while running Concerto Platform please submit issue report. You can do it from here: https://github.com/campsych/concerto-platform/issues/new
+If you encounter any issues while running Concerto Platform please submit an issue report. You can do it from here: https://github.com/campsych/concerto-platform/issues/new
 
-To speed up issue removal, please include as many informations as possible in your issue report. You can use your browser to monitor any potentional client-side and server-side problems.
+To speed up our ability to help you, please include as much information as possible in your issue report. You can use your browser to monitor any potential client-side and server-side problems.
 
-### How to check for clients-side errors (in Chrome)
+### How to check for client-side errors (in Chrome)
 
 1. Run Chrome
 1. Start **'Developer Tools'** (press F12)
@@ -16,7 +16,7 @@ To speed up issue removal, please include as many informations as possible in yo
 1. Start **'Developer Tools'** (press F12)
 1. Enter Concerto Platform URL you want to open in **dev** mode (eg. http<nolink>://mydomain.com/**app_dev.php**/admin)
 1. Go to **'Network'** tab inside 'Developer Tools'
-1. Look for any failed request (in red) that returned **500** error code and click on it's name
+1. Look for any failed request (in red) that returned **500** error code and click on its name
 1. Check response **'Preview'** (you should get parsed HTML response with error description)
 
 ### Running Concerto Platform in debug mode
