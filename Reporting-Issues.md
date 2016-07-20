@@ -22,7 +22,7 @@ To speed up our ability to help you, please include as much information as possi
 ### Running Concerto Platform in debug mode
 
 Concerto Platform can be run in debug mode by inserting **app_dev.php** to your request URL. E.g. http<nolink>://mydomain.com/**app_dev.php**/admin. 
-By default dev mode can only be run from the same machine where your Concerto Platform instance is installed. If you can't run it from localhost you can temporary disable this restriction. To do so **comment out lines 16 and 17** from **web/app_dev.php** file:
+By default dev mode can only be run from the same machine where your Concerto Platform instance is installed. If you can't run it from localhost you can temporarily disable this restriction. To do so **comment out lines 16 and 17** from **web/app_dev.php** file:
 
 <pre>
 //header('HTTP/1.0 403 Forbidden');
