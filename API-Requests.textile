@@ -22,6 +22,26 @@ code: 200
 content type: application/json
 body: JSON array with whole collection
 
+h3. Reading Filtered Collection
+
+You can apply any field based filter to your query. Using our demonstration table *'responses'* you might want to read only correct responses with date starting from 2016-07-20. To do this, perform following request:
+
+* Request:
+*GET /api/data/responses?correct=true&date>=2016-07-20*
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with matching records
+
+Allowed filter operators:
+
+* *=* : equal
+* *!=* : not equal
+* *>=* : equal or greater
+* *<=* : equal or lesser
+
+Filters must be entered as URL parameters after *?* character in URL. Field name must always be on the left side, followed by operator, followed by value. Multiple filters can only be connected by *AND* logical operator represented in URL by *&* character.
+
 h3. Reading Specific Record
 
 * Request:
