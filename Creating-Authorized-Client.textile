@@ -2,4 +2,10 @@ Concerto Platform uses "FOSOAuthServerBundle":https://github.com/FriendsOfSymfon
 
 To start using API you need to have authorized client that will be able to request access token. You can use Symfony command to create a client:
 
-<notextile><pre>php app/console oauth-server:client:create --redirect-uri=[enter your redirect uri] --grant-type=token --grant-type=client_credentials</pre></notextile>
+<pre>php app/console oauth-server:client:create --redirect-uri=[enter your domain here] --grant-type=token --grant-type=client_credentials</pre>
+
+When entered you should see output similar to below:
+
+<pre>Added a new client with public id 1_66nqduu15n8cwg8404oskkoogw0o8kww84w0osokc000sg0k48, secret 3fyy0juf8t8gkwg0880gooswcc00cwkww8ck8w4040sow08occ</pre>
+
+You need to note down both your client public id and client secret, as you will later need it to obtain API access token.
