@@ -6,4 +6,6 @@ We have created an installer to run Concerto on your local computer. Please note
 
 Concerto relies on many other open-source dependencies to make it run (e.g. MySQL database, R itself, and various R packages). The procedure for installation is that it will install these dependencies one by one, and each dependency will run its own installer. So you'll see them get checked off one at a time.
 
+![](http://www.davidstillwell.co.uk/images/concerto/concerto_launcher.png)
+
 When you have read the above: **[Download Here]( http://concertoplatform.com/installers/concertolauncher/x64/setup.exe)**
