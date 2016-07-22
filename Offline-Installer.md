@@ -1,0 +1,7 @@
+We have created an installer to run Concerto on your local computer. Please note:
+
+* It's an early beta version. We've installed it on approximately 10 different computers so far. Please [report any issues](https://github.com/campsych/concerto-platform/wiki/Reporting-Issues).
+* It only runs on Windows 64 bit operating systems. This includes Windows tablets that run full versions of Windows OS.
+* If you run antivirus software, it is very likely it will say that our installer file isn't "trusted." Basically we haven't paid the fee to become trusted yet. So in order to make it run you'll have to disable your antivirus while you run the installer.
+
+When you have read the above: **[Download Here]( http://concertoplatform.com/installers/concertolauncher/x64/setup.exe)**
