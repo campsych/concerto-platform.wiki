@@ -10,7 +10,7 @@ Users first choose the emotion they're feeling, and then describe why they're fe
 ![](http://www.davidstillwell.co.uk/images/concerto/aurei_describe_why.png)
 
 # Minimum Concerto version
-Requires v5.0.beta.2.126 (newer versions do not include required functions).
+Requires v5.0.beta.2.126 (older versions do not include required functions).
 
 # How to use node
 * [Import the Aurei node](https://github.com/campsych/concerto-platform/wiki/Importing-and-exporting)
