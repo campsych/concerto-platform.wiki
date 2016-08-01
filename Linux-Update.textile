@@ -1,3 +1,5 @@
+**Concerto v4 and earlier can't be upgraded to version v5. If you currently have older version than v5 installed, you need to perform a new, clean installation. Please see: "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation**
+
 Concerto Platform is in active development and is changing constantly. It's highly recommended to use the latest version of Concerto Platform. 
 Let's assume that you vhost root directory is */var/www/vhosts/concerto/*
 To perform an upgrade you need to:
