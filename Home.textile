@@ -7,6 +7,7 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation (for server admins)
 ** "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Linux-Update
 ** "Offline Installer":https://github.com/campsych/concerto-platform/wiki/Offline-Installer (for Windows 64 bit, to install Concerto offline on your local computer)
+** "Importing Concerto Platform v4 tests into v5":https://github.com/campsych/concerto-platform/wiki/tests-v4-v5
 * Collaboration with Concerto Platform:
 ** "Pull Requests":https://github.com/campsych/concerto-platform/wiki/Pull-Requests
 ** "Reporting Issues":https://github.com/campsych/concerto-platform/wiki/Reporting-Issues
