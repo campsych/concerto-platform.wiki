@@ -14,7 +14,7 @@ Requires v5.0.beta.2.126 (older versions do not include required functions).
 
 # How to use node
 * [Import the Aurei node](https://github.com/campsych/concerto-platform/wiki/Importing-and-exporting)
-* You will also need to upload the 14 png image files to your Concerto Files tab.
+* Upload the 14 png image files to your Concerto Files tab.
 * Add the Aurei node into your test's flow (make sure you add aurei, not source_aurei).
 * Set the parameters you want
 * Once you run the Aurei node in a test, it will automatically create a table called aurei_data_table to store the results.
