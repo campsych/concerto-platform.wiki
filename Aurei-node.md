@@ -1,5 +1,5 @@
 # Description of Node
-[Aurei](http://www.aurei7.com) is an app that lets users track their emotions. The emotion reporting UX has been copied onto Concerto so that test creators can administer users tests where users report their emotional state.
+[Aurei](http://www.aurei7.com) is an app that lets users track their emotions. The emotion reporting UX has been copied onto Concerto so that test creators can administer tests where users report their emotional state.
 
 Users first choose the emotion they're feeling, and then describe why they're feeling that way with text and using tags. Test creators can set a list of pre-defined tags from the user to choose from and/or allow the user to enter their own.
 
