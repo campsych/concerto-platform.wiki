@@ -23,6 +23,7 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "How to import and export objects":https://github.com/campsych/concerto-platform/wiki/Importing-and-exporting (how to share your tests or templates with other Concerto developers)
 ** "How to pass a parameter in the URL":https://github.com/campsych/concerto-platform/wiki/Passing-URL-parameters
 ** "How to convert long Concerto data to wide data":https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide
+** "How to upload files":https://github.com/campsych/concerto-platform/wiki/Uploading-files
 * Starter Content Nodes: (wiki pages mostly still under construction)
 ** "Info node":https://github.com/campsych/concerto-platform/wiki/Info-node
 ** "Consent node":https://github.com/campsych/concerto-platform/wiki/Consent-node
