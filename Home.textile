@@ -7,7 +7,6 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation (for server admins)
 ** "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Linux-Update
 ** "Native Windows Installer":https://github.com/campsych/concerto-platform/wiki/Native-Windows-Installer (for Windows 64 bit, to install Concerto offline on your local computer)
-** "Importing Concerto Platform v4 tests into v5":https://github.com/campsych/concerto-platform/wiki/Importing-Concerto-Platform-v4-tests-into-v5
 * Collaboration with Concerto Platform:
 ** "Pull Requests":https://github.com/campsych/concerto-platform/wiki/Pull-Requests
 ** "Reporting Issues":https://github.com/campsych/concerto-platform/wiki/Reporting-Issues
@@ -25,6 +24,7 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "How to convert long Concerto data to wide data":https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide
 ** "How to upload files":https://github.com/campsych/concerto-platform/wiki/Uploading-files
 ** "How to include external JS libraries":https://github.com/campsych/concerto-platform/wiki/Including-JS-libraries (like MathJax)
+** "How to import Concerto v4 tests into v5":https://github.com/campsych/concerto-platform/wiki/Importing-Concerto-Platform-v4-tests-into-v5
 * Starter Content Nodes: (wiki pages mostly still under construction)
 ** "Info node":https://github.com/campsych/concerto-platform/wiki/Info-node
 ** "Consent node":https://github.com/campsych/concerto-platform/wiki/Consent-node
