@@ -21,4 +21,4 @@ For [MathJax](https://www.mathjax.org/) the code looks like this:
           }; 
     </script>
 
-Please note that some JS libraries are already included in Concerto, such as JQuery.
+Please note that some JS libraries are already included in Concerto, such as JQuery, so there is no need to add them.
