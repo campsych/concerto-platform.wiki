@@ -20,3 +20,5 @@ For [MathJax](https://www.mathjax.org/) the code looks like this:
             tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
           }; 
     </script>
+
+Please note that some JS libraries are already included in Concerto, such as JQuery.
