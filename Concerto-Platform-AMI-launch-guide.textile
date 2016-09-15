@@ -64,7 +64,9 @@ Congratulations! You've just set up your own independent server with Concerto Pl
 
 h3. Tips
 
-* Concerto also has a 'dev' branch, which has the latest development version. If you need the very latest untested possibly buggy Concerto then run the following code in the 'configure instance details' step:
+h4. How to Install the Dev Branch
+
+Concerto also has a *dev* branch, which has the latest development version. If you need the very latest untested possibly buggy Concerto then run the following code in the 'configure instance details' step:
 
 <pre><code>#!/bin/bash
 export HOME=/root
@@ -75,5 +77,7 @@ sh /var/www/html/update.sh
 Rscript -e "install.packages(c('catR','digest','ggplot2'), repos='https://www.stats.bris.ac.uk/R/')"
 php /var/www/html/concerto-platform/app/console concerto:content:import --convert</code></pre>
 
-* You can install any R package you want, when logged in to SSH. For example if you want to install *catR* R package, enter following command:
+h4. How to Install Packages
+
+You can install any R package you want, when logged in to SSH. For example if you want to install *catR* R package, enter following command:
 <notextile><pre>sudo Rscript -e "install.packages('catR',repos='https://www.stats.bris.ac.uk/R/')"</pre></notextile>
