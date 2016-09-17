@@ -17,7 +17,7 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 * In Depth Information and Guides on Test Creation:
 ** "How to check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
 ** "How to validate a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
-** "How to upload items":https://github.com/campsych/concerto-platform/wiki/Item-uploading
+** "How to upload items":https://github.com/campsych/concerto-platform/wiki/Item-uploading (including a video tutorial)
 ** "How templates work":https://github.com/campsych/concerto-platform/wiki/Templates-introduction (how to change how your test looks)
 ** "How to import and export objects":https://github.com/campsych/concerto-platform/wiki/Importing-and-exporting (how to share your tests or templates with other Concerto developers)
 ** "How to pass a parameter in the URL":https://github.com/campsych/concerto-platform/wiki/Passing-URL-parameters
