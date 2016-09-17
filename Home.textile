@@ -1,4 +1,5 @@
-h3. Welcome to Concerto Platform!
+<p align="right"><img src="http://www.davidstillwell.co.uk/images/concerto/ConcertoLogo.png" /></p>
+h3. Concerto Platform Documentation
 
 Concerto v5 is in open beta right now. The build is stable; you can install Concerto and create tests, and we've already run projects testing thousands of people. Through the beta we're improving the UX for test creation and also adding more tutorial materials to this wiki. If you'd like newsletter updates about Concerto's progress towards full release, enter your email at: "ConcertoPlatform.com":http://www.concertoplatform.com
 
