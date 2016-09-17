@@ -6,10 +6,11 @@ There are two places to upload new items:
 The second option is a little more tricky, but it has the advantage that the same item bank can be used across multiple nodes.
 
 ## (1) Upload items within a specific node
-* [Watch this video tutorial that explains how to add items from a CSV.](https://github.com/campsych/concerto-platform/wiki/Uploading-Items-Video-Tutorial)
 * Nodes that require item banks will have sections in the wizard to input items. One option is to enter items 'directly.'
 * In this case you can either enter the items by typing in the boxes. Or you can upload items using the 'Upload CSV' button at the top of the page.
-* Uploading a CSV file will append data to the end of the existing table. In other words, if you want to completely replace your item bank then delete all the data first and then upload the new items.
+* Watch this video tutorial that explains how to add items from a CSV:
+[![Concerto v5 Uploading Items Tutorial](http://www.davidstillwell.co.uk/images/concerto/uploading_items_vid_preview.png)](https://github.com/campsych/concerto-platform/wiki/Uploading-Items-Video-Tutorial "Concerto v5 Uploading Items Tutorial")
+* Uploading a CSV file will append data to the end of the existing table. In other words, if you want to completely replace your item bank then remove all the rows first and then upload the new items.
 
 ## (2) Upload items to the 'Data Tables' tab
 * Go to the 'Data Tables' tab.
