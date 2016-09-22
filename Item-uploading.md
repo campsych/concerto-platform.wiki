@@ -26,4 +26,4 @@ The second option is a little more tricky, but it has the advantage that the sam
 
 ## Tips
 * Unless you've changed the default, then Concerto will use MySQL tables to store data. Bear that in mind when you're choosing data types.
-* If you have trouble uploading items with non-English characters, it's probably because your file isn't using the right encoding. Try opening it in NotePad and then saving the .csv file with UTF-8 encoding.
+* If you have trouble uploading items with non-English characters, it's probably because your file isn't using the right encoding (e.g. when saving a .csv file in Excel). Try opening the .csv file in NotePad and then saving it with UTF-8 encoding.
