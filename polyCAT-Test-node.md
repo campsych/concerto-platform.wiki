@@ -8,11 +8,15 @@ Various stopping rules, or combinations of stopping rules, can be used to decide
 
 ### Tips to Use Node
 
- * There are more spaces for **threshold parameters** than are required (e.g. in the PCM model you need 1 fewer threshold parameter than number of response options - so if you have 4 response options you'll have 3 threshold parameters). In the Concerto table, the first threshold parameter should be blank. So if you had 4 response options then the parameters would be something like this:
+#### Threshold Parameters
+
+There are more spaces for threshold parameters than are required (e.g. in the PCM model you need 1 fewer threshold parameter than number of response options - so if you have 4 response options you'll have 3 threshold parameters). In the Concerto table, the first threshold parameter should be blank. So if you had 4 response options then the parameters would be something like this:
 
 `"blank", -.5, 0, 0.5`
 
- * If you have **disordered thresholds**, then you should give both thresholds the same parameter value, e.g:
+#### Disordered Thresholds
+
+If you have disordered thresholds, then you should give both thresholds the same parameter value, e.g:
 
 `"blank", -.5, 0, 0`
 
