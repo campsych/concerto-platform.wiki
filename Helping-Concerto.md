@@ -14,7 +14,7 @@ You can help us in the following ways:
 
 5. If you're a designer, you could [create a new CSS template](https://github.com/campsych/concerto-platform/wiki/Templates-introduction) to enable users to select a new look-and-feel for their test.
 
-6. We're also looking for designers to help us improve Concerto's test creation user experience. If you are one then we've love to [hear from you](http://concertoplatform.com/contact.php).
+6. We're also looking for designers to help us improve Concerto's test creation user experience to make it as simple and intuitive as possible. If you are one then we've love to [hear from you](http://concertoplatform.com/contact.php).
 
 7. If you're a programmer and interested in creating new features for the platform then we'd love to [hear from you](http://concertoplatform.com/contact.php).
 
