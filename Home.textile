@@ -8,10 +8,10 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Linux-Update
 ** "Native Windows Installer":https://github.com/campsych/concerto-platform/wiki/Native-Windows-Installer (for Windows 64 bit, to install Concerto offline on your local computer)
 * Collaboration with Concerto Platform:
+** "How you can help Concerto":https://github.com/campsych/concerto-platform/wiki/Helping-Concerto
 ** "Pull Requests":https://github.com/campsych/concerto-platform/wiki/Pull-Requests
 ** "Reporting Issues":https://github.com/campsych/concerto-platform/wiki/Reporting-Issues
 ** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
-** "How you can help Concerto":https://github.com/campsych/concerto-platform/wiki/Helping-Concerto
 * Video Tutorials for Simple Tests:
 ** "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 ** "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
