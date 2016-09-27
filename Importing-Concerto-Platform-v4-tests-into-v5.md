@@ -12,7 +12,7 @@ You can do that by **exporting it to CSV** from v4 and **uploading it from CSV**
 If you referenced any of your objects in your v4 test code by name (e.g. concerto.template.show("intro", ...)), you should use the same name for your object in new version.
 If you used numeric id to reference your objects (e.g. concerto.template.show(1, ...)), you should keep in mind that in new version the ids of your objects will most probably be different so you need to either change the id or use object name as reference.
 
-### Known compatibility issues that requires manual edit
+### Known compatibility issues that require manual edit
 * concerto.template.show R function:
     * **v4**: concerto.template.show(**HTML**, ...)
     * **v5**: concerto.template.show(**html**, ...)
