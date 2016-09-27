@@ -73,7 +73,7 @@ This gives you access to the nodes and wizards we've already created e.g. CAT no
 
 Import example content by running:
 <notextile><pre>cd /var/www/vhosts/concerto
-php app/console concerto:content:import</pre></notextile>
+php app/console concerto:content:import --convert</pre></notextile>
 
 h3. Launching Concerto Platform
 
