@@ -19,6 +19,10 @@ cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/public/angularjs
 bower install</pre></notextile>
 # Install Concerto R package
 <notextile><pre>sudo R CMD INSTALL /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5</pre></notextile>
+# Updating starter content:
+*It's highly recommended to backup your database before performing this step!*
+<notextile><pre>cd /var/www/vhosts/concerto/
+php app/console concerto:content:import --convert</pre></notextile>
 # Final Concerto setup:
 <notextile><pre>
 php app/console concerto:setup
