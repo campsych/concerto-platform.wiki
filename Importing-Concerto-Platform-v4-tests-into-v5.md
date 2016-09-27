@@ -28,6 +28,6 @@ If you used numeric id to reference your objects (e.g. concerto.template.show(1,
 * javascript function to manually submit a view template:
     * **v4**: test.submit(buttonPressed, isTimeout)
     * **v5**: testRunner.submitView(buttonPressed, isTimeout, data)
-* Last button pressed:
-    * **v4**: Returned by concerto.template.show function as response$LAST_PRESSED_BUTTON_NAME
-    * **v5**: Returned by the concerto.template.show function as response$buttonPressed
+* Last button pressed returned by concerto.template.show function:
+    * **v4**: response$LAST_PRESSED_BUTTON_NAME
+    * **v5**: response$buttonPressed
