@@ -16,6 +16,7 @@ h3. Requirements:
 ** catR (required for starter content to work)
 ** digest (required for starter content to work)
 ** ggplot2 (required for starter content to work)
+** base64enc (required for starter content to work)
 * *Apache v2+*
 ** mod rewrite
 
