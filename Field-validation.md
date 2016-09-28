@@ -21,3 +21,13 @@ Actually the e-mail address example above is very simple; it only checks if the 
 `grepl("\\<[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\>", as.character(email_address), ignore.case=TRUE)`
 
 If you copy the code above into the 'validation' field then basically it'll check that the email_address form field contains something@something.something
+
+**Q. How do I do better age verification?**
+
+The best method is get the user to enter their DoB in three drop-down lists, i.e. one for date, month, year of birth. If you're simply getting a user to complete a blank space with their age, then this will help:
+
+`grepl("^[0-9]*$", as.character(age), ignore.case=TRUE)`
+
+It ensures that there are only numbers in the box. It allows a blank response though. If you need the user to enter at least one number then change the * to a +
+
+It is shamelessly stolen from this [StackOverflow question](http://stackoverflow.com/questions/19715303/regex-that-accepts-only-numbers-0-9-and-no-characters).
