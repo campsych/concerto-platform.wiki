@@ -10,4 +10,6 @@ Concerto relies on many other open-source dependencies to make it run (e.g. MySQ
 
 ![](http://www.davidstillwell.co.uk/images/concerto/concerto_launcher.png)
 
+Once you've installed Concerto, the default username/password to log in is always admin/admin
+
 When you have read the above: **[Download Here]( http://concertoplatform.com/installers/concertolauncher/x64/setup.exe)**
