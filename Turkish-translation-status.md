@@ -1,4 +1,4 @@
-Missing entries in **dev** branch as of 30.09.2016:
+Missing entries in **dev** branch:
 
 * src/Concerto/PanelBundle/Resources/translations:
 
