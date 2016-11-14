@@ -38,7 +38,7 @@ You need to have *git* installed to be able to do it, you can install it with:
 <notextile><pre>cp /var/www/vhosts/concerto/app/config/parameters.yml.dist /var/www/vhosts/concerto/app/config/parameters.yml
 cp /var/www/vhosts/concerto/app/config/parameters_nodes.yml.dist /var/www/vhosts/concerto/app/config/parameters_nodes.yml
 cp /var/www/vhosts/concerto/app/config/parameters_test_runner.yml.dist /var/www/vhosts/concerto/app/config/parameters_test_runner.yml
-cp /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist</pre></notextile>
+cp /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist /var/www/vhosts/concerto/app/config/parameters_uio.yml</pre></notextile>
 ** edit newly created files above
 # Install PHP dependencies
 ** install composer: 
