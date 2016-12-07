@@ -1,4 +1,4 @@
-The installation below will be based on Debian/Ubuntu Linux distribution and will assume Apache is your web server and MySQL is your database.
+The installation below will be based on Debian/Ubuntu Linux distribution and will assume Apache is your web server, MySQL is your database server and you already have created a database for Concerto Platform.
 For simplicity let's assume that your initial vhost document root is */var/www/vhosts/concerto*.
 
 h3. Requirements:
