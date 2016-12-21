@@ -31,6 +31,7 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "How to upload files":https://github.com/campsych/concerto-platform/wiki/Uploading-files-and-referring-to-them-in-your-code
 ** "How to include external JS libraries":https://github.com/campsych/concerto-platform/wiki/Including-JS-libraries (like MathJax)
 ** "How to import Concerto v4 tests into v5":https://github.com/campsych/concerto-platform/wiki/Importing-Concerto-Platform-v4-tests-into-v5
+** "How to create a button that runs JavaScript before submitting":https://github.com/campsych/concerto-platform/wiki/Button-that-runs-js-before-submitting
 * Starter Content Nodes: (wiki pages mostly still under construction)
 ** "Info node":https://github.com/campsych/concerto-platform/wiki/Info-node
 ** "Consent node":https://github.com/campsych/concerto-platform/wiki/Consent-node
