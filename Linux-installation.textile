@@ -1,6 +1,3 @@
-The installation below will be based on Debian/Ubuntu Linux distribution and will assume Apache is your web server, MySQL is your database server and you already have created a database for Concerto Platform.
-For simplicity let's assume that your initial vhost document root is */var/www/vhosts/concerto*.
-
 h3. Requirements:
 
 * *PHP v5.4+*
@@ -22,25 +19,42 @@ h3. Requirements:
 
 h3. Installation steps:
 
+The installation below will be based on following assumptions:
+* OS: *Ubuntu 16.04*
+* web server: *Apache*
+* database server: *MySQL*
+* installation path: */var/www/vhosts/concerto*
+
 **Commands that are not prefixed with __sudo__ should not be run as root user.**
 
+# Install apt packages:
+<notextile><pre>apt-get -y install mysql-server libmysqlclient-dev apache2 r-base r-base-dev git curl npm libapache2-mod-php7.0 php7.0 php7.0-mysql php-xml</pre></notextile>
 # Copy Concerto Platform source files into your vhost root directory either by:
 ** Downloading ziped Concerto Platform source package and extracting it
 ** or cloning git repository:
-<notextile><pre>git clone https://github.com/campsych/concerto-platform.git</pre></notextile>
-You need to have *git* installed to be able to do it, you can install it with:
-<notextile><pre>sudo apt-get install git</pre></notextile>
+<notextile><pre>git clone https://github.com/campsych/concerto-platform.git /var/www/vhosts/concerto</pre></notextile>
 # Set up your vhost
-** change your vhost document root to: */var/www/vhosts/concerto/web*
-** make sure that your Directory directive contains *AllowOverride All*
+** change your vhost document root to: */var/www/vhosts/concerto/web*:
+<notextile><pre>DocumentRoot /var/www/vhosts/concerto/web</pre></notextile>
+** make sure that your Directory directive contains *AllowOverride All*:
+<notextile><pre>&lt;Directory /var/www/vhosts/concerto/web&gt;
+   AllowOverride All
+&lt;/Directory&gt;</pre></notextile>
+# Create database named *concerto*:
+** <notextile><pre>mysql -uroot -proot -e -e "CREATE DATABASE concerto CHARACTER SET utf8 COLLATE utf8_general_ci"</pre></notextile>Remember to replace MySQL user and password above with proper values.
 # Edit configuration files:
 ** copy config files:
 <notextile><pre>cp /var/www/vhosts/concerto/app/config/parameters.yml.dist /var/www/vhosts/concerto/app/config/parameters.yml
 cp /var/www/vhosts/concerto/app/config/parameters_nodes.yml.dist /var/www/vhosts/concerto/app/config/parameters_nodes.yml
 cp /var/www/vhosts/concerto/app/config/parameters_test_runner.yml.dist /var/www/vhosts/concerto/app/config/parameters_test_runner.yml
 cp /var/www/vhosts/concerto/app/config/parameters_uio.yml.dist /var/www/vhosts/concerto/app/config/parameters_uio.yml</pre></notextile>
-** edit newly created files above
+** edit newly created files above, usually editing just *parameters.yml* and setting values of settings below should be enough:
+<notextile><pre>database_name: concerto
+database_user: root
+database_password: root</notextile></pre>Remember to replace MySQL user and password above with proper values.
 # Install PHP dependencies
+** change directory to your installation path:
+<notextile><pre>cd /var/www/vhosts/concerto</pre></notextile>
 ** install composer: 
 <notextile><pre>curl -s http://getcomposer.org/installer | php</pre></notextile>
 ** install PHP dependencies
@@ -71,7 +85,6 @@ php app/console concerto:r:cache</pre></notextile>
 where *www-data* should be replaced with your web user and */var/www/vhosts/concerto* should be replaced with your installation path.
 # Starter content:
 This gives you access to the nodes and wizards we've already created e.g. CAT node. It's technically optional if you want to create all of your own content from scratch, but we highly recommend it.
-
 Import example content by running:
 <notextile><pre>cd /var/www/vhosts/concerto
 php app/console concerto:content:import --convert</pre></notextile>
