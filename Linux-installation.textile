@@ -40,6 +40,8 @@ The installation below will be based on following assumptions:
 <notextile><pre>&lt;Directory /var/www/vhosts/concerto/web&gt;
    AllowOverride All
 &lt;/Directory&gt;</pre></notextile>
+** restart Apache server
+<notextile><pre>service apache2 restart</pre></notextile>
 # Create database named *concerto*:
 ** <notextile><pre>mysql -uroot -proot -e -e "CREATE DATABASE concerto CHARACTER SET utf8 COLLATE utf8_general_ci"</pre></notextile>Remember to replace MySQL user and password above with proper values.
 # Edit configuration files:
