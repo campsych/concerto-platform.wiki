@@ -8,6 +8,7 @@ h3. Requirements:
 * *MySQL v5+*
 * *R v3+* (all R packages should be installed as a root user)
 ** rjson package
+** jsonlite package
 ** RMySQL package (will require *libmysqlclient-dev* apt package)
 ** session package
 ** catR (required for starter content to work)
