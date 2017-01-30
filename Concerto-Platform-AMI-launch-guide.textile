@@ -23,8 +23,8 @@ h3. Launch Instance
 ** Paste following script into *User Data*:
 <notextile><pre>#!/bin/bash
 export HOME=/root
-sh /var/www/html/update.sh
 Rscript -e "install.packages(c('catR','digest','ggplot2','jsonlite'), repos='https://www.stats.bris.ac.uk/R/')"
+sh /var/www/html/update.sh
 php /var/www/html/concerto-platform/app/console concerto:content:import --convert</pre></notextile>
 This script will update Concerto Platform to latest version and import starter content to your instance.
 ** Press *Next: Add Storage* button
@@ -73,8 +73,8 @@ export HOME=/root
 cd /var/www/html/concerto-platform
 git fetch origin
 git checkout -b dev origin/dev
-sh /var/www/html/update.sh
 Rscript -e "install.packages(c('catR','digest','ggplot2','base64enc','jsonlite'), repos='https://www.stats.bris.ac.uk/R/')"
+sh /var/www/html/update.sh
 php /var/www/html/concerto-platform/app/console concerto:content:import --convert</code></pre>
 
 h4. How to Install Packages
