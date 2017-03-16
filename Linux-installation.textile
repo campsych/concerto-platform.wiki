@@ -29,7 +29,7 @@ The installation below will be based on following assumptions:
 **Commands that are not prefixed with __sudo__ should not be run with elevated privileges/as a super user.**
 
 # Install apt packages:
-<notextile><pre>apt-get -y install mysql-server libmysqlclient-dev apache2 r-base r-base-dev git curl npm libapache2-mod-php7.0 php7.0 php7.0-mysql php-xml</pre></notextile>
+<notextile><pre>sudo apt-get -y install mysql-server libmysqlclient-dev apache2 r-base r-base-dev git curl npm libapache2-mod-php7.0 php7.0 php7.0-mysql php-xml</pre></notextile>
 # Copy Concerto Platform source files into your vhost root directory either by:
 ** Downloading ziped Concerto Platform source package and extracting it
 ** or cloning git repository:
