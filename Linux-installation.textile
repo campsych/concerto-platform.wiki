@@ -26,7 +26,7 @@ The installation below will be based on following assumptions:
 * database server: *MySQL*
 * installation path: */var/www/vhosts/concerto*
 
-**Commands that are not prefixed with __sudo__ should not be run as root user.**
+**Commands that are not prefixed with __sudo__ should not be run with elevated privileges/as a super user.**
 
 # Install apt packages:
 <notextile><pre>apt-get -y install mysql-server libmysqlclient-dev apache2 r-base r-base-dev git curl npm libapache2-mod-php7.0 php7.0 php7.0-mysql php-xml</pre></notextile>
