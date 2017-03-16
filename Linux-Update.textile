@@ -4,6 +4,8 @@ Concerto Platform is in active development and is changing constantly. It's high
 Let's assume that you vhost root directory is */var/www/vhosts/concerto/*
 To perform an upgrade you need to:
 
+**Commands that are not prefixed with __sudo__ should not be run with elevated privileges/as a super user.**
+
 # Change your working directory to your vhost root directory:
 <notextile><pre>cd /var/www/vhosts/concerto/</pre></notextile>
 # Copy the latest source to your vhost root directory
