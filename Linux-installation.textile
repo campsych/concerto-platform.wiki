@@ -8,7 +8,7 @@ h3. Requirements:
 *** posix
 *** sockets
 *** xml
-** php.ini needs to have the date.timezone setting
+** php.ini needs to have the date.timezone setting set
 * *MySQL v5+*
 * *R v3+* (all R packages should be installed as a root user)
 ** rjson package
