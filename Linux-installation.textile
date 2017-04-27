@@ -1,9 +1,13 @@
 h3. Requirements:
 
 * *PHP v5.4+*
-** JSON needs to be enabled
 ** ctype needs to be enabled
-** POSIX needs to be enabled
+** extensions:
+*** curl
+*** json
+*** posix
+*** sockets
+*** xml
 ** php.ini needs to have the date.timezone setting
 * *MySQL v5+*
 * *R v3+* (all R packages should be installed as a root user)
