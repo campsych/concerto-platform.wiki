@@ -21,10 +21,6 @@ cd /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/public/angularjs
 bower install</pre></notextile>
 # Install Concerto R package
 <notextile><pre>sudo R CMD INSTALL /var/www/vhosts/concerto/src/Concerto/TestBundle/Resources/R/concerto5</pre></notextile>
-# Updating starter content:
-*It's highly recommended to backup your database before performing this step!*
-<notextile><pre>cd /var/www/vhosts/concerto/
-php app/console concerto:content:import --convert</pre></notextile>
 # Final Concerto setup:
 <notextile><pre>
 php app/console concerto:setup
@@ -32,3 +28,7 @@ php app/console concerto:r:cache</pre></notextile>
 *concerto:setup* command above will create some directories and files that will be owned by the user that run the command. These directories and files need to be writable by whatever web user you'll be using. If your web user is, for example, *www-data* and you didn't run the command as this user, you should make sure that all the files in your Concerto Platform installation directory are owned by your web user. You can do that with following command:
 <notextile><pre>sudo chown -R www-data:www-data /var/www/vhosts/concerto</pre></notextile>
 where *www-data* should be replaced with your web user and */var/www/vhosts/concerto* should be replaced with your installation path.
+# Updating starter content:
+*It's highly recommended to backup your database before performing this step!*
+<notextile><pre>cd /var/www/vhosts/concerto/
+php app/console concerto:content:import --convert</pre></notextile>
