@@ -8,6 +8,8 @@ We have created an installer to run Concerto on your local computer. Please note
 
 Concerto relies on many other open-source dependencies to make it run (e.g. MySQL database, R itself, and various R packages). The procedure for installation is that it will install these dependencies one by one, and each dependency will run its own installer. So you'll see them get checked off one at a time.
 
+Depending on your computer, Concerto often has to install a lot of different Microsoft Visual C++ Redistributables from different years. This can make it seem like installation is stuck in a loop, but if you look carefully you'll see that it's installing different ones each time.
+
 ![](http://www.davidstillwell.co.uk/images/concerto/concerto_launcher.png)
 
 Once you've installed Concerto, the default username/password to log in is always admin/admin
