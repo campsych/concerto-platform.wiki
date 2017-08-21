@@ -10,19 +10,19 @@ Here is a quick reference of some arithmetic and logical R operators that you mi
 
 Operator | Description
 ------------ | -------------
-\+ | Addition
-\- | Subtraction
-\* | Multiplication
-\/ | Division
-\< | Less than
-\<= | Less than or equal to
-\> | Greater than
-\>= | Greater than or equal to
-\== | Exactly equal to
-\!= | Not equal to
-\!x | Not x
-x\|y | x or y
-x&y | x and y
+\+ | addition
+\- | subtraction
+\* | multiplication
+\/ | division
+\< | less than
+\<= | less than or equal to
+\> | greater than
+\>= | greater than or equal to
+\== | exactly equal to
+\!= | not equal to
+\!x | not x
+x \| y | x or y
+x & y | x and y
 
 
 If you are running into any errors when using this node, here are some things you should check for:
@@ -32,7 +32,7 @@ If you are running into any errors when using this node, here are some things yo
 
 ### Examples
 
-# Display different versions of the test depending on gender
+#### Display different versions of the test depending on gender
 The flowchart below shows a simple test that is different depending on the participant's gender.
 
 Firstly, you have to specify the gender parameter that you will be using in your if statement conditional. For this, edit the form node accordingly
