@@ -6,7 +6,7 @@ The below screenshot shows validation for a form field named 'email_address'
 
 The critical point is that the 'validation' column needs to be an **R code conditional**, and the conditional needs to validate as TRUE in order for the form to be successfully validated:
 
-i.e. behind the scenes it does: if (condition) { continue with test } else { show validation error } 
+i.e. behind the scenes it does: if (condition) { continue with test } else { show validation error }
 
 Note that in the conditional you can use the name of any form fields you have created in the form. In the case above we're using the "email_address" form field and we're validating whether it's empty or not.
 
@@ -18,7 +18,9 @@ If the form is not successfully validated then the 'validation alert' will be di
 
 Actually the e-mail address example above is very simple; it only checks if the user has entered anything at all, so the user could still enter 'test' as their e-mail address. But since you can put any conditional statement in the 'validation' field, you can use any R function you want in there. Here's [some more advanced R e-mail address validation](http://www.r-bloggers.com/validating-email-adresses-in-r/) using grep:
 
-`grepl("\\<[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\>", as.character(email_address), ignore.case=TRUE)`
+```R
+grepl("\\<[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\>", as.character(email_address), ignore.case=TRUE)
+```
 
 If you copy the code above into the 'validation' field then basically it'll check that the email_address form field contains something@something.something
 
