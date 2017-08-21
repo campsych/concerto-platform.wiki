@@ -27,5 +27,5 @@ Note that you need to replace **id** with the name of your URL variable.
 
 This will take the id character string and convert it to an R list object which is then put into the database by the save data node.
 
-## What if the above is not working for creating Session ID?
+### What if the above is not working for creating Session ID?
 In some older versions of Concerto 5, the [start session node](https://github.com/campsych/concerto-platform/wiki/Start-Session-node) is required to create the session ID. Simply create the start session node and for 'Authorization type' choose 'None chosen' from the drop-down box. Participants will not be required to login or register, but the node will create a 'session' output that you can pass to your [save data node](https://github.com/campsych/concerto-platform/wiki/Save-Data-node), for example. This 'session' output will act as a URL parameter and create a unique session ID to track your respondents by.

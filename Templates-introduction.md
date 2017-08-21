@@ -4,14 +4,18 @@ Basically, the nodes that come with Concerto produce the HTML elements that are 
 
 So each node produces HTML with classes, like this:
 
-`<form type='submit' value='next' class='questionnaireButton' />`
+```HTML
+<form type='submit' value='next' class='questionnaireButton' />
+```
 
 Then if you go to the templates tab, edit the 'default_template', and switch to viewing the HTML code, you'll see that there is a lot of CSS code that determines how each element will appear. Code like:
 
-`.questionnaireButton {
+```CSS
+.questionnaireButton {
 font-size: 12;
 background-color: red;
-}`
+}
+```
 
 So if you want to change which elements are displayed on the page, you'll need to edit a node. If you want to change what the elements on the page look like, you'll need to edit a template.
 
