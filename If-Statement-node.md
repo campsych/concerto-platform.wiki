@@ -35,8 +35,16 @@ If you are running into any errors when using this node, here are some things yo
 #### Display different versions of the test depending on gender
 The flowchart below shows a simple test that is different depending on the participant's gender.
 
+![](http://nataliamladentseva.com/wp-content/uploads/2017/08/Screenshot-12.png)
+
 Firstly, you have to specify the gender parameter that you will be using in your if statement conditional. For this, edit the form node accordingly
+
+![](http://nataliamladentseva.com/wp-content/uploads/2017/08/Screenshot-10.png)
 
 And provide the necessary response options.
 
+![](http://nataliamladentseva.com/wp-content/uploads/2017/08/Screenshot-11.png)
+
 Secondly, ensure that the form 'response' output is linked to the 'databank' input of the if statement node and edit the 'if_statement' input accordingly.
+
+![](http://nataliamladentseva.com/wp-content/uploads/2017/08/Screenshot-14.png)
