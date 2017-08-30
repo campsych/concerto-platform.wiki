@@ -65,7 +65,7 @@ database_password: root</notextile></pre>Remember to replace MySQL user and pass
 ** install composer: 
 <notextile><pre>curl -s http://getcomposer.org/installer | php</pre></notextile>
 ** install PHP dependencies
-<notextile><pre>php -dmemory_limit=1G composer.phar install --prefer-source --no-interaction</pre></notextile>
+<notextile><pre>php -dmemory_limit=1G composer.phar install --no-interaction</pre></notextile>
 # Install js dependencies
 ** install npm
 <notextile><pre>sudo apt-get install npm</pre></notextile>
