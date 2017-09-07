@@ -10,7 +10,7 @@ If the raw scores created by the questionnaire node require any arithmetic conve
 
 ```R
 total_score = list()
-total_score$total_score <- arg1$trait1+arg1$trait2+arg1$trait3
+total_score$total_score <- arg1$trait1 + arg1$trait2 + arg1$trait3
 print(total_score)
 return(total_score)
 ```
