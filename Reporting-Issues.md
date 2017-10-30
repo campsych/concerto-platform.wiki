@@ -16,6 +16,7 @@ To speed up our ability to help you, please include as much information as possi
 1. Start **'Developer Tools'** (press F12)
 1. Enter Concerto Platform URL you want to open in **dev** mode (eg. http<nolink>://mydomain.com/**app_dev.php**/admin)
 1. Go to **'Network'** tab inside 'Developer Tools'
+1. Filter by **'XHR'** type
 1. Look for any failed request (in red) that returned **500** error code and click on its name
 1. Check response **'Preview'** (you should get parsed HTML response with error description)
 
