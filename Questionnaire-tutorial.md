@@ -12,6 +12,7 @@ We're learning how to do video tutorials. I highly recommend running the tutoria
 
 Download it here: [Questionnaire Tutorial.pdf](http://www.aidenloe.com/wp-content/uploads/2017/11/Concerto-Basic-Test-updated.pdf)
 
-This is a tutorial on uploading item bank from a csv file and creating a more tailored feedback page. 
+The tutorial below shows you how to upload an item bank from a csv file. 
+It also shows you how to create a tailored feedback page. 
 
-Download it here: [Questionnaire Tutorial.pdf](http://www.aidenloe.com/wp-content/uploads/2017/11/Concerto-basic-test-Tailored-feedback.pdf)
+Download it here: [Questionnaire Tutorial 2.pdf](http://www.aidenloe.com/wp-content/uploads/2017/11/Concerto-basic-test-Tailored-feedback.pdf)
