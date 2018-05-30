@@ -1,3 +1,5 @@
+## This installation method is now retired, not supported and it's not recommended to use it anymore. Guide below is outdated and will it will stay like that. Please use [docker-compose Installation guide](https://github.com/campsych/concerto-platform/wiki/docker-compose-Installation-guide) for currently recommended installation method.
+
 We have created an installer to run Concerto on your local computer. Please note:
 
 * It's a beta version. We've installed it on approximately 30 different computers so far. Please [report any issues](https://github.com/campsych/concerto-platform/wiki/Reporting-Issues).
