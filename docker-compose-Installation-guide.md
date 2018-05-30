@@ -2,5 +2,5 @@ Installing Concerto Platform through docker-compose is currently a recommended w
 
 Please follow steps below to install Concerto Platform:
 
-1. Install **docker-ce** 
-1. Install **docker-compose**
+1. Install **[docker-ce](https://docs.docker.com/install/)** 
+1. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)**
