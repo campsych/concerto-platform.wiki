@@ -10,11 +10,6 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 ** "Reporting Issues":https://github.com/campsych/concerto-platform/wiki/Reporting-Issues
 ** Translations:
 *** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
-*** Status:
-**** "Chinese translation status":https://github.com/campsych/concerto-platform/wiki/Chinese-translation-status
-**** "Polish translation status":https://github.com/campsych/concerto-platform/wiki/Polish-translation-status
-**** "French translation status":https://github.com/campsych/concerto-platform/wiki/French-translation-status
-**** "Turkish translation status":https://github.com/campsych/concerto-platform/wiki/Turkish-translation-status
 * Video Tutorials for Simple Tests:
 ** "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 ** "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
