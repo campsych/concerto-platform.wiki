@@ -1,3 +1,5 @@
+## This installation method is now retired, not supported and it's not recommended to use it anymore. Guide below is outdated and will it will stay like that. Please use [docker-compose Installation guide](https://github.com/campsych/concerto-platform/wiki/docker-compose-Installation-guide) for currently recommended installation method.
+
 This guide will explain how to quickly launch your own Concerto Platform instance using a free trial server from Amazon Web Services.
 
 h3. Sign in to Amazon Web Services Console
