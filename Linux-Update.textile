@@ -1,3 +1,5 @@
+h2. This installation method is now retired, not supported and it's not recommended to use it anymore. Guide below is outdated and will it will stay like that. Please use "docker-compose Installation guide":https://github.com/campsych/concerto-platform/wiki/docker-compose-Installation-guide for currently recommended installation method.
+
 **Concerto v4 and earlier can't be upgraded to version v5. If you currently have older version than v5 installed, you need to perform a new, clean installation. Please see: "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation**
 
 Concerto Platform is in active development and is changing constantly. It's highly recommended to use the latest version of Concerto Platform. 
