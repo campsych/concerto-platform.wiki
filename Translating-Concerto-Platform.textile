@@ -31,8 +31,8 @@ British English translation files are a good source for copying files because th
 h3. Useful tools
 
 There is a useful command to check missing entries or debug your translation. You need to have a Concerto Platform set up and have a command line access to the system where it's installed on. By running (while in Concerto Platform installation root directory):
-<notextile><pre>php app/console debug:translation pt_BR --only-missing ConcertoPanelBundle
+<notextile><pre>php bin/console debug:translation pt_BR --only-missing ConcertoPanelBundle
 php app/console debug:translation pt_BR --only-missing ConcertoTestBundle</pre></notextile>
 you will get a list of all phrases that are missing translation in pt_BR locale.
 *If you have recently modified translation files and you would like to run the commands above, please clear your cache first by running*:
-<notextile><pre>php app/console cache clear</pre></notextile>
+<notextile><pre>php bin/console cache clear</pre></notextile>
