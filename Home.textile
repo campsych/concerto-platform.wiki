@@ -3,10 +3,7 @@ h3. Concerto Platform Documentation<img src="http://www.davidstillwell.co.uk/ima
 Concerto v5 is in open beta right now. The build is stable; you can install Concerto and create tests, and we've already run projects testing thousands of people. Through the beta we're improving the UX for test creation and also adding more tutorial materials to this wiki. If you'd like newsletter updates about Concerto's progress towards full release, enter your email at: "ConcertoPlatform.com":http://www.concertoplatform.com
 
 * Installation:
-** "AMI launch guide":https://github.com/campsych/concerto-platform/wiki/Concerto-Platform-AMI-launch-guide (for beginners. Click here to install Concerto on an online server and start making your own assessments)
-** "Linux Installation guide":https://github.com/campsych/concerto-platform/wiki/Linux-installation (for server admins)
-** "Linux Update guide":https://github.com/campsych/concerto-platform/wiki/Linux-Update
-** "Native Windows Installer":https://github.com/campsych/concerto-platform/wiki/Native-Windows-Installer (for Windows 64 bit, to install Concerto offline on your local computer)
+** "docker-compose Installation guide":https://github.com/campsych/concerto-platform/wiki/docker-compose-Installation-guide
 * Collaboration with Concerto Platform:
 ** "How you can help Concerto become better":https://github.com/campsych/concerto-platform/wiki/Helping-Concerto
 ** "Pull Requests":https://github.com/campsych/concerto-platform/wiki/Pull-Requests
