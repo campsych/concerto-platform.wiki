@@ -4,3 +4,13 @@ Please follow steps below to install Concerto Platform:
 
 1. Install **[docker](https://docs.docker.com/install/)** 
 1. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)**
+1. Install **[git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)**
+1. Clone latest Concerto Platform source:
+
+       git clone https://github.com/campsych/concerto-platform /concerto
+   Replace `/concerto` with path of your choice.
+1. Start up Concerto Platform docker-compose:
+
+       cd /concerto/docker-compose
+       docker-compose up --build -d
+   Replace `/concerto` with path you selected in previous step.
