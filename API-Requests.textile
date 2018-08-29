@@ -1,10 +1,11 @@
-By using Concerto Platform API you can perform **CRUD** (Create, Read, Update, Delete) operations on your data tables. You need to have valid *access token* to be able to do API requests. 
+By using Concerto Platform API you can perform **CRUD** (Create, Read, Update, Delete) operations on your data tables, or test runner operations (e.g. start test, submit test page). You need to have valid *access token* to be able to do API requests. 
 See "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token for how to obtain one.
+
+h2. **CRUD** operations on data tables
 
 In each API request you make you need to include your *access token* in request header:
 *Authorization*: Bearer [your access token]
 Where *'Authorization'* is header key and 'Bearer [your access token]' is header value.
-
 
 Let's imagine we have a table named *responses* with following structure:
 
@@ -79,3 +80,29 @@ h3. Deleting Existing Record
 *DELETE /api/data/responses/[id]*
 * Success Response:
 code: 200
+
+h2. Test runner methods
+
+By using test runner methods you can bypass Concerto Platform test front-end and still use Concerto back-end for test logic.
+
+h3. Start Test
+
+* Request:
+*POST /api/runner/test/[test_slug]/session/start*
+*POST /api/runner/test_n/[test_name]/session/start*
+content type: application/json
+body: JSON object representing parameters to pass to test
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with response
+<pre><code>{
+   ...
+   "data": {
+      "templateParams": { ... },
+      "hash": ...
+   }
+}</code></pre>
+body content:
+** **data.templateParams** - (json object) will contain parameters passed to front-end
+** **data.hash** - (string) will contain session hash that will later be used for subsequent submit to this session
