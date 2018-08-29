@@ -106,3 +106,33 @@ body: JSON array with response
 body content:
 ** **data.templateParams** - (json object) will contain parameters passed to front-end
 ** **data.hash** - (string) will contain session hash that will later be used for subsequent submit to this session
+
+h3. Submit
+
+* Request:
+*POST /api/runner/test/session/[hash]/submit*
+content type: application/json
+body: JSON object representing parameters to pass to test
+<pre><code>{
+   "values": {
+      ...
+   }
+}</code></pre>
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with response
+<pre><code>{
+   ...
+   "code": ...,
+   "data": {
+      "templateParams": { ... },
+      "hash": ...
+   }
+}</code></pre>
+body content:
+** **code** - (integer), some possible values to look out for:
+*** 14 - session not found
+*** -1 - test logic error
+** **data.templateParams** - (json object) will contain parameters passed to front-end
+** **data.hash** - (string) will contain session hash that will later be used for subsequent submit to this session
