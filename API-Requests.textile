@@ -1,11 +1,11 @@
 By using Concerto Platform API you can perform **CRUD** (Create, Read, Update, Delete) operations on your data tables, or test runner operations (e.g. start test, submit test page). You need to have valid *access token* to be able to do API requests. 
 See "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token for how to obtain one.
 
-h2. **CRUD** operations on data tables
-
 In each API request you make you need to include your *access token* in request header:
 *Authorization*: Bearer [your access token]
 Where *'Authorization'* is header key and 'Bearer [your access token]' is header value.
+
+h2. **CRUD** operations on data tables
 
 Let's imagine we have a table named *responses* with following structure:
 
