@@ -87,6 +87,8 @@ By using test runner methods you can bypass Concerto Platform test front-end and
 
 h3. Start Test
 
+Use to start a new test session.
+
 * Request:
 *POST /api/runner/test/[test_slug]/session/start*
 *POST /api/runner/test_n/[test_name]/session/start*
@@ -108,6 +110,8 @@ body content:
 ** **data.hash** - (string) will contain session hash that will later be used for subsequent submit to this session
 
 h3. Submit
+
+Use to submit page to already running test session.
 
 * Request:
 *POST /api/runner/test/session/[hash]/submit*
@@ -136,3 +140,25 @@ body content:
 *** -1 - test logic error
 ** **data.templateParams** - (json object) will contain parameters passed to front-end
 ** **data.hash** - (string) will contain session hash that will later be used for subsequent submit to this session
+
+h3. Kill
+
+Use to terminate running session and free its resources.
+
+* Request:
+*POST /api/runner/test/session/[hash]/kill*
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with response
+
+h3. Keep alive
+
+Use to perform keep alive check-in.
+
+* Request:
+*POST /api/runner/test/session/[hash]/keepalive*
+* Success Response:
+code: 200
+content type: application/json
+body: JSON array with response
