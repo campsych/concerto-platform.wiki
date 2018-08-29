@@ -128,16 +128,12 @@ content type: application/json
 body: JSON array with response
 <pre><code>{
    ...
-   "code": ...,
    "data": {
       "templateParams": { ... },
       "hash": ...
    }
 }</code></pre>
 body content:
-** **code** - (integer), some possible values to look out for:
-*** 14 - session not found
-*** -1 - test logic error
 ** **data.templateParams** - (json object) will contain parameters passed to front-end
 ** **data.hash** - (string) will contain session hash that will later be used for subsequent submit to this session
 
