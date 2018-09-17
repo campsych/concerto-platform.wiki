@@ -1,3 +1,5 @@
+### Installation
+
 Installing Concerto Platform through docker-compose is currently a recommended way. We're retiring any past installation methods and they will no longer be supported.
 
 Please follow steps below to install Concerto Platform:
@@ -14,3 +16,8 @@ Please follow steps below to install Concerto Platform:
        cd /concerto/docker-compose
        docker-compose up --build -d
    Replace `/concerto` with path you selected in previous step.
+
+### Running Administration Panel
+
+When installation is successfully finished. You should now be able to access Concerto Platform administration panel by going to:
+`http://localhost/admin`
