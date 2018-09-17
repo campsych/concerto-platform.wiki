@@ -21,4 +21,4 @@ Please follow steps below to install Concerto Platform:
 
 When installation is successfully finished. You should now be able to access Concerto Platform administration panel by going to:
 `http://localhost/admin`
-(assuming you installed it on localhost)
+(assuming you installed it on localhost).
