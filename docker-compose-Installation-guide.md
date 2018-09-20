@@ -24,5 +24,7 @@ When installation is successfully finished. You should now be able to access Con
 (assuming you installed it on localhost).
 
 Default login and password is:
+
 Login: **admin**
+
 Password: **admin**
