@@ -28,3 +28,5 @@ Default login and password is:
 Login: **admin**
 
 Password: **admin**
+
+**You should immediately change your login and password when logging in for the first time!**
