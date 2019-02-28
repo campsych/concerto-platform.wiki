@@ -39,8 +39,8 @@ Ports needed for concerto's web server (80) or database (3306) are already taken
 
 Example mapping - concerto web server listening on port 8080 on the host machine:
 
-    - ports:
-        8080:80
+    ports:
+      - 8080:80
 
 
 2. Service 'concerto' failed to build: unauthorized: authentication required
