@@ -37,6 +37,12 @@ Password: **admin**
 
 Ports needed for concerto's web server (80) or database (3306) are already taken by other things running on your system. You could change ports concerto is using in `docker-compose.yml` file. Or stop services using these ports.
 
+Example mapping - concerto web server listening on port 8080 on the host machine:
+
+    - ports:
+        8080:80
+
+
 2. Service 'concerto' failed to build: unauthorized: authentication required
 
 You need a Docker account to download images from Docker Hub and be logged in.
