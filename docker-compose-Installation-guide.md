@@ -33,7 +33,7 @@ Password: **admin**
 
 ### Troubleshooting
 
-1. 0.0.0.0:80: bind: address already in use or 0.0.0.0:3306: bind: address already in use
+#### 0.0.0.0:80: bind: address already in use or 0.0.0.0:3306: bind: address already in use
 
 Ports needed for concerto's web server (80) or database (3306) are already taken by other things running on your system. You could change ports concerto is using in `docker-compose.yml` file. Or stop services using these ports.
 
@@ -43,19 +43,19 @@ Example mapping - concerto web server listening on port 8080 on the host machine
       - 8080:80
 
 
-2. Service 'concerto' failed to build: unauthorized: authentication required
+#### Service 'concerto' failed to build: unauthorized: authentication required
 
 You need a Docker account to download images from Docker Hub and be logged in.
 
-3. Not working on Raspberry PI
+#### Not working on Raspberry PI
 
 ARM architecture is not supported. Mostly by MySQL database. Could work with a different database that works on ARM, i.e. Postgres.
 
-4. Version in "./docker-compose.yml" is unsupported
+#### Version in "./docker-compose.yml" is unsupported
 
 You're not really using the recent version of Docker in your system. Please follow link above to Docker installation guide in order to get a recent one.
 
-5. The paths X are not shared from OS X and are not known to Docker. You can configure shared paths from Docker -> Preferences... -> File Sharing
+#### The paths X are not shared from OS X and are not known to Docker. You can configure shared paths from Docker -> Preferences... -> File Sharing
 
 This is because on Mac OS by default Docker is not permitting mounts to root directory of the filesystem. Just do what it says or consider pulling Concerto files somewhere within your user's home directory (~/concerto instead of /concerto).
 
