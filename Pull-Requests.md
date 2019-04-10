@@ -1,1 +1,1 @@
-Pull Requests should only be submitted to **dev** branch.
+Pull Requests should only be submitted to **master** branch.
