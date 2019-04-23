@@ -51,11 +51,6 @@ Example mapping - concerto web server listening on port 8080 on the host machine
     ports:
       - 8080:80
 
-
-#### Service 'concerto' failed to build: unauthorized: authentication required
-
-You need a Docker account to download images from Docker Hub and be logged in.
-
 #### Not working on Raspberry PI
 
 ARM architecture is not supported. Mostly by MySQL database. Could work with a different database that works on ARM, i.e. Postgres.
