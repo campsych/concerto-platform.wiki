@@ -23,7 +23,7 @@ Please follow steps below to install Concerto Platform:
 1. Start up Concerto Platform docker-compose:
 
        cd /concerto/docker-compose
-       docker-compose up --build -d
+       docker-compose up -d
    Replace `/concerto` with path you selected in previous step.
 
 ### Running Administration Panel
