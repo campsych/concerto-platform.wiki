@@ -23,7 +23,7 @@ Please follow steps below to install Concerto Platform:
 
    * and in the same file:
 
-         DB_PASSWORD: root
+         DB_PASSWORD=root
 
 1. Start up Concerto Platform docker-compose:
 
