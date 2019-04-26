@@ -2,7 +2,9 @@
 
 Running Concerto Platform through Docker container is the recommended way.
 
-We don't endorse the method below for use in 'production' environment (i.e. testing real people) as it is. Hosting a web application on the public server in efficient and secure manner requires professional knowledge necessary to do so as there are many moving parts involved and considerations to make. Though it's an OK method to get it running locally relatively quickly.
+We don't endorse the method below for use in 'production' environment (i.e. testing real people) as it is. Hosting a web application on the public server in efficient and secure manner requires specialist knowledge as there are many moving parts involved and considerations to make. Please consult your IT professional.
+
+This is an OK method to try it running locally relatively quickly or use as a test development environment.
 
 Please follow steps below to install Concerto Platform:
 
