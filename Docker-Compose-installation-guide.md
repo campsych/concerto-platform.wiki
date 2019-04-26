@@ -12,6 +12,7 @@ Please follow steps below to install Concerto Platform:
 
        wget https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/docker-compose/docker-compose.yml
 1. **Replace default database password in `docker-compose.yml`, lines:**
+         
          MYSQL_ROOT_PASSWORD=root
          DB_PASSWORD=root
 
