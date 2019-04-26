@@ -8,26 +8,15 @@ Please follow steps below to install Concerto Platform:
 
 1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer)
 1. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
-1. Install **[git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)**
-1. Clone latest Concerto Platform source:
+1. Download `docker-compose.yml` file and save to a path of your choice:
 
-       git clone https://github.com/campsych/concerto-platform ~/concerto
-   Replace `~/concerto` with path of your choice.
-1. Change working directory to the path you've chosen:
-
-        cd ~/concerto
-1. **Replace default database password in:**
-   * `./deploy/docker-compose/docker-compose.yml`
-
+       wget https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/docker-compose/docker-compose.yml
+1. **Replace default database password in `docker-compose.yml`, lines:**
          MYSQL_ROOT_PASSWORD=root
-
-   * and in the same file:
-
          DB_PASSWORD=root
 
 1. Start up Concerto Platform docker-compose:
 
-       cd ./deploy/docker-compose
        docker-compose up -d
 
 ### Running Administration Panel
