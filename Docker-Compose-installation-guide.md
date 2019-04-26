@@ -15,9 +15,7 @@ Please follow steps below to install Concerto Platform:
 
 ### Running Administration Panel
 
-When installation is successfully finished. You should now be able to access Concerto Platform administration panel by going to:
-`http://localhost/admin`
-(assuming you installed it on localhost).
+When installation is successfully finished. You should now be able to access Concerto Platform administration panel by going to: `http://localhost/admin`
 
 Default login and password is:
 
@@ -29,14 +27,16 @@ Password: **admin**
 
 ### Troubleshooting
 
-#### 0.0.0.0:80: bind: address already in use or 0.0.0.0:3306: bind: address already in use
+#### 0.0.0.0:80: bind: address already in use
 
-Ports needed for concerto's web server (80) or database (3306) are already taken by other things running on your system. You could change ports concerto is using in `docker-compose.yml` file. Or stop services using these ports.
+Port needed for Concerto's web server (80) is already taken by other thing running on your system. You could change ports Concerto is using in `docker-compose.yml` file. Alternatively find out what is using the port and stop it.
 
-Example mapping - concerto web server listening on port 8080 on the host machine:
+Example - changing Concerto web server port mapping to port 8080:
 
     ports:
       - 8080:80
+
+After this change it will be available on `http://localhost:8080/`
 
 #### Not working on Raspberry PI
 
