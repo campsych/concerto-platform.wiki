@@ -1,6 +1,6 @@
 h3. Concerto Platform Documentation
 
-Plase visit "ConcertoPlatform.com":http://www.concertoplatform.com for general information about Concerto.
+Please visit "ConcertoPlatform.com":http://www.concertoplatform.com for general information about Concerto, workshops, consultancy or managed hosting offerings.
 
 * Running Concerto
 ** "Quickstart guide":https://github.com/campsych/concerto-platform/wiki/quickstart-guide
