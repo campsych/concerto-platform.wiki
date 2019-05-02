@@ -2,7 +2,7 @@ We don't endorse this method for use in 'production' environment (i.e. testing r
 application on the public server in efficient and secure manner requires specialist knowledge as there are many moving 
 parts involved and considerations to make.
 
-There is [Concerto Deployment Guide](deployment-guide.md) intended for IT professionals describing different 
+There is [Concerto Deployment Guide](https://github.com/campsych/concerto-platform/wiki/deployment-guide) intended for IT professionals describing different 
 deployment options for real-world scenarios.
 
 Installation
