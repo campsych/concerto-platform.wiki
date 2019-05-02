@@ -1,5 +1,4 @@
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/docs/concerto-logo-dark.png!
-!https://travis-ci.org/campsych/concerto-platform.svg?branch=master!
 
 Please visit "ConcertoPlatform.com":http://www.concertoplatform.com for general information about Concerto, workshops, consultancy or managed hosting offerings.
 
