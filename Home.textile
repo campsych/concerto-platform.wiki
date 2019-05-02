@@ -3,7 +3,7 @@ h3. Concerto Platform Documentation
 Concerto v5 is in open beta right now. The build is stable; you can install Concerto and create tests, and we've already run projects testing thousands of people. Through the beta we're improving the UX for test creation and also adding more tutorial materials to this wiki. If you'd like newsletter updates about Concerto's progress towards full release, enter your email at: "ConcertoPlatform.com":http://www.concertoplatform.com
 
 * Installation:
-** "Docker Compose installation guide":https://github.com/campsych/concerto-platform/wiki/docker-compose-Installation-guide
+** "Quickstart guide":https://github.com/campsych/concerto-platform/wiki/quickstart-guide
 * Collaboration with Concerto Platform:
 ** "How you can help Concerto become better":https://github.com/campsych/concerto-platform/wiki/Helping-Concerto
 ** "Pull Requests":https://github.com/campsych/concerto-platform/wiki/Pull-Requests
