@@ -1,6 +1,6 @@
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/docs/concerto-logo-dark.png!
 
-Please visit "ConcertoPlatform.com":http://www.concertoplatform.com for general information about Concerto, workshops, consultancy or managed hosting offerings.
+Please visit "ConcertoPlatform.com":https://concertoplatform.com for general information about Concerto, workshops, consultancy or managed hosting offerings.
 
 * Running Concerto
 ** "Quickstart guide":https://github.com/campsych/concerto-platform/wiki/quickstart-guide
