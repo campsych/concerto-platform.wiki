@@ -1,6 +1,3 @@
-Concerto Quickstart Guide
-=========================
-
 We don't endorse this method for use in 'production' environment (i.e. testing real people) as it is. Hosting a web 
 application on the public server in efficient and secure manner requires specialist knowledge as there are many moving 
 parts involved and considerations to make.
