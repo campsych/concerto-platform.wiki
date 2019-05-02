@@ -4,6 +4,7 @@ Concerto v5 is in open beta right now. The build is stable; you can install Conc
 
 * Installation:
 ** "Quickstart guide":https://github.com/campsych/concerto-platform/wiki/quickstart-guide
+** "Deployment guide":https://github.com/campsych/concerto-platform/wiki/deployment-guide
 * Collaboration with Concerto Platform:
 ** "How you can help Concerto become better":https://github.com/campsych/concerto-platform/wiki/Helping-Concerto
 ** "Pull Requests":https://github.com/campsych/concerto-platform/wiki/Pull-Requests
