@@ -1,6 +1,6 @@
 # How you can help Concerto
 
-Thanks for using Concerto. We think advanced psychometrics like computer-adaptive testing or even just tests with feedback should be user-friendly to create and available for everyone - educators, HR in organisations, doctors, and researchers. We aim to make it so that it's easy to create 90% of tests without writing code.
+Thanks for using Concerto. We think that computer-adaptive testing and tests with instant-feedback should be as user-friendly to create as they are for test-takers to complete. Concerto is for everyone - educators, HR in organisations, doctors, and researchers. We aim for the platform to be so easy to use that 90% of tests can be created without writing a single line of code. But to do that we rely on feedback and input from our open-source community.
 
 You can help us in the following ways:
 
@@ -14,8 +14,6 @@ You can help us in the following ways:
 
 5. If you're a designer, you could [create a new CSS template](https://github.com/campsych/concerto-platform/wiki/Templates-introduction) to enable users to select a new look-and-feel for their test.
 
-6. We're also looking for designers to help us improve Concerto's test creation user experience to make it as simple and intuitive as possible. If you are one then we've love to [hear from you](http://concertoplatform.com/contact.php).
+6. If you're a programmer and interested in creating new features for the platform then we'd love to [hear from you](http://concertoplatform.com/contact.php).
 
-7. If you're a programmer and interested in creating new features for the platform then we'd love to [hear from you](http://concertoplatform.com/contact.php).
-
-8. Please tell others about Concerto!
+7. Please tell others about Concerto!
