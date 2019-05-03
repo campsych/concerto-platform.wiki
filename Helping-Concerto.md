@@ -16,4 +16,4 @@ You can help us in the following ways:
 
 6. If you're a programmer and interested in creating new features for the platform then we'd love to [hear from you](http://concertoplatform.com/contact.php).
 
-7. Please tell others about Concerto!
+7. Please tell others about Concerto! The platform remains free and open-source for everyone because its development is entirely funded by the Psychometrics Centre's commercial projects, so let us know if you know someone looking for support.
