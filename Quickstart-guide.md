@@ -2,6 +2,12 @@ There are many different ways to deploy Concerto, and the method you choose will
 
 Hosting a web application on the public server in an efficient and secure manner requires specialist knowledge as there are many moving parts involved and considerations to make. We refer administrators and more advanced users to the [Concerto Deployment Guide](https://github.com/campsych/concerto-platform/wiki/deployment-guide) which describes the many different deployment options for real-world scenarios.
 
+Installation on Amazon EC2
+--------------------------
+1. Have [Amazon AWS account](https://aws.amazon.com/)
+2. [Generate a key pair](https://eu-west-2.console.aws.amazon.com/ec2/v2/home#KeyPairs:sort=keyName)
+3. [Launch Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-free.yml)
+
 Installation
 ------------
 
