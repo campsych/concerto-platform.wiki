@@ -14,6 +14,7 @@ After the stack gets created you can find the URL to your instance in Outputs ta
 
 Generic installation instructions
 ---------------------------------
+This could be on your local computer or any networked machine running Linux, Windows or MacOS.
 
 1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer)
 2. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
