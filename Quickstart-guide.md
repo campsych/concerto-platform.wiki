@@ -5,8 +5,12 @@ Hosting a web application on the public server in an efficient and secure manner
 Installation on Amazon EC2
 --------------------------
 1. Have [Amazon AWS account](https://aws.amazon.com/)
-2. [Generate a key pair](https://eu-west-2.console.aws.amazon.com/ec2/v2/home#KeyPairs:sort=keyName)
-3. [Launch Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-free.yml)
+2. [Create a key pair](https://eu-west-2.console.aws.amazon.com/ec2/v2/home#KeyPairs:sort=keyName)
+3. [Launch CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-free.yml) - in the Parameters section select the Key Pair you've just created. 
+
+This will create a single instance running Concerto inside a Virtual Private Cloud. As long as default instance type is used (t2.micro) it should fall within [Amazon Free Tier](https://aws.amazon.com/free/) if you are eligible. Please note that you are responsible for checking if this is the case and for any charges your usage may incur. 
+
+After the stack gets created you can find the URL to your instance in Outputs tab.
 
 Installation
 ------------
