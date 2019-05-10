@@ -12,15 +12,13 @@ This will create a single instance running Concerto inside a Virtual Private Clo
 
 After the stack gets created you can find the URL to your instance in Outputs tab.
 
-Installation
-------------
-
-Please follow the steps below to setup Concerto Platform:
+Generic installation instructions
+---------------------------------
 
 1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer)
-1. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
-1. Download [docker-compose.yml](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/docker-compose/docker-compose.yml) file and save to a path of your choice
-1. Start it:
+2. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
+3. Download [docker-compose.yml](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/docker-compose/docker-compose.yml) file and save to a path of your choice
+4. Start it:
 
        docker-compose up -d
 
@@ -32,7 +30,6 @@ When the installation process has completed, you should be able to access the Co
 Default login and password is:
 
 Login: **admin**
-
 Password: **admin**
 
 **Please ensure that you immediately change your login and password when logging in for the first time!**
