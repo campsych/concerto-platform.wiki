@@ -6,7 +6,7 @@ Installation on Amazon EC2
 --------------------------
 This will create a single instance running Concerto inside a Virtual Private Cloud. As long as the default instance type is used (t2.micro) it should fall within [Amazon Free Tier](https://aws.amazon.com/free/) if you are eligible. Please note that you are ultimately responsible for checking if this is the case and for any charges your usage may incur. 
 
-1. Have a [Amazon AWS account](https://aws.amazon.com/) and sign-in to the Console
+1. Have an [Amazon AWS account](https://aws.amazon.com/) and sign-in to the Console
 2. [Create a key pair](https://eu-west-2.console.aws.amazon.com/ec2/v2/home#KeyPairs:sort=keyName)
 3. [Launch CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic.yml) - in the Parameters section select the Key Pair you've just created. 
 4. Once the stack is created you can find the URL to your instance in the Outputs tab.
