@@ -11,7 +11,7 @@ This will create a single instance running Concerto inside a Virtual Private Clo
 3. [Launch CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic.yml) - in the Parameters section select the Key Pair you've just created. 
 4. Once the stack is created you can find the URL to your instance in the Outputs tab.
 
-### With domain name and TLS certificate
+### With a domain name and TLS certificate
 
 1. Do the steps above, but launch [this CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic-tls.yml) instead.
 2. Once the stack is created there will be an IP address shown in the Outputs tab. Take note of it.
