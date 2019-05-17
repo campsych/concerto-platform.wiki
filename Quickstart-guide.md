@@ -22,7 +22,7 @@ This variant is suitable if you own a domain name and are comfortable with chang
 
 Generic installation instructions
 ---------------------------------
-This could be on your local computer or any networked machine running Linux, Windows or MacOS.
+This could be done on your local computer or any networked machine running Linux, Windows or MacOS.
 
 1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer)
 2. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
