@@ -367,6 +367,8 @@ the containers:
 This deployment method makes use of Docker container hosted by Amazon
 Elastic Container Service (ECS).
 
+NOTICE: There is an issue with ECS not supporting EFS volumes at the moment. Until this [issue](https://github.com/aws/containers-roadmap/issues/53) is addressed by AWS team we wouldn't recommend this method for running multiple Concerto containers.
+
 Possible advantages are:
 
 -   Server-less, so all the infrastructure is not exposed to the user
