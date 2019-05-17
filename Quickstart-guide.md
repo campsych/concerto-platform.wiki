@@ -2,6 +2,17 @@ There are many different ways to deploy Concerto, and the method you choose will
 
 Hosting a web application on the public server in an efficient and secure manner requires specialist knowledge as there are many moving parts involved and considerations to make. We refer administrators and more advanced users to the [Concerto Deployment Guide](https://github.com/campsych/concerto-platform/wiki/deployment-guide) which describes the many different deployment options for real-world scenarios.
 
+Generic installation instructions
+---------------------------------
+This could be done on your local computer or any networked machine running Linux, Windows or MacOS.
+
+1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer)
+2. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
+3. Download [docker-compose.yml](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/docker-compose/docker-compose.yml) file and save to a path of your choice
+4. Start it:
+
+       docker-compose up -d
+
 Installation on Amazon EC2
 --------------------------
 This will create a single instance running Concerto inside a Virtual Private Cloud. As long as the default instance type is used (t2.micro) it should fall within [Amazon Free Tier](https://aws.amazon.com/free/) if you are eligible. Please note that you are ultimately responsible for checking if this is the case and for any charges your usage may incur. 
@@ -19,17 +30,6 @@ This variant is suitable if you own a domain name and are comfortable with chang
 2. Once the stack is created there will be an IP address shown in the Outputs tab. Take note of it.
 3. Go to your domain registrar's panel and in DNS settings create/edit `A` record for your domain to point to this IP address.
 4. It is normal that it takes a while until your domain resolves to Concerto with a valid certificate. Before that happens you can access Concerto through its IP address. If you do so please note that this will not be an encrypted connection.
-
-Generic installation instructions
----------------------------------
-This could be done on your local computer or any networked machine running Linux, Windows or MacOS.
-
-1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer)
-2. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
-3. Download [docker-compose.yml](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/docker-compose/docker-compose.yml) file and save to a path of your choice
-4. Start it:
-
-       docker-compose up -d
 
 Running Administration Panel
 ----------------------------
