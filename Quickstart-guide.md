@@ -24,7 +24,7 @@ This will create a single instance running Concerto inside a Virtual Private Clo
 
 ### With a domain name and TLS certificate
 
-This variant is suitable if you own a domain name and are comfortable with changing DNS settings for it. It will create the same cloud resources as above but additionally it will provision a free certificate from [Let's Encrypt](https://letsencrypt.org) and put a TLS terminating proxy 'in front of' Concerto.
+This variant is suitable if you own a domain name and are familiar with setting DNS records for it. It will create the same cloud resources as above but additionally it will provision a free certificate from [Let's Encrypt](https://letsencrypt.org) and put a TLS terminating proxy 'in front of' Concerto.
 
 1. Do the steps above, but launch [this CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic-tls&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic-tls.yml) instead.
 2. Once the stack is created there will be an IP address shown in the Outputs tab. Take note of it.
