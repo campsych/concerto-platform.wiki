@@ -18,7 +18,7 @@ This variant is suitable if you own a domain name and are comfortable with chang
 1. Do the steps above, but launch [this CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic-tls&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic-tls.yml) instead.
 2. Once the stack is created there will be an IP address shown in the Outputs tab. Take note of it.
 3. Go to your domain registrar's panel and in DNS settings create/edit `A` record for your domain to point to this IP address.
-4. DNS records take time to refresh, so it may take a while until a valid certificate will appear. Until then you can access Concerto with self-signed certificate which will cause warnings from the browser. Nevertheless the connection will be encrypted anyway.
+4. It is normal that it takes a while until your domain resolves to Concerto with a valid certificate. Before that happens you can access Concerto through its IP address. Please note that this will be not an encrypted connection.
 
 Generic installation instructions
 ---------------------------------
