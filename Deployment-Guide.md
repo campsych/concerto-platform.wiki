@@ -338,11 +338,13 @@ Possible disadvantages are:
 
 It's as easy as executing:
 
-    docker run -v data:/data -e DB_HOST="localhost" -e DB_PASSWORD="somepassword" -p 80:80 campsych/concerto-platform
+    docker run -v /path/to/data:/data -e DB_HOST="somehost" -e DB_PASSWORD="somepassword" -p 80:80 campsych/concerto-platform
 
-This will run Concerto mapping `/data` volume to `./data` in the current 
-working directory. It will try to connect to MySQL database on localhost 
-and will listen on port 80 for connections.
+This will run Concerto mapping `/data` volume to `/path/to/data` in the current 
+working directory. It will try to connect to MySQL database on `somehost` 
+and will listen on port `80` for connections.
+
+Please note that specifying `localhost` for `DB_HOST` won't work with default networking driver. For that you could use host networking driver by adding `--network=host` to the command. More information about networking in Docker can be found in [Docker documentation](https://docs.docker.com/network/).
 
 #### Docker Compose utility
 
