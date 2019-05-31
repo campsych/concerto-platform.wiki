@@ -19,14 +19,14 @@ This will create a single instance running Concerto inside a Virtual Private Clo
 
 1. Have an [Amazon AWS account](https://aws.amazon.com/) and sign-in to the Console
 2. [Create a key pair](https://eu-west-2.console.aws.amazon.com/ec2/v2/home#KeyPairs:sort=keyName)
-3. [Launch CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic.yml) - in the Parameters section select the Key Pair you've just created. 
+3. [Launch ec2-basic CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic.yml) - in the Parameters section select the Key Pair you've just created. 
 4. Once the stack is created you can find the URL to your instance in the Outputs tab.
 
 ### With a domain name and TLS certificate
 
-This variant is better if you own a domain name and are familiar with setting DNS records for it. It will create the same cloud resources as above but in addition it will provision a free certificate from [Let's Encrypt](https://letsencrypt.org).
+This variant is better if you own a domain name and are familiar with setting DNS records for it. It will create the same cloud resources as above but in addition it will provision a free certificate from [Let's Encrypt](https://letsencrypt.org) to provide encryption between the clients and the server.
 
-1. Do the steps above, but launch [this CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic-tls&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic-tls.yml) instead.
+1. Do the steps above, but [launch ec2-basic-tls CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic-tls&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic-tls.yml) instead.
 2. Once the stack is created there will be an IP address shown in the Outputs tab. Take note of it.
 3. Go to your domain registrar's panel and create or change `A` DNS record for your domain to point to this IP address.
 4. It is normal that it takes a while until your domain resolves to Concerto with a valid certificate. Before that happens you can access Concerto through its IP address. If you do so please note that this will not be an encrypted connection.
