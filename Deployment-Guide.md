@@ -477,6 +477,6 @@ Appendix 2: Capacity vs common instance types
 |  Instance type   | Max. concurrent users |
 |------------------|-----------------------|
 | t2.micro         | 100                   |
-| t2.small         |                       |        
+| t2.small         | 200                   |        
 | t2.medium        |                       |       
 | t2.large         |                       |        
