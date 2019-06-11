@@ -158,7 +158,7 @@ be a slow process to set everything up. In the case of cloud solutions
 this process is faster because of the automation tools available to
 automatically create a whole stack of servers. You could use universal
 tools such as Terraform or tools provided by cloud vendors, e.g. Amazon
-Cloud Formation.
+CloudFormation.
 
 After setting up the infrastructure, the next possible issue is how to
 actually install and run everything on the machines. This is where it
@@ -477,3 +477,14 @@ Appendix 2: Capacity vs common instance types
 | t2.small         | ~200                  |        
 | t2.medium        |                       |       
 | t2.large         |                       |        
+
+Appendix 3: Amazon CloudFormation templates
+-------------------------------------------
+
+We maintain some Amazon CloudFormation templates you could use as a starting point for your deployment.
+
+| Template                    | Description                                 |
+|-----------------------------|---------------------------------------------|
+| [concerto-ec2-basic](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/cf/concerto-ec2-basic.yml) | 1x EC2 instance both for web server and a database. |
+| [concerto-ec2-basic-tls](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/cf/concerto-ec2-basic.yml) | As above, but secured with a free TLS certificate from Let's Encrypt. |
+| [concerto-ec2-rds-tls](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/cf/concerto-ec2-basic.yml) | 1x EC2 instance for web server, 1x RDS instance for database, secured with a free certificate from Let's Encrypt | 
