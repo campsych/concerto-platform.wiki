@@ -459,15 +459,12 @@ Appendix 1: Capacity vs allocated resources
 
 | CPU cores | Memory | Max. concurrent users |
 |-----------|--------|-----------------------|
-| 0.25      | 500MiB |                       |
-| 0.25      | 1GiB   |                       |     
-|  0.25     | 2GiB   |                       |
-|  0.5      | 500MiB |                       |
-|  0.5      | 1GiB   |                       |
-|  0.5      | 2Gib   |                       |
-|  1        | 500MiB |                       |
-|  1        | 1GiB   |                       |
-|  1        | 2Gib   |                       |
+|  0.5      | 500MiB | 25?                   |
+|  0.5      | 1GiB   | 50?                   |
+|  0.5      | 2Gib   | 100?                  |
+|  1        | 500MiB | 50?                   |
+|  1        | 1GiB   | 100?                  |
+|  1        | 2Gib   | 200?                  |
 
 Appendix 2: Capacity vs common instance types
 ---------------------------------------------
