@@ -485,6 +485,6 @@ We maintain some Amazon CloudFormation templates you could use as a starting poi
 
 | Template                    | Description                                 |
 |-----------------------------|---------------------------------------------|
-| [concerto-ec2-basic](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/cf/concerto-ec2-basic.yml) | 1x EC2 instance both for web server and a database. |
+| [concerto-ec2-basic](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/cf/concerto-ec2-basic.yml) | 1x EC2 instance for both Concerto web server and the database. |
 | [concerto-ec2-basic-tls](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/cf/concerto-ec2-basic-tls.yml) | As above, but secured with a free TLS certificate from Let's Encrypt. |
-| [concerto-ec2-rds-tls](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/cf/concerto-ec2-rds-tls.yml) | 1x EC2 instance for web server, 1x RDS instance for database, secured with a free certificate from Let's Encrypt | 
+| [concerto-ec2-rds-tls](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/cf/concerto-ec2-rds-tls.yml) | 1x EC2 instance for Concerto, 1x RDS instance for database, secured with a free certificate from Let's Encrypt | 
