@@ -475,7 +475,7 @@ Appendix 2: Capacity vs common instance types
 |------------------|-----------------------|
 | t2.micro         | ~100                  |
 | t2.small         | ~200                  |        
-| t2.medium        |                       |       
+| t2.medium        | ~400                  |       
 | t2.large         |                       |        
 
 Appendix 3: Amazon CloudFormation templates
