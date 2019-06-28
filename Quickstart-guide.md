@@ -31,7 +31,8 @@ This variant is better if you own a domain name and are familiar with how to set
 3. [Launch ec2-basic-tls CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic-tls&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic-tls.yml) instead.
 2. Once the stack is created there will be an IP address shown in the Outputs tab. Take note of it.
 3. Go to your domain registrar's panel and create or change the `A` DNS record for your domain to point to this IP address. For example, here's how to do it in [Godaddy](https://uk.godaddy.com/help/change-an-a-record-19239) or [Bluehost](https://my.bluehost.com/hosting/help/559)
-4. It can take a while until your domain resolves to Concerto with a valid certificate - this is beyond our control. Before that happens you can access Concerto through its IP address. If you do so, please note that this will not be an encrypted connection. Once your change to DNS records has taken effect you will have Concerto running at your domain with a certificate.
+
+It can take a while until your domain resolves to Concerto with a valid certificate. Before that happens you can still access Concerto through its IP address. Note that the connection will not be encrypted until your change to DNS records has taken effect.
 
 Running Administration Panel
 ----------------------------
