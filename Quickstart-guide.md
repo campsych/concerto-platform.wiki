@@ -1,6 +1,6 @@
-There are many different ways to deploy Concerto, and the method you choose will depend your technical expertise and the requirements of the projects. This quickstart guide provides a simple route to installation but we would not recommend this method for use in any 'production' environment (i.e. testing real people). 
+There are many different ways to deploy Concerto, and the method you choose will depend on your technical expertise and project requirements. This quickstart guide provides a simple route to installation but we would not recommend this method for use in any 'production' environment (i.e. testing real people). 
 
-Hosting a web application on the public server in an efficient and secure manner requires specialist knowledge as there are many moving parts involved and considerations to make. We refer administrators and more advanced users to the [Concerto Deployment Guide](https://github.com/campsych/concerto-platform/wiki/deployment-guide) which describes the many different deployment options for real-world scenarios.
+Hosting a web application on the public server in an efficient and secure manner requires specialist knowledge. There are many moving parts involved and considerations to make. We refer administrators and more advanced users to the [Concerto Deployment Guide](https://github.com/campsych/concerto-platform/wiki/deployment-guide) which describes the many different deployment options for real-world scenarios.
 
 Generic installation instructions
 ---------------------------------
@@ -15,21 +15,23 @@ This could be done on your local computer or any networked machine running Linux
 
 Installation on Amazon EC2
 --------------------------
-This will create a single instance running Concerto inside a Virtual Private Cloud. As long as the default instance type is used (t2.micro) it should fall within [Amazon Free Tier](https://aws.amazon.com/free/) if you are eligible. Please note that you are ultimately responsible for checking if this is the case and for any charges your usage may incur. 
+This will create a single instance running Concerto inside a Virtual Private Cloud. As long as the default instance type is used (t2.micro) it should fall within [Amazon Free Tier](https://aws.amazon.com/free/) if you are eligible. Please note you are solely responsible for any charges your usage may incur. 
 
-1. Have an [Amazon AWS account](https://aws.amazon.com/) and sign-in to the Console
-2. [Create a key pair](https://eu-west-2.console.aws.amazon.com/ec2/v2/home#KeyPairs:sort=keyName)
-3. [Launch ec2-basic CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic.yml) - in the Parameters section select the Key Pair you've just created. 
-4. Once the stack is created you can find the URL to your instance in the Outputs tab.
+1. Create an [Amazon AWS account](https://aws.amazon.com/) and sign-in to the Console
+2. [Create a Key Pair](https://eu-west-2.console.aws.amazon.com/ec2/v2/home#KeyPairs:sort=keyName)
+3. [Launch ec2-basic CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic.yml) - in the Parameters section select the Key Pair you just created. 
+4. Once the stack is created you will find the URL to your instance in the Outputs tab.
 
 ### With a domain name and TLS certificate
 
-This variant is better if you own a domain name and are familiar with setting DNS records for it. It will create the same cloud resources as above but in addition it will provision a free certificate from [Let's Encrypt](https://letsencrypt.org) to provide encryption between the clients and the server.
+This variant is better if you own a domain name and are familiar with how to set DNS records for it. It will create the same cloud resources as above but it will additionally provision a free certificate from [Let's Encrypt](https://letsencrypt.org). This means that traffic between the clients and the server will be encrypted.
 
-1. Do the steps above, but [launch ec2-basic-tls CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic-tls&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic-tls.yml) instead.
+1. Create an [Amazon AWS account](https://aws.amazon.com/) and sign-in to the Console (as above)
+2. [Create a Key Pair](https://eu-west-2.console.aws.amazon.com/ec2/v2/home#KeyPairs:sort=keyName) (as above)
+3. [Launch ec2-basic-tls CloudFormation Stack](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=concerto-ec2-basic-tls&templateURL=https://s3-eu-west-1.amazonaws.com/campsych/concerto/cf/concerto-ec2-basic-tls.yml) instead.
 2. Once the stack is created there will be an IP address shown in the Outputs tab. Take note of it.
-3. Go to your domain registrar's panel and create or change `A` DNS record for your domain to point to this IP address.
-4. It is normal that it takes a while until your domain resolves to Concerto with a valid certificate. Before that happens you can access Concerto through its IP address. If you do so please note that this will not be an encrypted connection.
+3. Go to your domain registrar's panel and create or change the `A` DNS record for your domain to point to this IP address. For example, here's how to do it in [Godaddy](https://uk.godaddy.com/help/change-an-a-record-19239) or [Bluehost](https://my.bluehost.com/hosting/help/559)
+4. It can take a while until your domain resolves to Concerto with a valid certificate - this is beyond our control. Before that happens you can access Concerto through its IP address. If you do so, please note that this will not be an encrypted connection. Once your change to DNS records has taken effect you will have Concerto running at your domain with a certificate.
 
 Running Administration Panel
 ----------------------------
@@ -59,7 +61,7 @@ The above command will make Concerto available on [http://localhost:8080/](http:
 
 ### Does not work on Raspberry PI
 
-ARM architecture is not supported, mostly because of MySQL database. It might work with a different database that works on ARM, such as Postgres. You would need to rebuild the container yourself using our Dockerfile as a starting point.
+ARM architecture is not supported, mostly because Concerto uses a MySQL database. It might work with a different database that works on ARM, such as Postgres. You would need to rebuild the container yourself using our Dockerfile as a starting point.
 
 ### Version in `./docker-compose.yml` is unsupported
 
