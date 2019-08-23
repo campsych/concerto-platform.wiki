@@ -51,7 +51,7 @@ Please visit "ConcertoPlatform.com":https://concertoplatform.com for general inf
 * Library of user created nodes: (user-created nodes that can be imported into your Concerto)
 ** "Aurei node":https://github.com/campsych/concerto-platform/wiki/Aurei-node
 
-* API
+* "API":Concerto-API
 ** "Creating Authorized Client":https://github.com/campsych/concerto-platform/wiki/Creating-Authorized-Client
 ** "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token
 ** "API Requests":https://github.com/campsych/concerto-platform/wiki/API-Requests
