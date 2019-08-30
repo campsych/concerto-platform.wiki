@@ -54,6 +54,9 @@ h3. Flow - Test logic
 In flow based tests you can script your logic visually on the flowchart. You can do this using following flowchart building blocks:
 * *Nodes*
 Each node is a test that can have its input parameters, return variables and branch variables exposed through test node ports. When flow execution reaches node it passes its input parameter to underlying test logic, executes it, sets return variables ports values and select branch port to use for further flow execution.
+Special types of nodes:
+** test start - Always present on flow. Entry node for execution. When flow test has input parameters defined, they will be available through return variable ports on *test start*.
+** test end - Always present on flow. When flow test has return variables defined, they can be set through input parameters ports on *test end*. Needs to be used when you want to set value of return flow test return variables only.
 * *Ports*
 Ports are endpoints in data and execution flow between nodes. They are always located on nodes. We have following port types:
 ** execution 'in' port 
