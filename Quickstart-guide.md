@@ -6,8 +6,7 @@ Generic installation instructions
 ---------------------------------
 This could be done on your local computer or any networked machine running Linux, Windows or MacOS.
 
-1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer)
-a. Select the right version for your system ([Windows](https://id.docker.com/login/?next=%2Fid%2Foauth%2Fauthorize%2F%3Fclient_id%3D43f17c5f-9ba4-4f13-853d-9d0074e349a7%26next%3D%252F%253Foverlay%253Donboarding%26nonce%3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiI0M2YxN2M1Zi05YmE0LTRmMTMtODUzZC05ZDAwNzRlMzQ5YTciLCJleHAiOjE1NjcxNzM0NTYsImlhdCI6MTU2NzE3MzE1NiwicmZwIjoiUHFDemNqMXJ2N3RMMHFzU3dFNHFFZz09IiwidGFyZ2V0X2xpbmtfdXJpIjoiLz9vdmVybGF5PW9uYm9hcmRpbmcifQ.duhNtzNBjxm9DK8cX29k7zmJEIFWV_7qee7yKsmHdHo%26redirect_uri%3Dhttps%253A%252F%252Fhub.docker.com%252Fsso%252Fcallback%26ref%3Dlogin%26response_type%3Dcode%26scope%3Dopenid%26state%3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiI0M2YxN2M1Zi05YmE0LTRmMTMtODUzZC05ZDAwNzRlMzQ5YTciLCJleHAiOjE1NjcxNzM0NTYsImlhdCI6MTU2NzE3MzE1NiwicmZwIjoiUHFDemNqMXJ2N3RMMHFzU3dFNHFFZz09IiwidGFyZ2V0X2xpbmtfdXJpIjoiLz9vdmVybGF5PW9uYm9hcmRpbmcifQ.duhNtzNBjxm9DK8cX29k7zmJEIFWV_7qee7yKsmHdHo) / [Mac](https://hub.docker.com/editions/community/docker-ce-desktop-mac)). You'll be asked to register for a DockerID.
+1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer). You may need to Sign Up for a DockerID.
 2. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
 3. Download [docker-compose.yml](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/docker-compose/docker-compose.yml) file and save to a path of your choice
 4. Start it:
