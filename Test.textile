@@ -52,13 +52,18 @@ Typical use case:
 h3. Flow - Test logic
 
 In flow based tests you can script your logic visually on the flowchart. You can do this using following flowchart building blocks:
-* *Nodes* - Each node is a test that can have its input parameters, return variables and branch variables exposed through test node ports. When flow execution reaches node it passes its input parameter to underlying test logic, executes it, sets return variables ports values and select branch port to use for further flow execution.
-* *Ports* - Ports are endpoints in data and execution flow between nodes. They are always located on nodes. We have following port types:
+* *Nodes*
+Each node is a test that can have its input parameters, return variables and branch variables exposed through test node ports. When flow execution reaches node it passes its input parameter to underlying test logic, executes it, sets return variables ports values and select branch port to use for further flow execution.
+* *Ports*
+Ports are endpoints in data and execution flow between nodes. They are always located on nodes. We have following port types:
 ** execution 'in' port 
 ** execution 'out' port (branch)
 ** input parameter port
 ** return variable port
-
+* *Connections*
+Each connection is made from one port to another. There are two possible connection types:
+** execution - Made from execution 'out' port to execution 'in' port. Tells the flow that when node execution is finished and when it is supposed to leave the node using connected execution 'out' port, next node that should be executed is the one connected on the other side of connection.
+** data - Made from return variable port to input parameter port. When the node containing connected input parameter port will be executed it will fill the value of input parameter port with value of connected return variable port. Data connections can also have *return* function defined. It's R code function that can convert variable from connected return variable port before setting it to input parameter port.
 
 
 
