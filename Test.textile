@@ -59,10 +59,10 @@ Special types of nodes:
 ** *test end* - Always present on flow. When flow test has return variables defined, they can be set through input parameters ports on *test end*. Needs to be used when you want to set value of return flow test return variables only.
 * *Ports*
 Ports are endpoints in data and execution flow between nodes. They are always located on nodes. We have following port types:
-** *execution 'in' port*
-** *execution 'out' port (branch)*
-** *input parameter port*
-** *return variable port*
+** execution 'in' port
+** execution 'out' port (branch)
+** input parameter port
+** return variable port
 * *Connections*
 Each connection is made from one port to another. There are two possible connection types:
 ** *execution* - Made from execution 'out' port to execution 'in' port. Tells the flow that when node execution is finished and when it is supposed to leave the node using connected execution 'out' port, next node that should be executed is the one connected on the other side of connection.
