@@ -22,7 +22,7 @@ h2. Base properties
 
 h2. Test input
 
-List of accepted input parameters that can be used passed to test and used in test logic. Each input parameter consist of following properties:
+List of accepted input parameters that can be used passed to test and used in test logic. Test input section is not available for wizard based tests (when test *Type* is *wizard*). Each input parameter consist of following properties:
 * *Name* - Identifier that will be used to reference input parameter.
 * *Description* - Text describing role of input parameter. It can be shown as contextual information when using this object later on.
 * *URL* - Only for tests launched directly through URL (top most tests, no sub-tests). If checked, it means that this input parameter value can be set through URL (using URL parameter with same name). If unchecked, it will not allow to set it through URL parameters.
