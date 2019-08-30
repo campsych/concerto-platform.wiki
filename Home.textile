@@ -12,11 +12,11 @@ Please visit "ConcertoPlatform.com":https://concertoplatform.com for general inf
 ** "Reporting Issues":https://github.com/campsych/concerto-platform/wiki/Reporting-Issues
 ** "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
 
-* Video Tutorials for Simple Tests:
+* Video Tutorials for Simple Tests (*OUTDATED*):
 ** "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 ** "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
 
-* In Depth Information and Guides on Test Creation:
+* In Depth Information and Guides on Test Creation (*OUTDATED*):
 ** "How to check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
 ** "How to validate a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
 ** "How to upload items":https://github.com/campsych/concerto-platform/wiki/Item-uploading (including a video tutorial)
@@ -29,7 +29,7 @@ Please visit "ConcertoPlatform.com":https://concertoplatform.com for general inf
 ** "How to import Concerto v4 tests into v5":https://github.com/campsych/concerto-platform/wiki/Importing-Concerto-Platform-v4-tests-into-v5
 ** "How to create a button that runs JavaScript before submitting":https://github.com/campsych/concerto-platform/wiki/How-to-create-a-button-that-runs-JavaScript-before-submitting
 
-* Starter Content Nodes: (wiki pages mostly still under construction)
+* Starter Content Nodes (*OUTDATED*):
 ** "Info node":https://github.com/campsych/concerto-platform/wiki/Info-node
 ** "Consent node":https://github.com/campsych/concerto-platform/wiki/Consent-node
 ** "Form node":https://github.com/campsych/concerto-platform/wiki/Form-node (Demographics)
@@ -48,7 +48,7 @@ Please visit "ConcertoPlatform.com":https://concertoplatform.com for general inf
 ** "Get Promoted Var node":https://github.com/campsych/concerto-platform/wiki/Get-Promoted-Var-node
 ** "Set Promoted Var node":https://github.com/campsych/concerto-platform/wiki/Set-Promoted-Var-node
 
-* Library of user created nodes: (user-created nodes that can be imported into your Concerto)
+* Library of user created nodes (*OUTDATED*): (user-created nodes that can be imported into your Concerto)
 ** "Aurei node":https://github.com/campsych/concerto-platform/wiki/Aurei-node
 
 * "API":Concerto-API
