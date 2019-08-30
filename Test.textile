@@ -27,3 +27,38 @@ List of accepted input parameters that can be used passed to test and used in te
 * *Description* - Text describing role of input parameter. It can be shown as contextual information when using this object later on.
 * *URL* - Only for tests launched directly through URL (top most tests, no sub-tests). If checked, it means that this input parameter value can be set through URL (using URL parameter with same name). If unchecked, it will not allow to set it through URL parameters.
 * *Default value* - Default string value to use when no value specified. Defaults to NA.
+
+h2. Test logic
+
+Test logic section will be different depending on the test *Type* selected.
+
+h3. Code - Test logic
+
+For code based tests, test logic will be plain R code that should be executed when the test is run. Input parameters can be accessed directly in test logic code. You can set values of your return variables by just declaring variable with the same name in your code.
+
+Typical use case: 
+* reusable functions/subroutines
+
+h3. Wizard - Test logic
+
+In wizard based tests you are not able to change the logic directly. What you can do is, set the value of exposed test wizard parameters, that are test input parameters of test wizard source test, but with extra graphic user interface to simplify setting their value (and make it less error prone).
+Each test wizard has its source test that it's build on top of. Test wizard based test will use its test wizard source test input parameters, logic and return variables at execution.
+Each test wizard parameter can belong to test wizard step and each test wizard can be split into multiple steps.
+
+Typical use case:
+* parametrized tests that share same test logic, but implementations differs in parameter values
+* flow nodes source tests
+
+h3. Flow - Test logic
+
+In flow based tests you can script your logic visually on the flowchart. You can do this using following flowchart building blocks:
+* *Nodes* - Each node is a test that can have its input parameters, return variables and branch variables exposed through test node ports. When flow execution reaches node it passes its input parameter to underlying test logic, executes it, sets return variables ports values and select branch port to use for further flow execution.
+* *Ports* - Ports are endpoints in data and execution flow between nodes. They are always located on nodes. We have following port types:
+** execution 'in' port 
+** execution 'out' port (branch)
+** input parameter port
+** return variable port
+
+
+
+
