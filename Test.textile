@@ -1,6 +1,6 @@
 *Test* is an object that contains execution logic. This is the brain of your web app. Each test can take multiple input parameters, perform a task that it's designed to do and when finished return multiple return variables (results).
 
-h2. Administration panel properties
+h2. Base properties
 * *Accessibility* - Describes who can view and edit object in administration panel. Can be one of:
 ** *private* - Can be only accessed by owner, or super admins.
 ** *group* - Can be only accessed by owner, users belonging to same group as object, or super admins.
@@ -19,3 +19,11 @@ h2. Administration panel properties
 ** *regular* - Can be launched directly from URL.
 ** *subtest* - Can't be launched directly from URL. Can only be run from within other test.
 ** *featured* (deprecated) - Can be launched directly from URL and is also listed on Concerto Platform start page.
+
+h2. Test input
+
+List of accepted input parameters that can be used passed to test and used in test logic. Each input parameter consist of following properties:
+* *Name* - Identifier that will be used to reference input parameter.
+* *Description* - Text describing role of input parameter. It can be shown as contextual information when using this object later on.
+* *URL* - Only for tests launched directly through URL (top most tests, no sub-tests). If checked, it means that this input parameter value can be set through URL (using URL parameter with same name). If unchecked, it will not allow to set it through URL parameters.
+* *Default value* - Default string value to use when no value specified. Defaults to NA.
