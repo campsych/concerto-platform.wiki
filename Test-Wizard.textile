@@ -49,3 +49,4 @@ for hiding parameter when *showOptions* parameter (checkbox) is unchecked.
 
 h3. Test Wizard Preview
 
+Preview of how test wizard will look like. You can see here all steps (as tabs), and their parameters. Good place to set test wizard default values.
