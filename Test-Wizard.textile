@@ -40,3 +40,12 @@ Extension for source test input parameters, that allows to define more complex e
 ** Test
 ** Test wizard
 ** View template
+* *Hide condition* - Used to hide parameter editor depending on values of other parameters. E.g.:
+<pre><code>values.showOptions == 0</code></pre> 
+for hiding parameter when *showOptions* parameter (checkbox) is unchecked.
+* *Definition* - More detailed definition of parameter. Contents depends on the *Type* of parameter. E.g. can define default value, group fields, drop-down list options, etc.
+* *Passable through URL* - Override for *URL* flag of input parameter.
+* *Order* - Parameters will be sorted by this value inside their parent step.
+
+h3. Test Wizard Preview
+
