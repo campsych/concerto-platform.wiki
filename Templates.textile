@@ -1,4 +1,4 @@
-View templates are pages that will be shown to users during the test execution. Everything what the user see in his browser during the test is view template. They are called templates because most pages will accept parameters from the test logic and change their look depending on their value.
+Templates are pages that will be shown to users during the test execution. Everything that the user sees in their browser window during the test is determined at the template level. We call them templates because most pages will accept parameters from the test logic and change their look depending on their value.
 
 h2. Base properties
 * *Accessibility* - Describes who can view and edit object in administration panel. Can be one of:
