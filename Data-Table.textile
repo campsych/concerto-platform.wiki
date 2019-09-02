@@ -16,18 +16,18 @@ h2. Data table structure
 List of columns of your table. Each column is defined by the following properties:
 * *Name* - Unique identifier that will be used to address a column.
 * *Type* - Data type of a column. This can be one of the following:
-** boolean (used for TRUE/FALSE variables)
-** bigint (used for large numeric values)
+** boolean
+** bigint
 ** date
 ** datetime
 ** decimal
-** float (used when XX)
-** integer (used for numeric values up to XX)
-** smallint (used for numeric values up to XX)
+** float
+** integer 
+** smallint 
 ** string
 ** text
 
-All tables are required to have a column *id* of type bigint. It's value is auto-generated when record is inserted. The column is added automatically on table creation and can't be edited or removed.
+All tables must have an *id* column with the type bigint. This value will be auto-generated when a new record (row) is inserted into the table. The column is added automatically on table creation and cannot be edited or removed.
 
 h2. Data
 
