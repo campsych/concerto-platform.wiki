@@ -13,7 +13,7 @@ h2. Base properties
 
 h2. Data table structure
 
-List of columns of your table. Each column is defined by the following properties:
+List of the columns in your table. Each column is defined by the following properties:
 * *Name* - Unique identifier that will be used to address a column.
 * *Type* - Data type of a column. This can be one of the following:
 ** boolean
