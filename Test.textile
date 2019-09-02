@@ -1,4 +1,4 @@
-*Test* is an object that contains execution logic. This is the brain of your web app. Each test can take multiple input parameters, perform a task that it's designed to do and when finished return multiple return variables (results).
+A *Test* is an object that contains execution logic. This is the brain of your web app. Any given test can take a set of input parameters, perform a set of tasks and then output a set of return variables (results).
 
 h2. Base properties
 * *Accessibility* - Describes who can view and edit object in administration panel. Can be one of:
