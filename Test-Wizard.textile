@@ -8,7 +8,7 @@ h2. Base properties
 * *Archived* - Archived objects won't be selectable from test wizard parameters.
 * *Description* - Text describing purpose of the object. It can be visible as contextual information when using this object later on.
 * *Groups* - Groups this object is belonging to. Used in conjunction with *Accessibility*.
-* *Name* - Unique, human readable identifier, that will be used to reference the test in your test logic.
+* *Name* - Unique, human readable identifier, that will be used to reference the test wizard.
 * *Test* - Source test that we want to make wizard for.
 * *Owner* - Object owner. Used in conjunction with *Accessibility*.
 
