@@ -19,7 +19,7 @@ This is a good place to start to understand the main building blocks of Concerto
 * "Tests":https://github.com/campsych/concerto-platform/wiki/Tests
 * "Test Wizards":https://github.com/campsych/concerto-platform/wiki/Test-Wizards
 * "Data Tables":https://github.com/campsych/concerto-platform/wiki/Data-Tables
-* "Templates":https://github.com/campsych/concerto-platform/wiki/View-Templates
+* "Templates":https://github.com/campsych/concerto-platform/wiki/Templates
 * "Files":https://github.com/campsych/concerto-platform/wiki/Files
 * "Users"
 * "Administration"
