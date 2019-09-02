@@ -11,3 +11,32 @@ h2. Base properties
 * *Name* - Unique, human readable identifier, that will be used to reference the test in your test logic.
 * *Test* - Source test that we want to make wizard for.
 * *Owner* - Object owner. Used in conjunction with *Accessibility*.
+
+h2. Test Wizard Steps
+
+Used to group test wizard parameters into thematic sections. Each step is described by following properties:
+* *Title* - Step title, that will be visible as a tab name for wizard step group.
+* *Description* - Description visible for users while being on specific wizard step.
+* *Order* - Order index of wizard step. Used to sort test wizard steps tabs.
+
+h2. Test Wizard Params
+
+Extension for source test input parameters, that allows to define more complex edit method for input parameter value. Described by following properties:
+* *Step* - Test wizard step that it's attached to. Each test wizard parameter needs to be attached to a single step.
+* *Test variable* - Source test input parameter that this test wizard param is extension of.
+* *Label* - Text label of wizard param that will be visible on test wizard.
+* *Type* - Wizard param editor type. Can be one of following:
+** Checkbox
+** Data table
+** Data table column
+** Data table column map
+** Drop-down list
+** Group
+** HTML
+** List
+** Multi-line text
+** R code
+** Single-line text
+** Test
+** Test wizard
+** View template
