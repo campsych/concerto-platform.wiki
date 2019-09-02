@@ -1,71 +1,72 @@
-A *Test* is an object that contains execution logic. This is the brain of your web app. Any given test can take a set of input parameters, perform a set of tasks and then output a set of return variables (results).
+A *Test* is an object that contains execution logic. This is the brain of your web app. Any given test can take a set of input parameters, perform a set of tasks and then output a set of return variables. These three components are described in detail below as Test Inputs, Test Logic and Test Outputs respectively.
 
 h2. Base properties
-* *Accessibility* - Describes who can view and edit object in administration panel. Can be one of:
-** *private* - Can be only accessed by owner, or super admins.
-** *group* - Can be only accessed by owner, users belonging to same group as object, or super admins.
-** *public* - Can be accessed by anyone logged in to the panel.
-* *Archived* - Archived objects won't be selectable from test wizard parameters.
-* *Description* - Text describing purpose of the object. It can be visible as contextual information when using this object later on.
-* *Groups* - Groups this object is belonging to. Used in conjunction with *Accessibility*.
+* *Accessibility* - Describes who can view and edit an object in the administration panel. This can be one of the following:
+** *private* - Can only be accessed by owner of the object, or super admins.
+** *group* - Can be accessed by owner, users belonging to the same group as the object, or super admins.
+** *public* - Can be accessed by anyone logged in to the administration panel.
+* *Archived* - Archived objects will not be selectable from test wizard parameters.
+* *Description* - Text describing the purpose of the object. This is visible as contextual information when using this object.
+* *Groups* - Groups that this object belongs to. Used in conjunction with *Accessibility*.
 * *Name* - Unique, human readable identifier, that will be used to reference the test in your test logic.
 * *Owner* - Object owner. Used in conjunction with *Accessibility*.
-* *Type* - Describes type of logic used. Can be one of:
-** *code* - Plain R code.
-** *wizard* - Test is a test wizard implementation. It can override test wizard parameters default values and it will use test logic of its test wizard source test.
-** *flow* - Test logic is scripted visually using flow chart.
+* *Type* - Describes the type of logic used. This can be one of the following:
+** *code* - the test logic is comprised of plain R code.
+** *wizard* - the test logic is determined by a test wizard. Wizards can be used to override the default values of test parameters.
+** *flow* - Test logic is scripted visually using the flow chart.
 * *URL name* - Unique string that will be used in URL to launch this test.
-* *Visibility* - Defines if and from where this test can be run. Can be one of:
+* *Visibility* - Defines if and from where this test can be run. This can be one of the following:
 ** *regular* - Can be launched directly from URL.
-** *subtest* - Can't be launched directly from URL. Can only be run from within other test.
-** *featured* - Can be launched directly from URL and is also listed on Concerto Platform start page.
+** *subtest* - Can only be run from within another test, and cannot be launched directly from URL
+** *featured* - Can be launched directly from URL and will also be listed in 'available tests' dropdown on the main domain where you have Concerto platform installed.
 
-h2. Test input
+h2. Test Inputs
 
-List of accepted input parameters that can be passed to test and used in test logic. Test input section is not available for wizard based tests (when test *Type* is *wizard*). Each input parameter consist of following properties:
-* *Name* - Identifier that will be used to reference input parameter.
-* *Description* - Text describing role of input parameter. It can be shown as contextual information when using this object later on.
-* *URL* - Only for tests launched directly through URL (top most tests, no sub-tests). If checked, it means that this input parameter value can be set through URL (using URL parameter with same name). If unchecked, it will not allow to set it through URL parameters.
-* *Default value* - Default string value to use when no value specified. Defaults to NA.
+Input parameters can be passed to a Concerto test and used in test logic. The test input section is not available for wizard-based tests. Each input parameter consists of the following properties:
+* *Name* - Identifier that will be used to reference the input parameter.
+* *Description* - Text describing the purpose of the input parameter.
+* *URL* - If checked, it means that this input parameter value can be set through the URL (using a URL parameter with same name). If unchecked, it will not allow this parameter to be set through the URL. This only applies for for tests that can be launched directly through the URL and not to sub-tests.
+* *Default value* - Default string value to use for this parameter when no value has been specified. Defaults to NA.
 
-h2. Test logic
+h2. Test Logic
 
 Test logic section will be different depending on the test *Type* selected.
 
-h3. Code - Test logic
+h3. Code-based test logic
 
-For code based tests, test logic will be plain R code that should be executed when the test is run. Input parameters can be accessed directly in test logic code. You can set values of your return variables by just declaring variable with the same name in your code.
+For code-based tests, the test logic will be plain R code that should be executed when the test is run. Input parameters can be accessed directly in test logic code. You can set values for your return variables by just declaring a variable with the same name in your code.
 
 Typical use case: 
 * reusable functions/subroutines
 
-h3. Wizard - Test logic
+h3. Wizard-based test logic
 
-In wizard based tests you are not able to change the logic directly. What you can do is, set the value of exposed test wizard parameters, that are test input parameters of test wizard source test, but with extra graphic user interface to simplify setting their value (and make it less error prone).
-Each test wizard has its source test that it's build on top of. Test wizard based test will use its test wizard source test input parameters, logic and return variables at execution.
-Each test wizard parameter can belong to test wizard step and each test wizard can be split into multiple steps.
+In wizard-based tests you are not able to change the logic directly. What you can do is, set the value of exposed test wizard parameters, that are test input parameters of test wizard source test, but with extra graphic user interface to simplify setting their value (and make it less error prone).
+Every test wizard has a source test that it is built on top of. Wizard-based tests will use their source test's input parameters, logic and return variables at execution.
+Each test wizard parameter can belong to a step in the test wizard and each wizard can be split into multiple steps.
 
 Typical use case:
-* parametrized tests that share same test logic, but implementations differs in parameter values
-* flow nodes source tests
+* parametrized tests that share the same test logic, but implementations differs in parameter values (for example multi-language versions of the same test but with different item banks or norms)
+* some starter content nodes are effectively wizards whose source test is in R code
 
-h3. Test flow - Test logic
+h3. Flow-based test logic
 
-In flow based tests you can script your logic visually on the flowchart. You can do this using following flowchart building blocks:
+In flow-based tests you can script your logic visually by connecting elements in the flowchart. You can do this using following nodes, which are the building blocks of flow-based tests:
 * *Nodes*
-Each node is a test that can have its input parameters, return variables and branch variables exposed through test node ports. When flow execution reaches node it passes its input parameter to underlying test logic, executes it, sets return variables ports values and select branch port to use for further flow execution.
+Each node is a test that can have its input parameters, return variables and branch variables exposed through test node ports. When flow execution reaches a node, it passes its input parameter to the underlying test logic, executes it, sets return variables ports values and then selects a branch port to use for further flow execution. This means you can string nodes together in the flowchart to accomplish any tasks that you want your test to perform.
+
 Special types of nodes:
-** *test start* - Always present on flow. Entry node for execution. When flow test has input parameters defined, they will be available through return variable ports on *test start*.
-** *test end* - Always present on flow. When flow test has return variables defined, they can be set through input parameters ports on *test end*. Needs to be used when you want to set value of return flow test return variables only.
+** *test start* - Always present, these are the entry node for execution and always come first in flow. When a flow-based test has input parameters defined, these will be available through the return variable ports on the *test start* node.
+** *test end* - Always present, these are the end node for execution and always come last in flow. When a flow-based test has return variables defined, these will be available through the input parameters ports on the *test end* node. Needs to be used when you want to set value of return flow test return variables only.
 * *Ports*
-Ports are endpoints in data and execution flow between nodes. They are always located on nodes. We have following port types:
+All nodes have ports. Ports are the endpoints in data and execution flow between nodes. We have the following port types:
 ** execution 'in' port
 ** execution 'out' port (branch)
 ** input parameter port
 ** return variable port
 * *Connections*
 Each connection is made from one port to another. There are two possible connection types:
-** *execution* - Made from execution 'out' port to execution 'in' port. Tells the flow that when node execution is finished and when it is supposed to leave the node using connected execution 'out' port, next node that should be executed is the one connected on the other side of connection.
+** *execution* - Made from execution 'out' port to execution 'in' port. This connection tells the flow what to do after a given node has finished executing its code. This is done by connecting the execution 'out' port of the first node to the execution 'in' port of the second node.
 ** *data* - Made from return variable port to input parameter port. When the node containing connected input parameter port will be executed it will fill the value of input parameter port with value of connected return variable port. Data connections can also have *return* function defined. It's R code function that can convert variable from connected return variable port before setting it to input parameter port.
 
 Typical use case:
