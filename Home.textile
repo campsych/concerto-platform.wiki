@@ -16,10 +16,10 @@ h2. Overview
 
 This is a good place to start to understand the main building blocks of Concerto. Each one has its own tab in the administration panel.
 
-* "Tests":https://github.com/campsych/concerto-platform/wiki/Test
-* "Test Wizards":https://github.com/campsych/concerto-platform/wiki/Test-Wizard
-* "Data Tables":https://github.com/campsych/concerto-platform/wiki/Data-Table
-* "Templates":https://github.com/campsych/concerto-platform/wiki/View-Template
+* "Tests":https://github.com/campsych/concerto-platform/wiki/Tests
+* "Test Wizards":https://github.com/campsych/concerto-platform/wiki/Test-Wizards
+* "Data Tables":https://github.com/campsych/concerto-platform/wiki/Data-Tables
+* "Templates":https://github.com/campsych/concerto-platform/wiki/View-Templates
 * "Files":https://github.com/campsych/concerto-platform/wiki/Files
 * "Users"
 * "Administration"
