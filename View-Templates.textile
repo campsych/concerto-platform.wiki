@@ -10,3 +10,19 @@ h2. Base properties
 * *Groups* - Groups this object is belonging to. Used in conjunction with *Accessibility*.
 * *Name* - Unique, human readable identifier, that will be used to reference view template in your test logic.
 * *Owner* - Object owner. Used in conjunction with *Accessibility*.
+
+h2. Head tag
+
+HTML code that should be appended to head tag when this view template will be shown.
+
+h2. CSS
+
+CSS code that should be parsed when this template is shown.
+
+h2. javascript
+
+javascript code that should be executed when this template is shown.
+
+h2. HTML body
+
+Actual template contents. Can be any valid HTML (including CSS or javascript). User can edit it using WYSIWYG editor mode or source mode.
