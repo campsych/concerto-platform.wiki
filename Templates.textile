@@ -1,19 +1,19 @@
-Templates are pages that will be shown to users during the test execution. Everything that the user sees in their browser window during the test is determined at the template level. We call them templates because most pages will accept parameters from the test logic and change their look depending on their value.
+Templates are pages that will be shown to users during the test execution. Everything that the user sees in their browser window during the test can be determined at the template level. We call them templates because most pages will accept parameters from the test logic and change their look depending on the value of these parameters.
 
 h2. Base properties
-* *Accessibility* - Describes who can view and edit object in administration panel. Can be one of:
-** *private* - Can be only accessed by owner, or super admins.
-** *group* - Can be only accessed by owner, users belonging to same group as object, or super admins.
-** *public* - Can be accessed by anyone logged in to the panel.
-* *Archived* - Archived objects won't be selectable from test wizard parameters.
-* *Description* - Text describing purpose of the object. It can be visible as contextual information when using this object later on.
-* *Groups* - Groups this object is belonging to. Used in conjunction with *Accessibility*.
-* *Name* - Unique, human readable identifier, that will be used to reference view template in your test logic.
+* *Accessibility* - Describes who can view and edit an object in the administration panel. This can be one of the following:
+** *private* - Can only be accessed by owner of the object, or super admins.
+** *group* - Can be accessed by owner, users belonging to the same group as the object, or super admins.
+** *public* - Can be accessed by anyone logged in to the administration panel.
+* *Archived* - Archived objects will not be selectable from test wizard parameters.
+* *Description* - Text describing the purpose of the object. This is visible as contextual information when using this object.
+* *Groups* - Groups that this object belongs to. Used in conjunction with *Accessibility*.
+* *Name* - Unique, human readable identifier, that will be used to reference the test in your test logic.
 * *Owner* - Object owner. Used in conjunction with *Accessibility*.
 
 h2. Head tag
 
-HTML code that should be appended to head tag when this view template will be shown.
+HTML code that should be appended to the head tag when this template is shown.
 
 h2. CSS
 
@@ -25,4 +25,4 @@ javascript code that should be executed when this template is shown.
 
 h2. HTML body
 
-Actual template contents. Can be any valid HTML (including CSS or javascript). User can edit it using WYSIWYG editor mode or source mode.
+Actual template contents. This can be any valid HTML (including CSS or javascript). It is possible to edit this using the  WYSIWYG editor or by editing the code directly in 'source' mode.
