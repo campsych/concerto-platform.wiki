@@ -18,7 +18,7 @@ h2. Base properties
 * *Visibility* - Defines if and from where this test can be run. Can be one of:
 ** *regular* - Can be launched directly from URL.
 ** *subtest* - Can't be launched directly from URL. Can only be run from within other test.
-** *featured* (deprecated) - Can be launched directly from URL and is also listed on Concerto Platform start page.
+** *featured* - Can be launched directly from URL and is also listed on Concerto Platform start page.
 
 h2. Test input
 
