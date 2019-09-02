@@ -1,0 +1,1 @@
+Library of global, publicly accessible files that can be used anywhere from you view templates to test logic itself. They can be uploaded through files manager in administration panel.
