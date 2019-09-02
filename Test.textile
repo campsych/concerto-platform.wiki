@@ -69,7 +69,7 @@ Each connection is made from one port to another. There are two possible connect
 ** *data* - Made from return variable port to input parameter port. When the node containing connected input parameter port will be executed it will fill the value of input parameter port with value of connected return variable port. Data connections can also have *return* function defined. It's R code function that can convert variable from connected return variable port before setting it to input parameter port.
 
 Typical use case:
-* top-most test execution flow
+* top-most test execution logic
 
 h3. Test output
 
