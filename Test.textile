@@ -22,7 +22,7 @@ h2. Base properties
 
 h2. Test input
 
-List of accepted input parameters that can be used passed to test and used in test logic. Test input section is not available for wizard based tests (when test *Type* is *wizard*). Each input parameter consist of following properties:
+List of accepted input parameters that can be passed to test and used in test logic. Test input section is not available for wizard based tests (when test *Type* is *wizard*). Each input parameter consist of following properties:
 * *Name* - Identifier that will be used to reference input parameter.
 * *Description* - Text describing role of input parameter. It can be shown as contextual information when using this object later on.
 * *URL* - Only for tests launched directly through URL (top most tests, no sub-tests). If checked, it means that this input parameter value can be set through URL (using URL parameter with same name). If unchecked, it will not allow to set it through URL parameters.
@@ -73,6 +73,11 @@ h3. Test output
 This section contains test output. It's not available for *Wizard* based tests. It's split into two categories:
 * *Return variables* - Variables containing test results
 * *Branches* - Execution path that describes what next should be executed
+
+Similarly to *Input parameters*, *Return variables* and *Branches* are defined by following properties:
+* *Name* - Identifier that will be used to reference output.
+* *Description* - Text describing role of output. It can be shown as contextual information when using this object later on.
+* *Default value* - Default string value to use when no value specified. Defaults to NA. Doesn't do anything for *Branches*.
 
 h3. Error logs
 
