@@ -56,10 +56,10 @@ In flow-based tests you can script your logic visually by connecting elements in
 Each node is a test that can have its input parameters, return variables and branch variables exposed through test node ports. When flow execution reaches a node, it passes its input parameter to the underlying test logic, executes it, sets return variables ports values and then selects a branch port to use for further flow execution. This means you can string nodes together in the flowchart to accomplish any tasks that you want your test to perform.
 
 Special types of nodes:
-** *test start* - Always present, these are the entry node for execution and always come first in flow. When a flow-based test has input parameters defined, these will be available through the return variable ports on the *test start* node.
-** *test end* - Always present, these are the end node for execution and always come last in flow. When a flow-based test has return variables defined, these will be available through the input parameters ports on the *test end* node. Needs to be used when you want to set value of return flow test return variables only.
+** *test start* - Always present, this is the entry node for execution and always come first in flow. When a flow-based test has input parameters defined, these will be available through the return variable ports on the *test start* node.
+** *test end* - Always present, this is the end node for execution and always come last in flow. When a flow-based test has return variables defined, these will be available through the input parameters ports on the *test end* node. If you want to use the return variables of a given flow-based test elsewhere, then you need to ensure that this test end node is executed i.e. that whatever comes last in your test is connected to this node.
 * *Ports*
-All nodes have ports. Ports are the endpoints in data and execution flow between nodes. We have the following port types:
+Ports are the endpoints in data and execution flow between nodes. All nodes have ports and they come in the following types:
 ** execution 'in' port
 ** execution 'out' port (branch)
 ** input parameter port
@@ -67,24 +67,24 @@ All nodes have ports. Ports are the endpoints in data and execution flow between
 * *Connections*
 Each connection is made from one port to another. There are two possible connection types:
 ** *execution* - Made from execution 'out' port to execution 'in' port. This connection tells the flow what to do after a given node has finished executing its code. This is done by connecting the execution 'out' port of the first node to the execution 'in' port of the second node.
-** *data* - Made from return variable port to input parameter port. When the node containing connected input parameter port will be executed it will fill the value of input parameter port with value of connected return variable port. Data connections can also have *return* function defined. It's R code function that can convert variable from connected return variable port before setting it to input parameter port.
+** *data* - Made from a return variable port to an input parameter port. This can be used to pass variables between nodes i.e. from the return variable port of node A to the input parameter port of node B. The value of the input parameter port will be set to the return variable when node B is executed. Data connections can also have a *return* function defined, which is an R code function that performs operations on the return variable from node A before setting it as the input parameter of node B. 
 
 Typical use case:
 * top-most test execution logic
 
-h3. Test output
+h3. Test Outputs
 
-This section contains test output. It's not available for *Wizard* based tests. It's split into two categories:
+This section does not apply to wizard-based tests. The outputs from other tests are split into two categories:
 * *Return variables* - Variables containing test results
-* *Branches* - Execution path that describes what next should be executed
+* *Branches* - Execution path that describes what should happen next
 
-Similarly to *Input parameters*, *Return variables* and *Branches* are defined by following properties:
-* *Name* - Identifier that will be used to reference output.
-* *Description* - Text describing role of output. It can be shown as contextual information when using this object later on.
-* *Default value* - Default string value to use when no value specified. Defaults to NA. Doesn't do anything for *Branches*.
+Similarly to *Input parameters*, *Return variables* and *Branches* are defined by the following properties:
+* *Name* - Identifier that will be used to reference the output.
+* *Description* - Text describing the role of the output.
+* *Default value* - Default string value to use when no value has been specified for the output. Defaults to NA. The default value property does not do anything for *Branches*.
 
 h3. Error logs
 
-List of registered error logs. It will contain both test logic errors (R exception) and template errors (javascript exceptions). Test need to be run directly (not as subtest) to register error logs.
+Concerto has an in-built error log that will list both test logic errors (R exceptions) and template errors (javascript exceptions). Tests need to be run directly (and not as a subtest) in order to log errors.
 
 
