@@ -49,7 +49,7 @@ Typical use case:
 * parametrized tests that share same test logic, but implementations differs in parameter values
 * flow nodes source tests
 
-h3. Flow - Test logic
+h3. Test flow - Test logic
 
 In flow based tests you can script your logic visually on the flowchart. You can do this using following flowchart building blocks:
 * *Nodes*
@@ -68,5 +68,14 @@ Each connection is made from one port to another. There are two possible connect
 ** *execution* - Made from execution 'out' port to execution 'in' port. Tells the flow that when node execution is finished and when it is supposed to leave the node using connected execution 'out' port, next node that should be executed is the one connected on the other side of connection.
 ** *data* - Made from return variable port to input parameter port. When the node containing connected input parameter port will be executed it will fill the value of input parameter port with value of connected return variable port. Data connections can also have *return* function defined. It's R code function that can convert variable from connected return variable port before setting it to input parameter port.
 
+h3. Test output
+
+This section contains test output. It's not available for *Wizard* based tests. It's split into two categories:
+* *Return variables* - Variables containing test results
+* *Branches* - Execution path that describes what next should be executed
+
+h3. Error logs
+
+List of registered error logs. It will contain both test logic errors (R exception) and template errors (javascript exceptions). Test need to be run directly (not as subtest) to register error logs.
 
 
