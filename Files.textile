@@ -1,1 +1,3 @@
-Library of global, publicly accessible files that can be used anywhere from you view templates to test logic itself. They can be uploaded through files manager in administration panel.
+The Files tab allows you to manage images, documents and any other assets that your test may need to use which are not handled within the tests, data tables or templates sections. It is your library of global, publicly accessible files that can be used anywhere - from your templates to test logic. 
+
+You can upload, organise and search for Files using the built-in features in the administration panel. 
