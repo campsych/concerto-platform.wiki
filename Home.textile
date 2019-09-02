@@ -12,7 +12,7 @@ h2. Collaboration with Concerto Platform:
 * "Reporting Issues":https://github.com/campsych/concerto-platform/wiki/Reporting-Issues
 * "Translation guide":https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform
 
-h2. Overview (UNDER CONSTRUCTION)
+h2. Overview
 
 * "Test":https://github.com/campsych/concerto-platform/wiki/Test
 * "Test Wizard":https://github.com/campsych/concerto-platform/wiki/Test-Wizard
