@@ -10,3 +10,25 @@ h2. Base properties
 * *Groups* - Groups this object is belonging to. Used in conjunction with *Accessibility*.
 * *Name* - Unique, human readable identifier, that will be used to reference the data table.
 * *Owner* - Object owner. Used in conjunction with *Accessibility*.
+
+h2. Data table structure
+
+List of columns of your table. Each column is defined by following properties:
+* *Name* - Unique identifier that will be used to address column.
+* *Type* - Data type of column. Can be one of:
+** boolean
+** bigint
+** date
+** datetime
+** decimal
+** float
+** integer
+** smallint
+** string
+** text
+
+All tables are required to have a column *id* of type bigint. It's value is auto-generated when record is inserted. The column is added automatically on table creation and can't be edited or removed.
+
+h2. Data
+
+Actual records in your data table.
