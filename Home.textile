@@ -24,6 +24,20 @@ This is a good place to start to understand the main building blocks of Concerto
 * Users
 * Administration
 
+h2. Basic How-To's
+
+* Show Page
+* Execute Custom Code
+* Branch Your Test Logic
+* Run a Sub-Test
+* Pass Test Variables Between Nodes
+* Pass URL Parameter As a Test Variable
+* Get User Input From a Template As a Test Variable
+* Pass Test Variable To a Template
+* Perform Data Table Operations
+* Authenticate Users
+* Make Your Test Available In Multiple Languages
+
 h2. Video Tutorials for Simple Tests (*OUTDATED*):
 * "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 * "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
