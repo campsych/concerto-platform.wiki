@@ -5,6 +5,9 @@ Each node in your test logic flowchart is a separate sub-test. To create a node,
 h2. Goal
 
 We want to execute custom code, without creating a dedicated test for it. The sole purpose of the node will be to print out "Hello world!" text string.
+We should see something similar to this in our browser console. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_6.png!
+Above is taken from Chrome's browser console (in Chrome: *F12* to start developer tools, and go to *console* tab for console).
 
 h2. Walkthrough
 
@@ -17,3 +20,9 @@ To edit *Code* param, click on its edit icon.
 # Enter R code
 Now you need to enter R code that you want to execute. See below for code that we should use here to print out "Hello world!". When done *Save* all your changes.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_3.png!
+# Connect *eval* node
+For out *eval* node to be executed, we need to connect it to execution flow. To do this, drag connection from *test start* execution *out* port to *eval* node execution *in* port.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_4.png!
+# Debug test
+To debug test, click *Debug test* button in bottom-right corner of your flowchart. The difference between running test in debug mode as opposed to regular mode (through *Run test* button), is that in debug mode, your test logic output will be exposed in your browser console. This will be useful for us here, as we want to see results of our code execution.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_5.png!
