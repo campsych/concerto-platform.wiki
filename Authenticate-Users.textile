@@ -31,7 +31,7 @@ Click Save on the Validation dialogue, Fields dialogue and the Form dialogue to 
 h2. Use the form for authentication
 # Add *authorizeUser* node
 Right click anywhere in the flowchart area and select the *authorizeUser* node from the dropdown. The menu for this node will automatically appear.
-!!
+!/campsych/concerto-platform/master/auth1.PNG!
 # Choose authorisation type
 You can either directly input the data to be used for authentication logic, or select an existing Concerto data table containing the same. First of all let's try the Direct method.
 !!
