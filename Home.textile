@@ -21,8 +21,8 @@ This is a good place to start to understand the main building blocks of Concerto
 * "Data Tables":https://github.com/campsych/concerto-platform/wiki/Data-Tables
 * "Templates":https://github.com/campsych/concerto-platform/wiki/Templates
 * "Files":https://github.com/campsych/concerto-platform/wiki/Files
-* "Users"
-* "Administration"
+* Users
+* Administration
 
 h2. Video Tutorials for Simple Tests (*OUTDATED*):
 * "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
