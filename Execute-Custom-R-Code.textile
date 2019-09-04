@@ -25,7 +25,7 @@ Now you need to enter the R code that you want to execute in this node. See belo
 # Connect *eval* node
 For our *eval* node to be executed, we need to connect it to the execution flow. To do this, drag the connection from *test start* execution *out* port to *eval* node execution *in* port.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_4.png!
-
+!/connectevalnode.wmv!
 
 # Debug test
 Click *Debug test* in the bottom-right corner of the screen. The difference between running a test in debug mode as opposed to regular mode (through *Run test* button), is that in debug mode, your test logic output will be exposed in your browser console. This is useful for us here, as we want to see results of our code execution.
