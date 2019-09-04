@@ -1,4 +1,4 @@
-There are many different ways in which you might want to incorporate user authentication into Concerto-related projects. In some cases this might involve communicating with an external system, but in the guide below we will just show you the built-in feature where you can either directly enter user accounts or use a data table to determine who can access your test.
+There are many different ways in which you might want to incorporate user authentication into Concerto-related projects. In some cases this might involve communicating with an external system, but in the guide below we will show you how to use the form and authorizeUser to implement a basic login page for authentication purposes.
 
 h2. Aim
 
