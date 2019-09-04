@@ -1,0 +1,8 @@
+Showing pages in your test is primary way of communicating with user. It lets you both present test data to user and gather user input for later use in your test logic.
+
+# Add *showPage* node
+To add a node to flowchart, right click on flow chart and select a node you would like to add.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_1.png!
+# Select what to show on the page
+You can either enter HTML directly or select which view template you want to show. For this guide, we'll enter HTML directly by clicking the icon on *HTML* property. If *HTML* value is set it takes precedence over *View Template* selected.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_2.png!
