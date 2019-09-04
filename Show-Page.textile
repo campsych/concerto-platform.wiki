@@ -3,6 +3,7 @@ Pages can be used to present data to the user and gather user inputs for various
 h3. Goal
 
 The aim of this how-to is to show a page to a user with "Hello world!" content. The end result should look like this in a browser:
+
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_6.png!
 
 h3. Walkthrough
