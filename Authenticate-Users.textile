@@ -6,17 +6,17 @@ We want to limit access to our test to only users that have a login of some kind
 
 h2. Walkthrough
 
-1. Add *form* node
+# Add *form* node
 Right click anywhere in the flowchart area and select the *form* node from the dropdown. The menu for this node will automatically appear.
 !!
 
-2. Add login and password fields to node
+# Add login and password fields to node
 The default template used by this node is the in-built form template. You can also choose a different template using the dropdown if you want the login page to look different. 
 
-3. Click the edit icon to edit the form fields.
+# Click the edit icon to edit the form fields.
 !!
 
-4. Click the Add new element button twice to add two rows to this table. We want to add two fields to the form in this case, which will be login and password. Enter the example data as shown below. For the password field, select 'Password' as the Type so that the user input is hidden on the front-end.
+# Click the Add new element button twice to add two rows to this table. We want to add two fields to the form in this case, which will be login and password. Enter the example data as shown below. For the password field, select 'Password' as the Type so that the user input is hidden on the front-end.
 !!
 
 5. Add validation
