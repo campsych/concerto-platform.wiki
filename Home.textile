@@ -27,7 +27,7 @@ This is a good place to start to understand the main building blocks of Concerto
 h2. Basic How-To's
 
 * "Show Page":https://github.com/campsych/concerto-platform/wiki/Show-Page
-* "Execute Custom Code":https://github.com/campsych/concerto-platform/wiki/Execute-Custom-R-Code
+* "Execute Custom R Code":https://github.com/campsych/concerto-platform/wiki/Execute-Custom-R-Code
 * Branch Your Test Logic
 * Run a Sub-Test
 * Pass Test Variables Between Nodes
