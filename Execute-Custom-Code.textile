@@ -11,3 +11,9 @@ h2. Walkthrough
 # Add *eval* node
 Right click on your flow and select *eval* as the node you want to add.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_1.png!
+# Edit *Code* param
+To edit *Code* param, click on its edit icon.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_2.png!
+# Enter R code
+Now you need to enter R code that you want to execute. See below for code that we should use here to print out "Hello world!". When done *Save* all your changes.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_3.png!
