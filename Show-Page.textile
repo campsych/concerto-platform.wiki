@@ -1,24 +1,24 @@
-Showing pages in your test is primary way of communicating with user. It lets you both present test data to user and gather user input for later use in your test logic.
+Pages can be used to present data to the user and gather user inputs for various purposes. Most tests are going to involve showing pages of some kind to your user, whether these include informational text, items, results or something else. 
 
 h3. Goal
 
-The aim of this how-to is to show a page to a user with "Hello world!" content. It should look like this in our browser:
+The aim of this how-to is to show a page to a user with "Hello world!" content. The end result should look like this in a browser:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_6.png!
 
 h3. Walkthrough
 
 # Add *showPage* node
-To add a node to flowchart, right click on flow chart and select a node you would like to add.
+To add a node to the flowchart, right-click anywhere in the flow chart area and select the node you would like to add. IN this case, select showPage.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_1.png!
 # Select what to show on the page
-You can either enter HTML directly or select which view template you want to show. For this guide, we'll enter HTML directly by clicking the icon on *HTML* property. If *HTML* value is set it takes precedence over *View Template* selected.
+You can either enter HTML directly or select a template that you want this node to show. For this guide, we'll enter HTML directly by clicking the icon on *HTML* property. Note that if the *HTML* value is set then it will take precedence over any *View Template* selected.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_2.png!
 # Create your HTML
-Let's enter "Hello world!" into HTML editor as a content we want to show on the page. When done, click *Save* for both node's properties windows.
+Let's enter "Hello world!" into HTML editor as an example of some content we want to show on the page. When done, click *Save* for both node's properties windows.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_3.png!
 # Make your *showPage* node part of execution flow
-To execute newly added node, it needs to be in execution flow. To do that you need to connect it. Drag connection from *test start* execution *out* port to *showPage* execution *in* port.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_4.png!
+To execute the node you just added as part of your test logic, you need to link it up in the execution flow. This is done by dragging the yellow box from the *out* port of the *test start* node to the *in* port of the *showPage* execution.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_4.png! It is also good practice to connect your last node in the flow to the *test end* node. See if you can do that, though it is optional here.
 # Run test
-Now all you need to do to see your page is to run the test. You can do that by clicking *Run Test* button in bottom-right corner of your flowchart.
+Now all you need to do to see your page is to run the test. You can do that by clicking the *Run Test* button in the bottom-right corner the screen.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_5.png!
