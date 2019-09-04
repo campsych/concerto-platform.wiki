@@ -7,5 +7,5 @@ To add a node to flowchart, right click on flow chart and select a node you woul
 You can either enter HTML directly or select which view template you want to show. For this guide, we'll enter HTML directly by clicking the icon on *HTML* property. If *HTML* value is set it takes precedence over *View Template* selected.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_2.png!
 # Create your HTML
-Let's enter "Hello World!" into HTML editor as a content we want to show on the page. When done, click *Save".
+Let's enter "Hello World!" into HTML editor as a content we want to show on the page. When done, click *Save*.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_3.png!
