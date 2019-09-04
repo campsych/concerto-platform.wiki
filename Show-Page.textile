@@ -1,6 +1,6 @@
 Pages can be used to present data to the user and gather user inputs for various purposes. Most tests are going to involve showing pages of some kind to your user, whether these include informational text, items, results or something else. 
 
-h3. Goal
+h3. Aim
 
 The aim of this how-to is to show a page to a user with "Hello world!" content. The end result should look like this in a browser:
 
