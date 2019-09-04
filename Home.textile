@@ -36,7 +36,7 @@ h2. Basic How-To's
 * Pass Test Variable To a Template
 * Perform Data Table Operations
 * "Authenticate Users":https://github.com/campsych/concerto-platform/wiki/Authenticate-Users
-* "Make Your Test Available In Multiple Languages"https://github.com/campsych/concerto-platform/wiki/Translating-Tests
+* "Make Your Test Available In Multiple Languages":https://github.com/campsych/concerto-platform/wiki/Translating-Tests
 
 h2. Video Tutorials for Simple Tests (*OUTDATED*):
 * "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
