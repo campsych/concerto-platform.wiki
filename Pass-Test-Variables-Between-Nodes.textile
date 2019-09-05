@@ -45,7 +45,7 @@ All done. Input values are now set.
 We're now able to pass input variables to our *eval* node. We also assign value of sum and multiplication to *abSum* and *abMultiplication* variables respectively, inside node. These variables however are not available outside of node scope. To make them available, we need to expose them as return variables. To do that we will add dynamic return variables named the same. Click red plus icon on the right side of node to add dynamic return variable.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_10.png!
 Process of adding dynamic return ports is practically the same as adding dynamic input ports. Enter its name and click *Add* button. Do the same for two dynamic return ports:
-* *abSum*
-* *abMultiplication*
+#* *abSum*
+#* *abMultiplication*
 When done, your node should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_11.png!
