@@ -37,8 +37,7 @@ Right click anywhere in the flowchart area and select the *authorizeUser* node f
 You can either directly input the data to be used for authentication logic, or select an existing Concerto data table containing the same. First of all let's try the Direct method.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth2.PNG!
 # Choose encryption type
-It is best practice in information security to store passwords and other sensitive data in encrypted format. You can choose from a selection of standard hashing (one-way encryption) algorithms from the drop-down. If you choose plain then the passwords will be saved in plain text, which means they can be read by anyone with access to the database.
-**Przemek add some info here please**
+It is best practice in information security to store passwords and other sensitive data in encrypted format. You can choose from a selection of standard hashing (one-way encryption) algorithms from the drop-down if you know how to hash your passwords in the relevant way. For the purpose of this tutorial, just select plain (no encryption).
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth3.PNG!
 # Edit the User list
 Click on the edit icon under User list. A menu will appear where you can enter data to be used for authentication. This is where you create users and passwords. 
