@@ -52,8 +52,10 @@ Every row must have a unique value in the Id column. Enter some data for login (
 Click 'Save' on the user list dialogue and again on the authorizeUser dialogue when you're done.
 
 # Connect authentication in flow
-Now you need to connect the authorizeUser node we just made to your flowchart so that it is executed at the relevant point. Our node has two execution **out** ports - wherever you connect the 'authorized' port is where the execution path will go if the authentication is successful. Wherever you connect the 'unauthorized' port is where the execution path will go if the authentication is unsuccessful. Connect the ports to the relevant positions by dragging the yellow box next to each port to the relevant 'in' port of another node. The example below shows an application where users have to log in before they can begin a linear test, otherwise they are shown an error page and taken to the end of the test.
-!!
+Now you need to connect the authorizeUser node we just made to your flowchart so that it is executed at the relevant point. Our node has two execution **out** ports - wherever you connect the 'authorized' port is where the execution path will go if the authentication is successful. Wherever you connect the 'unauthorized' port is where the execution path will go if the authentication is unsuccessful. 
+
+Connect the ports to the relevant positions in your test by dragging the yellow box next to each port to the relevant 'in' port of another node. The example below shows an application where users have to log in before they can begin a linear test, otherwise they are shown an error page and taken to the end of the test.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth7.PNG!
 
 But you could also use this authorizeUser node at any point in the flowchart, for example if you require users to authenticate after they have completed a test but before they can see their results, or if your test is split into a 'free' part and a 'members only' part.
 
