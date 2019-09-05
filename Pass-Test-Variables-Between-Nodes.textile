@@ -2,7 +2,8 @@ Inter-node communication is done through data ports. Each node can have two type
 * input ports - Used as arguments for node execution. Their values are evaluated before node execution.
 * return ports - Used to set results of node execution that can be used outside of node. Their values are evaluated after node execution.
 
-Each node is a subtest that can be executed. It accepts input that can be used in its test logic and can return results of its execution as return variables. 
+Each node is a sub-test that can be executed. It accepts input that can be used in its test logic and can return results of its execution as return variables.
+
 Each port can be native or dynamic. Native ports are variables that are defined on node's source test. They are available for all nodes based on the source test. Dynamic ports are ports that are specific to single instance of node.
 
 There are few ways you can set the value of node's input port:
