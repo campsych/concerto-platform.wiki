@@ -63,5 +63,19 @@ Let's set newly added *showPage* node *HTML* param to value below. When done *Sa
 &nbsp;
 You might be wondering what are these curly double brackets above. This is the reason we're saying we are showing template on *showPage* node. The content defined here can be filled with the variables from our test logic. In this scenario we want to present to user results of our math calculations from *eval* node. We want to show values of *abSum* and *abMultiplication* return ports. Double curly braces in your template content defines section that you want to be replaced with value of template parameters. The fastest way of passing template parameters to *showPage* node, is to add dynamic input ports with matching names from double curly brackets.
 &nbsp;
-Let's add two dynamic input ports named: *abSum* and *abMultiplication*. When done, your flow should look like this:
+Let's add two dynamic input ports named: *abSum* and *abMultiplication* to our *showPage* node now. When done, your flow should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_13.png!
+# Passing data through data connections
+Now we need to pass values of *abSum* return port on *eval* node to *abSum* input port on *showPage* node. To do that just drag connection starting from return port to input port. This is how it should look like when done.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_14.png!
+# Passing data through global variables pointers
+We could pass the value of *abMultiplication* variable the same way as we did with *abSum*, but for demonstration purposes, let's pass its value through last method mentioned earlier: global variables pointers.
+&nbsp;
+To do that click on *abMultiplication* return port on *eval* node.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_15.png!
+&nbsp;
+Check *Flow variable pointer* checkbox. This will set the value of global variable of name specified in *Pointed variable name* field to the value of the port. This value will be available globally for whole flow scope (not above) for later use. When done click *Save*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_16.png!
+&nbsp;
+Your *eval* node should now look like below. Notice up arrow icon on *abMultiplication* return port. This indicates that the value of the port will be 'uploaded' to global variable specified in port settings.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_17.png!
