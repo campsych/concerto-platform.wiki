@@ -32,7 +32,6 @@ h2. Basic How-To's
 * "Run a Sub-Test":https://github.com/campsych/concerto-platform/wiki/Run-a-Sub-Test
 * "Branch Your Test Logic":https://github.com/campsych/concerto-platform/wiki/Branch-Your-Test-Logic
 * "Pass URL Parameter As a Test Variable":https://github.com/campsych/concerto-platform/wiki/Pass-URL-Parameter-As-Test-Variable
-* Pass Test Variable To a Template
 * User Input
 * Perform Data Table Operations
 * "Authenticate Users":https://github.com/campsych/concerto-platform/wiki/Authenticate-Users
