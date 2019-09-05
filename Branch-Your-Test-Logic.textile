@@ -39,3 +39,9 @@ Add *showPage* node to your flow. Set it's *HTML* property to:
 &nbsp;
 Add *divisionResult* dynamic input to our *showPage* node. Your node should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_8.png!
+# Add page that we want to show to user when operation is a failure
+Add *showPage* node. Set it's *HTML* property to:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_9.png!
+&nbsp;
+When done our whole flow should now look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_10.png!
