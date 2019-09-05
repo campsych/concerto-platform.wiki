@@ -28,7 +28,7 @@ h2. Basic How-To's
 
 * "Show Page":https://github.com/campsych/concerto-platform/wiki/Show-Page
 * "Execute Custom R Code":https://github.com/campsych/concerto-platform/wiki/Execute-Custom-R-Code
-* Pass Test Variables Between Nodes
+* "Pass Test Variables Between Nodes":https://github.com/campsych/concerto-platform/wiki/Pass-Test-Variables-Between-Nodes
 * Branch Your Test Logic
 * Run a Sub-Test
 * Pass URL Parameter As a Test Variable
