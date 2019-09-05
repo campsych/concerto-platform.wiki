@@ -6,6 +6,8 @@ We want to limit access to our test to only users that have a login of some kind
 
 h2. Walkthrough
 
+h3. Create a login page
+
 # Add *form* node
 Right click anywhere in the flowchart area and select the *form* node from the dropdown. The menu for this node will automatically appear.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form1.PNG!
@@ -29,7 +31,8 @@ Click Add new element to add a new row and select 'Required' from the dropdown i
 Click Save on the Validation dialogue, Fields dialogue and the Form dialogue to get back to the flowchart.
 
 
-h2. Use the form for authentication
+h3. Use the form for authentication
+
 # Add *authorizeUser* node
 Right click anywhere in the flowchart area and select the *authorizeUser* node from the dropdown. The menu for this node will automatically appear.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth1.PNG!
