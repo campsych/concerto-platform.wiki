@@ -1,0 +1,12 @@
+Inter node communication is done through data ports. Each node can have two types of data ports:
+* input ports - Used as arguments for node execution. Their values are evaluated before node execution.
+* return ports - Used to set results of node execution that can be used outside of node. Their values are evaluated after node execution.
+
+There are few ways you can set the value of node's input port:
+* directly setting port value
+* create connection to transmit value from node's return port to input port
+* set port to point to global variable; it will always have the same value as variable pointed
+
+h2. Aim
+
+We'll show all three methods from above to set input port value. We'll create two pages.
