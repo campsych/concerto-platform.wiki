@@ -45,3 +45,16 @@ Add *showPage* node. Set it's *HTML* property to:
 &nbsp;
 When done our whole flow should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_10.png!
+# Make nodes more recognisable
+We already have two *showPage* nodes in our flow. This makes it hard to notice their purpose at first glance. Let's rename all our nodes, so we know exactly what are they doing. To rename a node, click its actions icon.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_11.png!
+&nbsp;
+Then click *Rename node*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_12.png!
+&nbsp;
+Let's name our *eval* node: *divide a by b* and *Save* it.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_13.png!
+&nbsp;
+Now, let's also rename our *showPage* nodes. Name a page that should be shown when operation is successful: *success page* and for a failure page enter *failure page* name.
+This is how whole flow should look like now.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_14.png!
