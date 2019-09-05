@@ -24,3 +24,9 @@ So we're trying to use variables *a* and *b* in our *eval* node logic, however t
 That's where dynamic ports come into play. Every node, can have their own set of dynamic ports declared, without touching node's source test.
 To add dynamic input port, click plus icon on the left (input parameters are always on the left side of node).
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_2.png!
+Now enter *a* for a name of dynamic input and click "Add" button to add it.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_3.png!
+Now do the same to add *b* input, and add it.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_4.png!
+When done you should see two dynamic input variables on your node. Just like below.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_5.png!
