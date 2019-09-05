@@ -30,3 +30,14 @@ Now do the same to add *b* input, and add it.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_4.png!
 When done you should see two dynamic input variables on your node. Just like below.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_5.png!
+# Set value for inputs *a* and *b*
+Now we need to set the value of input ports we just added. We're going to set them by entering their value directly in port edit dialog. To set their value click on the name of the port. 
+First let's click on *a* port name.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_6.png!
+Let's set it's default value to *2*. Click *Save* when done.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_8.png!
+Now let's click on *b* port name.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_7.png!
+And this time let's set its value to *4*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_9.png!
+All done. Input values are now set.
