@@ -13,7 +13,8 @@ There are few ways you can set the value of node's input port:
 
 h2. Aim
 
-We'll show all three methods from above to set input port value. We'll add two nodes for that. First will accept two input parameters *a* and *b*, and will perform sum and multiplication on them returning *abSum* and *abMultiplication* return variables. We'll show results on second node, that will be responsible to show page to the user with results.
+We'll show all three methods from above to set input port value. We'll add two nodes for that. First will accept two input parameters *a* and *b*, and will perform sum and multiplication on them returning *abSum* and *abMultiplication* return variables. We'll show results on second node, that will be responsible to show page to the user with results. This is how it should look like to end user:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_22.png!
 
 h2. Walkthrough
 
