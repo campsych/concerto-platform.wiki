@@ -29,4 +29,4 @@ Now enter *a* for a name of dynamic input and click "Add" button to add it.
 Now do the same to add *b* input, and add it.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_4.png!
 When done you should see two dynamic input variables on your node. Just like below.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_6.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_5.png!
