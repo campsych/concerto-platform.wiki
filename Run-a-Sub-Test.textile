@@ -1,0 +1,15 @@
+There two ways to execute a sub-test on your flow:
+* add a node that is based on selected test
+* use *runTest* node
+
+Both have their own pros and cons.
+
+h2. Creating a node based on selected test
+
+Creating node based on selected test let us use test wizard defined for given test. This simplifies setting port values for test authors, but to use it, we need to know which test it is going to be. That means the test can't be changed at a run-time.
+
+h2. Using *runTest* node
+
+When using *runTest* node, we won't be able to use test wizards specific to the test that we are supposed to run. This is because, we don't know the test that will be used before test execution, because it can be changed at a run-time.
+
+*runTest* node will pass any dynamic input ports provided, to underlying source test, if they have matching name. It will also set the values of any dynamic return ports, if their names matches.
