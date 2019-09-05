@@ -26,6 +26,7 @@ Set *Code* parameter for node. It will perform mathematical operations for us. I
 # Add input ports for *eval* node
 So we're trying to use variables *a* and *b* in our *eval* node logic, however they don't exist in that context yet. *eval* node doesn't have these input parameters defined. One way of adding *a* and *b* as input parameters for *eval* node would be to change the underlying *eval* node's source test and add input parameters *a* and *b*, but that would be a lot of work for such a simple task, and it would hardly be flexible. What if, next time we use *eval*, we would need variable *c* and *d*? 
 That's where dynamic ports come into play. Every node, can have their own set of dynamic ports declared, without touching node's source test.
+&nbsp;
 To add dynamic input port, click plus icon on the left (input parameters are always on the left side of node).
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_2.png!
 Now enter *a* for a name of dynamic input and click "Add" button to add it.
@@ -35,8 +36,7 @@ Now do the same to add *b* input, and add it.
 When done you should see two dynamic input variables on your node. Just like below.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_5.png!
 # Set value for inputs *a* and *b*
-Now we need to set the value of input ports we just added. We're going to set them by entering their value directly in port edit dialog. To set their value click on the name of the port. 
-First let's click on *a* port name.
+Now we need to set the value of input ports we just added. We're going to set them by entering their value directly in port edit dialog. To set their value click on the name of the port. First let's click on *a* port name.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_6.png!
 Let's set it's default value to *2*. Click *Save* when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_8.png!
@@ -48,7 +48,12 @@ All done. Input values are now set. All dynamic input ports values will be insta
 # Expose *abSum* and *abMultiplication* as return variables
 We're now able to pass input variables to our *eval* node. We also assign value of sum and multiplication to *abSum* and *abMultiplication* variables respectively, inside node. These variables however are not available outside of node scope. To make them available, we need to expose them as return variables. To do that we will add dynamic return variables named the same. Click red plus icon on the right side of node to add dynamic return variable.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_10.png!
+&nbsp;
 Process of adding dynamic return ports is practically the same as adding dynamic input ports. Enter its name and click *Add* button. Do the same for two dynamic return ports: *abSum*, *abMultiplication*
+&nbsp;
 When done, your node should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_11.png!
 In *eval* node, values of all dynamic return ports are set to values of corresponding variables from *eval* code with the same name.
+# Add *showPage* node after *eval* node
+We want to show our results to users. To do that we'll add *showPage* node and pass our results there.
+Right click on flowchart and select *showPage* node to add it.
