@@ -9,4 +9,13 @@ There are few ways you can set the value of node's input port:
 
 h2. Aim
 
-We'll show all three methods from above to set input port value. We'll create two pages.
+We'll show all three methods from above to set input port value. We'll add two nodes for that. First will accept two input parameters *a* and *b*, and will perform sum and multiplication on them returning *abSum* and *abMultiplication* return variables. We'll show results on second node, that will be responsible to show page to the user with results.
+
+h2. Walkthrough
+
+# Create *eval* node
+This is the node that we will use to get input and perform mathematical operations on input values. Right click on your flowchart and select *eval* node to add it.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/executeCustomCode_1.png!
+# Set *Code* to execute for *eval* node
+Set *Code* parameter for node. It will perform mathematical operations for us. It should look like below. When done, click *Save* button.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_1.png!
