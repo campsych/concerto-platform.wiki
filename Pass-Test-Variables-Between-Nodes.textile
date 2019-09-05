@@ -20,7 +20,7 @@ This is the node that we will use to get input and perform mathematical operatio
 Set *Code* parameter for node. It will perform mathematical operations for us. It should look like below. When done, click *Save* button.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_1.png!
 # Add input ports for *eval* node
-So we're trying to use variables *a* and *b* in our *eval* node logic, however they don't exist in that context yet. *eval* node doesn't have this input parameters defined. One way of adding *a* and *b* as input parameters for *eval* node would be to change the underlying *eval* node's source test and add input parameters *a* and *b*, but that would be a lot of work for such a simple task, and it would hardly be flexible. What if, next time we use *eval*, we would need variable *c* and *d*? 
+So we're trying to use variables *a* and *b* in our *eval* node logic, however they don't exist in that context yet. *eval* node doesn't have these input parameters defined. One way of adding *a* and *b* as input parameters for *eval* node would be to change the underlying *eval* node's source test and add input parameters *a* and *b*, but that would be a lot of work for such a simple task, and it would hardly be flexible. What if, next time we use *eval*, we would need variable *c* and *d*? 
 That's where dynamic ports come into play. Every node, can have their own set of dynamic ports declared, without touching node's source test.
 To add dynamic input port, click plus icon on the left (input parameters are always on the left side of node).
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_2.png!
