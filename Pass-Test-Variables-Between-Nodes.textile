@@ -60,3 +60,8 @@ Right click on flowchart and select *showPage* node to add it.
 &nbsp;
 Let's set newly added *showPage* node *HTML* param to value below. When done *Save* your node properties.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_12.png!
+&nbsp;
+You might be wondering what are these curly double brackets above. This is the reason we're saying we are showing template on *showPage* node. The content defined here can be filled with the variables from our test logic. In this scenario we want to present to user results of our math calculations from *eval* node. We want to show values of *abSum* and *abMultiplication* return ports. Double curly braces in your template content defines section that you want to be replaced with value of template parameters. The fastest way of passing template parameters to *showPage* node, is to add dynamic input ports with matching names from double curly brackets.
+&nbsp;
+Let's add two dynamic input ports named: *abSum* and *abMultiplication*. When done, your flow should look like this:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_13.png!
