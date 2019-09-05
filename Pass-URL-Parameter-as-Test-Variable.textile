@@ -34,7 +34,7 @@ h2. Testing
 Now to test it out, click on *Debug test*.
 Check your browser console. You should see following output from your test logic:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_8.png!
-Yes. That *username* value passed to *eval* node is *NA*. That's because it's not set yet. Since we flagged input parameter as accepting URL parameters, we can append to the end of the URL in your newly opened tab with test following URL param: *?username=123*
+Yes. That *username* value passed to *eval* node is *NA*. That's because it's not set yet. Since we flagged input parameter as accepting URL parameters, we can append to URL address in your newly opened tab, following URL param: *?username=123*
 When done hit enter, to launch new URL and check your browser console now.
 &nbsp;
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_8.png!
