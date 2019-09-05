@@ -69,7 +69,9 @@ h2. Testing
 
 We're done! Now, let's test it out.
 Let's set *a* and *b* inputs first to: *8* and *2* respectively. *Run test* and you should see that *success page* has been shown to user. This is what the user will see:
+&nbsp;
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_17.png!
 &nbsp;
 Now, let's change value of *b* input to *0*, so that values of *a* and *b* are *8* and *0* respectively. This time we'll go different execution route, and we'll see *failure page*. User will see this:
+&nbsp;
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_18.png!
