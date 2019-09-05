@@ -31,6 +31,11 @@ Now let's add our custom branches. To add new branch click yellow plus icon on t
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_5.png!
 &nbsp;
 Add two dynamic branches: *success* and *failure*.
-&nbsp;
 This is how your node should look like when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_6.png!
+# Add page that we want to show to user when operation is a success
+Add *showPage* node to your flow. Set it's *HTML* property to:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_7.png!
+&nbsp;
+Add *divisionResult* dynamic input to our *showPage* node. Your node should now look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_8.png!
