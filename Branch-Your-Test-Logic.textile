@@ -56,5 +56,5 @@ Let's name our *eval* node: *divide a by b* and *Save* it.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_13.png!
 &nbsp;
 Now, let's also rename our *showPage* nodes. Name a page that should be shown when operation is successful: *success page* and for a failure page enter *failure page* name.
-This is how whole flow should look like now.
+This is how our renamed nodes should look like now.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_14.png!
