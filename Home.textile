@@ -28,12 +28,12 @@ h2. Basic How-To's
 
 * "Show Page":https://github.com/campsych/concerto-platform/wiki/Show-Page
 * "Execute Custom R Code":https://github.com/campsych/concerto-platform/wiki/Execute-Custom-R-Code
+* Pass Test Variables Between Nodes
 * Branch Your Test Logic
 * Run a Sub-Test
-* Pass Test Variables Between Nodes
 * Pass URL Parameter As a Test Variable
-* Get User Input From a Template As a Test Variable
 * Pass Test Variable To a Template
+* User Input
 * Perform Data Table Operations
 * "Authenticate Users":https://github.com/campsych/concerto-platform/wiki/Authenticate-Users
 * "Make Your Test Available In Multiple Languages":https://github.com/campsych/concerto-platform/wiki/Translating-Tests
