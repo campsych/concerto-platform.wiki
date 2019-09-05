@@ -79,3 +79,9 @@ Check *Flow variable pointer* checkbox. This will set the value of global variab
 &nbsp;
 Your *eval* node should now look like below. Notice up arrow icon on *abMultiplication* return port. This indicates that the value of the port will be 'uploaded' to global variable specified in port settings.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_17.png!
+# Reading data from global variable pointer
+Now we want to read value of *abMultiplication* flow global variable on *showPage* node. To do this, let's click on *abMultiplication* input port name.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_18.png!
+&nbsp;
+Check *Flow variable pointer* to instruct the port to get the value from global variable. Make sure that the name specified in *Pointed variable name* matches the name specified in our return port, where we set the value of flow global variable. When done click *Save*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_19.png!
