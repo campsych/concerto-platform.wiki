@@ -1,4 +1,4 @@
-Inter node communication is done through data ports. Each node can have two types of data ports:
+Inter-node communication is done through data ports. Each node can have two types of data ports:
 * input ports - Used as arguments for node execution. Their values are evaluated before node execution.
 * return ports - Used to set results of node execution that can be used outside of node. Their values are evaluated after node execution.
 
