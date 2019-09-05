@@ -14,3 +14,14 @@ Add new input parameter by click *Add input parameter* in *Test input* section o
 &nbsp;
 Enter *username* for input parameter name, be sure to check *URL* checkbox to mark input parameter as passable from URL and click *Save* when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_2.png!
+&nbsp;
+You might have noticed that after adding input parameter, you can now use it in your test logic. It's available as *username* return port on *test start* node. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_3.png!
+You can use it as you would any other data port in your flow.
+# Print out passed value from URL
+Let's add new *eval* node to our test. Right click on the flow and select *eval* node to add it. 
+Set your *eval* node *Code* to:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_4.png!
+&nbsp;
+Add *username* dynamic input port to your *eval* node. Your flow should now look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_5.png!
