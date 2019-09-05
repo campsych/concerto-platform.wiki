@@ -16,5 +16,21 @@ Set its *Code* property to below.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_1.png!
 # Add input and return variables for Division node
 You need to add dynamic input nodes *a* and *b* and dynamic return nodes *divisionResult* and *.branch* that will be responsible for deciding the route for execution flow.
+&nbsp;
 When done your node should look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_2.png!
+# Set node's possible branches
+First we want to get rid of default *out* branch. To do that click on its name.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_3.png!
+&nbsp;
+Then click *Hide/Remove port* button to hide it.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_4.png!
+You will be prompted to confirm your action. Answer *Yes* to the prompt.
+&nbsp;
+Now let's add our custom branches. To add new branch click yellow plus icon on the right side of the node.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_5.png!
+&nbsp;
+Add two dynamic branches: *success* and *failure*.
+&nbsp;
+This is how your node should look like when done.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_6.png!
