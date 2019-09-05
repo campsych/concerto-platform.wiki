@@ -1,17 +1,17 @@
-Execution order on flow chart is defined by connections that connects nodes by execution ports. Executions always starts from *test start* node. Each of you nodes can have multiple execution *out* ports. Execution *out* ports are also called *branches*.
+The order in which nodes in the flow chart are executed is defined by how the execution ports are connected. Execution always starts from the *test start* node but thereafter you can branch your logic however you want. Each of your nodes can have multiple execution *out* ports, or *branches*.
 
-When execution is finished for node. Test logic of node's source test should decide which branch should be selected. Of course, there can be only one selected. Selecting specific branch means that execution flow will follow this specific branch and next node that will be executed will be node that is connected through selected branch.
+When a node has finished executing, the test logic of that node's source test should determined which branch to go down, and thus which node to execute next. Only one branch can be selected and the flow will continue thereafter to whichever node is connected to that selected branch.
 
-If test is using more than a single branch, it needs to define special return variable called *.branch*. Value of this variable should be set at test execution and it will determine which branch should be selected. In this scenario execution flow will go through branch named the same as value of *.branch* return variable.
+If your test is using more than a single branch, you needs to define a special return variable called *.branch*. The value of this variable should be set at test execution and it will determine which branch should be selected. In this scenario the execution flow will go through the branch with the same name as the value of the *.branch* return variable.
 
 h2. Aim
 
-We're going to create a node that will read two inputs: *a* and *b*, it will try to divide *a* by *b*, unless *b* is equal zero. In case where it is zero, we will show a page saying that you can't divide by zero. If it isn't zero, we will show a page with result.
+We're going to create a node that will read two inputs: *a* and *b* and try to divide *a* by *b*, unless *b* is equal to zero. If b is zero, we will show a page saying that you cannot divide by zero. If it isn't zero, we will show a page with the result.
 
 h2. Walkthrough
 
-# Create node to perform our calculation
-Add *eval* node to your flowchart by right-clicking on your flow and selecting *eval* node.
+# Create a node to perform our calculation
+Add an *eval* node to your flowchart by right-clicking on your flow and selecting *eval* node.
 Set its *Code* property to below.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_1.png!
 # Add input and return variables for Division node
@@ -19,34 +19,34 @@ You need to add dynamic input nodes *a* and *b* and dynamic return nodes *divisi
 &nbsp;
 When done your node should look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_2.png!
-# Set node's possible branches
-First we want to get rid of default *out* branch. To do that click on its name.
+# Set the node's possible branches
+First we need to get rid of the default *out* branch. To do that click on its name.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_3.png!
 &nbsp;
 Then click *Hide/Remove port* button to hide it.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_4.png!
 You will be prompted to confirm your action. Answer *Yes* to the prompt.
 &nbsp;
-Now let's add our custom branches. To add new branch click yellow plus icon on the right side of the node.
+Now let's add our custom branches. To add a new branch, click the yellow plus icon on the right side of the node.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_5.png!
 &nbsp;
 Add two dynamic branches: *success* and *failure*.
-This is how your node should look like when done.
+This is how your node should look when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_6.png!
 # Add page that we want to show to user when operation is a success
-Add *showPage* node to your flow. Set it's *HTML* property to:
+Add *showPage* node to your flow. Set its *HTML* property to:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_7.png!
 &nbsp;
-Add *divisionResult* dynamic input to our *showPage* node. Your node should now look like this.
+Add a dynamic input called *divisionResult* to your *showPage* node. Your node should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_8.png!
 # Add page that we want to show to user when operation is a failure
-Add *showPage* node. Set it's *HTML* property to:
+Add *showPage* node. Set its *HTML* property to:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_9.png!
 &nbsp;
-When done our whole flow should now look like this.
+When done your flowchart should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_10.png!
 # Make nodes more recognisable
-We already have two *showPage* nodes in our flow. This makes it hard to notice their purpose at first glance. Let's rename all our nodes, so we know exactly what are they doing. To rename a node, click its actions icon.
+We already have two *showPage* nodes in our flow. This makes it hard to notice their purpose at first glance. Let's rename all our nodes, so we know exactly what are they doing. To rename a node, right-click on it or click its actions icon.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_11.png!
 &nbsp;
 Then click *Rename node*.
@@ -55,23 +55,23 @@ Then click *Rename node*.
 Let's name our *eval* node: *divide a by b* and *Save* it.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_13.png!
 &nbsp;
-Now, let's also rename our *showPage* nodes. Name a page that should be shown when operation is successful: *success page* and for a failure page enter *failure page* name.
-This is how our renamed nodes should look like now.
+Now, let's also rename our *showPage* nodes. Name one of them *success page* and the other *failure page* corresponding to their function.
+This is how our renamed nodes should look now.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_14.png!
 # Data flow
-Now, let's set our data flow. Connect *divisionResult* dynamic return port from *divide a by b* node to *divisionResult* dynamic input port on *success page* node.
+Now, let's set our data flow. Connect the *divisionResult* dynamic return port from *divide a by b* node to the *divisionResult* dynamic input port on the *success page* node. This is done by clicking and dragging
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_15.png!
 # Execution flow
-Let's connect execution flow. This is where our branches comes into play. We need to connect *success* branch on *divide a by by* node with our *success page* and also connect *failure* branch with our *failure page*. Don't forget your execution needs to start from *test start* node. Here's how it should look now.
+This is where our branches comes into play. We need to connect the *success* branch on the *divide a by by* node with our *success page* and the *failure* branch with our *failure page*. Don't forget your execution needs to start from the *test start* node. Here's how it should look now:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_16.png!
 
 h2. Testing
 
-We're done! Now, let's test it out.
-Let's set *a* and *b* inputs first to: *8* and *2* respectively. *Run test* and you should see that *success page* has been shown to user. This is what the user will see:
+Well done! Now, let's test it out.
+Let's set *a* and *b* inputs first to *8* and *2* respectively. Click *Run test* and you should see that the *success page* is shown to the user as below:
 &nbsp;
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_17.png!
 &nbsp;
-Now, let's change value of *b* input to *0*, so that values of *a* and *b* are *8* and *0* respectively. This time we'll go different execution route, and we'll see *failure page*. User will see this:
+Now, let's change the value of *b* input to *0*, so that the values of *a* and *b* are *8* and *0* respectively. This time the execution will go down the other branch and we'll see the *failure page* as below:
 &nbsp;
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_18.png!
