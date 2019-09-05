@@ -8,7 +8,7 @@ h2. Walkthrough
 
 # Add *form* node
 Right click anywhere in the flowchart area and select the *form* node from the dropdown. The menu for this node will automatically appear.
-!https://raw.githubusercontent.com/campsych/concerto-platform/wiki/form1.PNG!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form1.PNG!
 
 # Add login and password fields to node
 The default template used by this node is the in-built form template. You can also choose a different template using the dropdown if you want the login page to look different. 
