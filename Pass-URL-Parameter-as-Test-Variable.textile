@@ -25,3 +25,17 @@ Set your *eval* node *Code* to:
 &nbsp;
 Add *username* dynamic input port to your *eval* node. Your flow should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_5.png!
+# Make data and execution connections
+Connect return *username* port on *test start* node with *username* input port on our *eval* node. Also remember to create execution connection by connecting *out* execution port of *test start* node with *in* execution port of *eval* node. Your flow now looks like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_6.png!
+
+h2. Testing
+
+Now to test it out, click on *Debug test*.
+Check your browser console. You should see following output from your test logic:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_8.png!
+Yes. That *username* value passed to *eval* node is *NA*. That's because it's not set yet. Since we flagged input parameter as accepting URL parameters, we can append to the end of the URL in your newly opened tab with test following URL param: *?username=123*
+When done hit enter, to launch new URL and check your browser console now.
+&nbsp;
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_8.png!
+That's better. We've now successfully set test input parameter through URL parameter.
