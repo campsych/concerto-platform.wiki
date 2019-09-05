@@ -90,6 +90,7 @@ Check *Flow variable pointer* to instruct the port to get the value from global 
 Notice down arrow icon on your *abMultiplication* input port. It indicates that the value of the port will be 'downloaded' from flow global variable specified in port settings.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_20.png!
 &nbsp;
+# Create execution flow
 Now create your execution flow, by connecting all your nodes. This is how it should look like when you're done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_21.png!
 &nbsp;
