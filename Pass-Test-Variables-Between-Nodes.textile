@@ -79,7 +79,7 @@ Passing data through data connections
 Now we need to pass the values of *abSum* return port on *eval* node to *abSum* input port on *showPage* node. To do that just click and drag the connection starting from the return port to input port. This is how it should look when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_14.png!
 
-h3. Global method
+h3. Global method:
 
 Passing data through global variables pointers
 We could pass the value of *abMultiplication* variable in the same way as we did with *abSum*, but for demonstration purposes, let's pass its value through the last method mentioned earlier: global variables pointers.
