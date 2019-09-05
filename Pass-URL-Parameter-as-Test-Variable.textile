@@ -1,0 +1,16 @@
+Each test can have declared input parameters. Input parameters can have *URL* flag set. When the flag is set it means that test will look for URL parameters to set the starting value of test input parameter. 
+
+Setting test's input parameters through URL parameters only work for tests that are launched directly through URL.
+
+h2. Aim
+
+We want to pass *username* variable to test through URL parameter. 
+
+h2. Walkthrough
+
+# Add *username* input parameter to test
+Add new input parameter by click *Add input parameter* in *Test input* section of your test.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_1.png!
+&nbsp;
+Enter *username* for input parameter name, be sure to check *URL* checkbox to mark input parameter as passable from URL and click *Save* when done.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_2.png!
