@@ -37,5 +37,5 @@ Check your browser console. You should see following output from your test logic
 Yes. That *username* value passed to *eval* node is *NA*. That's because it's not set yet. Since we flagged input parameter as accepting URL parameters, we can append to URL address in your newly opened tab, following URL param: *?username=123*
 When done hit enter, to launch new URL and check your browser console now.
 &nbsp;
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_8.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_7.png!
 That's better. We've now successfully set test input parameter through URL parameter.
