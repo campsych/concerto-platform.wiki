@@ -2,7 +2,7 @@ There are many different ways in which you might want to incorporate user authen
 
 h2. Aim
 
-We want to limit access to our test to only users that have a login of some kind. This guide shows you how to add a login page to your test with only 2 use accounts.
+We want to limit access to our test to only users that have a login of some kind. This guide shows you how to add a login form to your page that checks whether the login and password match with pre-specified user account details.
 
 h2. Walkthrough
 
