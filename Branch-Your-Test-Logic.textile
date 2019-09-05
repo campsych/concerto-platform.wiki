@@ -58,3 +58,9 @@ Let's name our *eval* node: *divide a by b* and *Save* it.
 Now, let's also rename our *showPage* nodes. Name a page that should be shown when operation is successful: *success page* and for a failure page enter *failure page* name.
 This is how our renamed nodes should look like now.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_14.png!
+# Data flow
+Now, let's set our data flow. Connect *divisionResult* dynamic return port from *divide a by b* node to *divisionResult* dynamic input port on *success page* node.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_15.png!
+# Execution flow
+Let's connect execution flow. This is where our branches comes into play. We need to connect *success* branch on *divide a by by* node with our *success page* and also connect *failure* branch with our *failure page*. Don't forget your execution needs to start from *test start* node. Here's how it should look now.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_16.png!
