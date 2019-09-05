@@ -59,5 +59,6 @@ But you could also use this authorizeUser node at any point in the flowchart, fo
 
 
 h2. Improved authentication error handling
+
 You could connect the 'unauthorised' execution out port of the authorizeUser node to a more specialised error handling set of nodes, for example which show informational Pages to the user or directs them to somewhere they can register for an account.
 
