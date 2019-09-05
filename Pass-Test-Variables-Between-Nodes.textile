@@ -57,3 +57,6 @@ In *eval* node, values of all dynamic return ports are set to values of correspo
 # Add *showPage* node after *eval* node
 We want to show our results to users. To do that we'll add *showPage* node and pass our results there.
 Right click on flowchart and select *showPage* node to add it.
+&nbsp;
+Let's set newly added *showPage* node *HTML* param to value below. When done *Save* your node properties.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/passTestVariablesBetweenNodes_12.png!
