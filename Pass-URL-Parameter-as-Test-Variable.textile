@@ -1,41 +1,42 @@
-Each test can have declared input parameters. Input parameters can have *URL* flag set. When the flag is set it means that test will look for URL parameters to set the starting value of test input parameter. 
+There are many cases where you might want to use URL parameters as variables in your test. One example might be where your research participants are being directed to your study from many different sources and you would like to identify where each one has come from when analysing your data. You might also use URL parameters to determine which version of a test a participant should take, or whether they are given access to the test at all (i.e. for simple authentication).
 
-Setting test's input parameters through URL parameters only work for tests that are launched directly through URL.
+Every test can have declared input parameters and you can set a *URL* flag set for any parameter. When this flag is set it means that test will look for URL parameters from which to set the starting value of the flagged input parameter.
+
+Setting the test's input parameters through the URL will only work for tests that are launched directly through the URL.
 
 h2. Aim
 
-We want to pass *username* variable to test through URL parameter. 
+We want to pass a variable called *username* to a test as a URL parameter. 
 
 h2. Walkthrough
 
 # Add *username* input parameter to test
-Add new input parameter by click *Add input parameter* in *Test input* section of your test.
+Add new input parameter by clicking *Add input parameter* in the *Test input* section of your test.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_1.png!
 &nbsp;
-Enter *username* for input parameter name, be sure to check *URL* checkbox to mark input parameter as passable from URL and click *Save* when done.
+Enter *username* as the input parameter name and check the *URL* checkbox. This marks the input parameter as passable from URL. Click *Save* when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_2.png!
 &nbsp;
-You might have noticed that after adding input parameter, you can now use it in your test logic. It's available as *username* return port on *test start* node. 
+You will notice that after adding the input parameter, you can now use it in your test logic. It's available as a *username* return port on the *test start* node. You can now use it as you would any other data port in your flow.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_3.png!
-You can use it as you would any other data port in your flow.
 # Print out passed value from URL
-Let's add new *eval* node to our test. Right click on the flow and select *eval* node to add it. 
+Let's add a new *eval* node to our test. Right click anywhere in the flowchart and select the *eval* node to add it. 
 Set your *eval* node *Code* to:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_4.png!
 &nbsp;
-Add *username* dynamic input port to your *eval* node. Your flow should now look like this.
+Add a dynamic input port called *username* to your *eval* node. Your flow should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_5.png!
 # Make data and execution connections
-Connect return *username* port on *test start* node with *username* input port on our *eval* node. Also remember to create execution connection by connecting *out* execution port of *test start* node with *in* execution port of *eval* node. Your flow now looks like this.
+Connect the *username* return port on the *test start* node to the *username* input port on our *eval* node. This is done by clicking and dragging it. Also remember to create execution connection by connecting the *out* execution port of the *test start* node with the *in* execution port of the *eval* node. Your flow should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_6.png!
 
 h2. Testing
 
 Now to test it out, click on *Debug test*.
-Check your browser console. You should see following output from your test logic:
+Check your browser console. You should see the following output from your test logic:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_8.png!
-Yes. That *username* value passed to *eval* node is *NA*. That's because it's not set yet. Since we flagged input parameter as accepting URL parameters, we can append to URL address in your newly opened tab, following URL param: *?username=123*
-When done hit enter, to launch new URL and check your browser console now.
+Yes. That *username* value passed to *eval* node is *NA*. That's because it's not set yet. Since we flagged input parameter as accepting URL parameters, we can now test this out by appending the following to the URL address in a new browser tab: *?username=123*. 
+Type the new URL (same as before but with the URL parameter above added to the end) and hit enter. Check your browser console again and you should see that we have successfully set the test input parameter through a URL parameter.
 &nbsp;
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/url_7.png!
-That's better. We've now successfully set test input parameter through URL parameter.
+
