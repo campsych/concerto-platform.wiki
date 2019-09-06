@@ -1,7 +1,7 @@
 Communication with user is done by showing pages during the test. On each page there can be numerous inputs that user can fill and submit with the page. Values of these inputs will be available in your test logic on submit. 
 
 By default page will be submitted when:
-* button is clicked (unless it's of *concerto-nosubmit* class)
+* button is clicked (unless button is of *concerto-nosubmit* class)
 * template's time limit runs out
 
 Along with input's values, following data will also be send back to your test logic:
