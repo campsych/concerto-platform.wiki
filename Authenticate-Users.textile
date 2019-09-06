@@ -98,7 +98,7 @@ h2. Testing
 Click 'Run Test'. You should see a form asking for login and password.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/authtest1.PNG!
 
-Type in *user1* as the login and *password1* as the password and click Next. Authentication should succeed (your inputs match the expected data in the authorizeUser node) and you should be taken into a linear test of which the first question is 100+100. 
+Type in *user1* as the login and *password1* as the password and click Next. Authentication should succeed (your inputs match the expected data in the authorizeUser node) and you should be taken into a linear test like the one below. 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/authtest2.PNG!
 
 Now go back and run the test again, or refresh the page. This time type *aaa* as the login and *bbb* as the password. Authentication should fail because the inputted data does not match with your user table in the authorizeUser node, so the execution flow will go down the other branch to the showPage node, and you should see the message we wrote on the screen:
