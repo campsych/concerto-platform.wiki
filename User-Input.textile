@@ -9,3 +9,34 @@ Along with input's values, following data will also be send back to your test lo
 * *timeTaken* - how long did the user spent on the page (in seconds)
 * *retryTimeTaken* - how long did the user spent on the page (approximation, in seconds) waiting for his internet connection to be functional again
 * *isTimeout* - *1* when page was submitted because of running out of page time limit, *0* otherwise
+
+h2. Aim
+
+We're going to show how you can get user input from *showPage* node. There are two ways of getting it:
+# exposing *response* return variable
+# creating dynamic ports
+
+h2. Walkthrough
+
+# Show page asking for input
+Let's start with adding *showPage* node to our flow. Right click on your flowchart and select *showPage* to add it.
+For clarity, we'll be setting *HTML* property in source mode. To switch HTML editor to source mode, click button below.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_1.png!
+&nbsp;
+Enter following HTML code for your page:
+
+bc. My name is: 
+<input name="myName" type="text" />
+<br />
+<br />
+<button name="showMyName">
+	show my name only
+</button>
+<br />
+<br />
+<button name="showResponse">
+	show full response
+</button>
+
+It should now look like this:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_2.png!
