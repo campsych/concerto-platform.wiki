@@ -42,7 +42,8 @@ h2. "API":Concerto-API
 * "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token
 * "API Requests":https://github.com/campsych/concerto-platform/wiki/API-Requests
 
-h2. Support for older versions (OUTDATED)
+h2. Support for older versions
+The above documentation is for v5.0.0 and thereafter. If you are still using an older version of Concerto then go here to view the outdated documentation.
 
 h3. Video Tutorials for Simple Tests:
 * "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
