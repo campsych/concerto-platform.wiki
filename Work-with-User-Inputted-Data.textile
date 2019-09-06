@@ -4,6 +4,8 @@ By default, a page in a Concerto test will be submitted when:
 * a button is clicked (unless the button has the CSS class *concerto-nosubmit*)
 * the time limit for the template has run out
 
+Go "here":https://github.com/campsych/concerto-platform/wiki/How-to-create-a-button-that-runs-JavaScript-before-submitting for information on how to run Javascript before submitting the page.
+
 Along with the values inputted by the user, the following data will be sent by Concerto to to your test logic:
 * *buttonPressed* - name of the button pressed that initiated submit; *timeout* in the case when page is submitted automatically when time runs out
 * *timeTaken* - how long the user spent on the page (in seconds)
