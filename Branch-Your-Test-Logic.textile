@@ -55,8 +55,7 @@ Then click *Rename node*.
 Let's name our *eval* node: *divide a by b* and *Save* it.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_13.png!
 &nbsp;
-Now, let's also rename our *showPage* nodes. Name one of them *success page* and the other *failure page* corresponding to their function.
-This is how our renamed nodes should look now.
+Now, let's also rename our *showPage* nodes. Name one of them *success page* and the other *failure page* corresponding to their function. This is how our renamed nodes should look now.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/branchYourCode_14.png!
 # Data flow
 Now, let's set our data flow. Connect the *divisionResult* dynamic return port from *divide a by b* node to the *divisionResult* dynamic input port on the *success page* node. This is done by clicking and dragging
