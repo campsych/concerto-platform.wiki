@@ -35,6 +35,9 @@ h2. Basic How-To's
 * User Input
 * Perform Data Table Operations
 * "Authenticate Users":https://github.com/campsych/concerto-platform/wiki/Authenticate-Users
+* "Check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
+* "Convert long Concerto data to wide data":https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide
+* "Upload files and use them in your tests":https://github.com/campsych/concerto-platform/wiki/Uploading-files-and-images-and-referring-to-them-in-your-code
 * "Make Your Test Available In Multiple Languages":https://github.com/campsych/concerto-platform/wiki/Translating-Tests
 
 h2. "API":Concerto-API
