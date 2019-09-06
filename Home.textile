@@ -44,5 +44,5 @@ h2. "API":Concerto-API
 
 h2. "Support for older versions":/campsych/concerto-platform/wiki/Support-for-older-versions
 
-The above documentation is for v5.0.0 and thereafter. If you are still using an older version of Concerto then go "here":/campsych/concerto-platform/wiki/Support-for-older-versions to view the outdated documentation.
+The above documentation is for v5.0.0 and thereafter. If you are still using an older version of Concerto then please go "here":/campsych/concerto-platform/wiki/Support-for-older-versions to view the outdated documentation.
 
