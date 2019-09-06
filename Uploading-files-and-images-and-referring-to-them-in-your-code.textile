@@ -1,4 +1,4 @@
-Log in to Concerto and click thhe Files tab. Here you can upload any files, including images, .css, .pdf files, etc.
+Log in to Concerto and click the Files tab. Here you can upload any files, including images, .css, .pdf files, etc.
 
 The buttons in the top-right allow you to perform various functions (hover on them to see) and that part is quite self-explanatory. It is a good idea to keep your files organised into folders rather than uploading everything to the root directory, in case you need to delete or update them in future.
 
