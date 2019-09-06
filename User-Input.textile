@@ -56,9 +56,10 @@ Set *Time limit* property to *30* and click *Save*. This will set a time limit f
 #_ Set execution branches
 
 We can use dynamic branch ports on *showPage* node to route execution flow depending on button pressed. On page submit dynamic branch port with the same name as name attribute of button pressed will be selected. In case of running out of page time limit, value of *buttonPressed* variable is set to *timeout*, which means we can also use that for our branch name. Hide default *out* branch, as we won't be needing it and add following dynamic branches:
-* showMyName
-* showResponse
-* timeout
+** showMyName
+** showResponse
+** timeout
+
 Notice that first two matches exactly name attributes of buttons on our page.
 
 Your *showPage* node should now look like this.
@@ -76,3 +77,23 @@ Check *response* port checkbox, to mark it to be exposed and click *Save*.
 
 Your node should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_7.png!
+
+Now let's add two dynamic return ports:
+** myName
+** timeTaken 
+
+Notice that *myName* matches exactly name attribute of text input we have on our page. *showPage* node will set the values of any dynamic return ports to the value of matching elements from *response* list.
+
+Our node should now look like this.
+
+#_ Logging
+
+Let's add three *log* nodes to test out our work. *log* node will take all dynamic inputs passed and print out string representation of their values adding timestamp. As with all test logic output, you can see it in your browser console, by running test in debug mode.
+
+First *log* node will be responsible to print out *myName* entered by user and how long did it took user to submit page (*timeTaken*).
+
+Second one will print out full response, using native *showPage* node's *response* return port we just exposed.
+
+Third one will inform us that we run out of time.
+
+This is how our flow should look like by now.
