@@ -8,20 +8,20 @@ h2. Walkthrough
 
 h3. Create a login page
 
-# Add *form* node
+1.  Add *form* node
 Right click anywhere in the flowchart area and select the *form* node from the dropdown. The menu for this node will automatically appear.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form1.PNG!
 
-# Add login and password fields to node
-The default template used by this node is the in-built form template. You can also choose a different template using the dropdown if you want the login page to look different. 
-
-# Click the edit icon to edit the form fields.
+2. Add login and password fields to node
+Click the edit icon to edit the form fields.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form2.PNG!
 
-# Click the Add new element button twice to add two rows to this table. We want to add two fields to the form in this case, which will be login and password. Enter the example data as shown below. For the password field, select 'Password' as the Type so that the user input is hidden on the front-end.
+The default template used by this node is the in-built form template. You can also choose a different template using the dropdown if you want the login page to look different. 
+
+4. Click the Add new element button twice to add two rows to this table. We want to add two fields to the form in this case, which will be login and password. Enter the example data as shown below. For the password field, select 'Password' as the Type so that the user input is hidden on the front-end.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form3.PNG!
 
-# Add validation
+5. Add validation
 You can also validate each field if the user input needs to be in a particular format. To do this click on the edit icon in the Validation column for a given field, for example the password field. This will bring up a dialogue.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form4.PNG!
 
