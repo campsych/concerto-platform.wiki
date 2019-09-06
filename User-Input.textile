@@ -19,24 +19,32 @@ We're going to show how you can get user input from *showPage* node. There are t
 h2. Walkthrough
 
 # Show page asking for input
+
 Let's start with adding *showPage* node to our flow. Right click on your flowchart and select *showPage* to add it.
 For clarity, we'll be setting *HTML* property in source mode. To switch HTML editor to source mode, click button below.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_1.png!
-&nbsp;
+
 Enter following HTML code for your page:
 
-bc. My name is: 
-<input name="myName" type="text" />
-<br />
-<br />
-<button name="showMyName">
-	show my name only
-</button>
-<br />
-<br />
-<button name="showResponse">
-	show full response
-</button>
+bc. Time left: [[timeLeft]]<br /><br />
+My name is: <input name="myName" type="text" /><br /><br />
+<button name="showMyName">show my name only</button><br /><br />
+<button name="showResponse">show full response</button>
 
-It should now look like this:
+Let's see what we have here. Starting from the top:
+@Time left: [[timeLeft]]<br /><br />@
+This line will be responsible for showing timer. Notice it's not using curly double braces *{{x}}*, instead it uses square double braces. The difference is that curly double braces are used to insert template parameters (originating from R test logic), where square double braces inserts variables that originates from client side (javascript, AngularJS).
+
+@My name is: <input name="myName" type="text" /><br /><br />@
+Here we have input element of text type. Value set by the user will be sent to our test logic on page submit. Important thing to notice here is *name* attribute. We'll use it to reference the variable later on in our test logic.
+
+@<button name="showMyName">show my name only</button><br /><br />@
+This is first of our buttons. As mentioned earlier buttons will submit the page, sending user input to our test logic. *name* attribute here is also important, as one of the variables sent back will be *buttonPressed*, which value is name of button that submitted the page. This information can be used, for example, for navigating our test.
+
+@<button name="showResponse">show full response</button>@
+Second button.
+
+Make sure it looks like below and click *Save*.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_2.png!
+
+#_ aaa
