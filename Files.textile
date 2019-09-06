@@ -3,6 +3,7 @@ The Files tab allows you to manage images, documents and any other assets that y
 The buttons in the top-right allow you to perform various functions (hover on them to see) and that part is quite self-explanatory. It is a good idea to keep your files organised into folders rather than uploading everything to the root directory, in case you need to delete or update them in future.
 
 h3. Uploading a file
+
 1. Click the + icon to add a new folder. Name it 'images' and click Create.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/fileplus1.PNG!
 
