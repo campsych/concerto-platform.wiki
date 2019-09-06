@@ -5,7 +5,6 @@ h3. Video Tutorials for Simple Tests:
 * "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
 
 h3. In Depth Information and Guides on Test Creation:
-* "How to check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
 * "How to validate a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
 * "How to upload items":https://github.com/campsych/concerto-platform/wiki/Item-uploading (including a video tutorial)
 * "How templates work":https://github.com/campsych/concerto-platform/wiki/Templates-introduction (how to change how your test looks)
