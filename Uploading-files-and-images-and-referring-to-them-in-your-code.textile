@@ -3,13 +3,13 @@ Log in to Concerto and click thhe Files tab. Here you can upload any files, incl
 The buttons in the top-right allow you to perform various functions (hover on them to see) and that part is quite self-explanatory. It is a good idea to keep your files organised into folders rather than uploading everything to the root directory, in case you need to delete or update them in future.
 
 h3. Uploading a file
-# Click the + icon to add a new folder. Name it 'images' and click Create.
+1. Click the + icon to add a new folder. Name it 'images' and click Create.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/fileplus1.PNG!
 
-# Double-click on the icon for the new images folder. This will take you into the folder. Now click the upload icon:
+2. Double-click on the icon for the new images folder. This will take you into the folder. Now click the upload icon:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/fileupload2.PNG!
 
-# Select files and choose the file from your computer that you want to upload. You can select several files if you want at this step. When you're done click Upload.
+3. Select files and choose the file from your computer that you want to upload. You can select several files if you want at this step. When you're done click Upload.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/fileupload3.PNG!
 
 You can double click on your uploaded image to see a preview. You can also right-click on items in the file manager to see a contextual menu with further actions (Download, rename, etc.). One of these functions is Permissions, which when used in conjunction with Accessibility settings will determine what users of your Concerto instance will be able to do with files (read/write/execute).
