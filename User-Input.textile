@@ -107,4 +107,24 @@ Let's connect it all now. When done it should look like this:
 
 h2. Testing
 
-To test it out click *Debut test* and open your browser console to see output from your test logic.
+To test it out click *Debut test*.
+
+# showMyName branch
+
+First, let's enter your name and click *show my name only* button.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_11.png!
+
+Check your browser console. You should see something similar:
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_13.png!
+
+#_ showResponse branch
+
+Run test again. You can refresh tab in your browser and test will restart. Let's enter your name, but this time let's click *show full response*
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_12.png!
+
+Check your browser console. You should see something like this:
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_14.png!
