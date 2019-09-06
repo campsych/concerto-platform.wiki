@@ -5,7 +5,7 @@ By default page will be submitted when:
 * template's time limit runs out
 
 Along with input's values, following data will also be send back to your test logic:
-* *buttonPressed* - name of the button pressed, that initiated submit
+* *buttonPressed* - name of the button pressed, that initiated submit; *timeout* in case when submitted automatically when time run out
 * *timeTaken* - how long did the user spent on the page (in seconds)
 * *retryTimeTaken* - how long did the user spent on the page (approximation, in seconds) waiting for his internet connection to be functional again
 * *isTimeout* - *1* when page was submitted because of running out of page time limit, *0* otherwise
@@ -21,7 +21,7 @@ h2. Walkthrough
 # Show page asking for input
 
 Let's start with adding *showPage* node to our flow. Right click on your flowchart and select *showPage* to add it.
-For clarity, we'll be setting *HTML* property in source mode. To switch HTML editor to source mode, click button below.
+For clarity, we'll be setting *HTML* property in source mode. Of course you can do the same using visual editor. To switch HTML editor to source mode, click button below.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_1.png!
 
 Enter following HTML code for your page:
@@ -32,6 +32,7 @@ My name is: <input name="myName" type="text" /><br /><br />
 <button name="showResponse">show full response</button>
 
 Let's see what we have here. Starting from the top:
+
 @Time left: [[timeLeft]]<br /><br />@
 This line will be responsible for showing timer. Notice it's not using curly double braces *{{x}}*, instead it uses square double braces. The difference is that curly double braces are used to insert template parameters (originating from R test logic), where square double braces inserts variables that originates from client side (javascript, AngularJS).
 
@@ -47,4 +48,7 @@ Second button.
 Make sure it looks like below and click *Save*.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_2.png!
 
-#_ aaa
+#_ Set page time limit
+
+Set *Time limit* property to *30* and click *Save*. This will set a time limit for this page. It will be automatically submitted when the time is up. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_3.png!
