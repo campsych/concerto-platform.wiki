@@ -52,3 +52,27 @@ Make sure it looks like below and click *Save*.
 
 Set *Time limit* property to *30* and click *Save*. This will set a time limit for this page. It will be automatically submitted when the time is up. 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_3.png!
+
+#_ Set execution branches
+
+We can use dynamic branch ports on *showPage* node to route execution flow depending on button pressed. On page submit dynamic branch port with the same name as name attribute of button pressed will be selected. In case of running out of page time limit, value of *buttonPressed* variable is set to *timeout*, which means we can also use that for our branch name. Hide default *out* branch, as we won't be needing it and add following dynamic branches:
+* showMyName
+* showResponse
+* timeout
+Notice that first two matches exactly name attributes of buttons on our page.
+
+Your *showPage* node should now look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_4.png!
+
+# Expose data ports
+
+Since we want to show how does native *response* return variable of *showPage* node look like, we need to expose it, as all native data ports are hidden by default to not clutter your flowchart.
+
+Click red plus icon on the right side of *showPage* node to expose native ports.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_5.png!
+
+Check *response* port checkbox, to mark it to be exposed and click *Save*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_6.png!
+
+Your node should now look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_7.png!
