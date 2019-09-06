@@ -59,31 +59,31 @@ Every row must have a unique value in the Id column. Enter some data for login (
 Click 'Save' on the user list dialogue and again on the authorizeUser dialogue when you're done. Your flow should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth7.PNG!
 
-# Expose form return parameters
+7. Expose form return parameters
 We are going to use dynamic returns to expose the values of the login and password variables. Click on the + icon in the bottom right of the form node to add/expose return ports.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth8.PNG!
 
 In the Dynamic return box, type *login* and click Add. You will see a dynamic port appear with that name. Now do the same to add another Dynamic return port called *password*. Your form node should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth9.PNG!
 
-# Expose authorizeUser input parameters
+8. Expose authorizeUser input parameters
 We want to pass the two parameters we just created as inputs to the authorizeUser node, so that this node can check whether the values of those variables correspond with the user authentication table we created earlier. To do this click the + on the left-hand side of the node to add/expose input ports.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth10.PNG!
 
 Check the checkboxes next to login and password to expose these inputs and click Save.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth11.PNG!
 
-# Link parameters
+9. Link parameters
 Click on the pink circle of the *login* return port of the form node, and drag it to the *login* input port of the authorizeUsernode. Do the same with the password ports. This tells the authorizeUser node to use as inputs the value of those two return variables from the form node, in other words the value of whatever the user has written in the two fields. You can also connect the execution *out* port of the form to the *in* of the authorizeUser node at this point. Your flow should now look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth12.PNG!
 
-# Branch your logic
+10. Branch your logic
 In this example, we want the authenticated user to be shown a linear test and the unauthenticated user to be shown a page with some failure text. Notice that the authorizeUser node already has two execution *out* ports which can be used for branching, based on whether the authentication has succeeded or failed. Add a *linearTest* node by right-clicking on the flowchart, choosing linearTest from the list and clicking Save. Do the same again to add a *showPage* node. Edit the *HTML* property in this node directly by clicking the highlighted button:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_2.png!
 
 Type 'Authentication has failed' into the editor and click Save twice to return to the flowchart. 
 
-# Connect authentication in flow
+11. Connect authentication in flow
 Now you need to connect it all up by dragging the *out* port of each node into the *in* port of the node that should be executed after it. When you're done your flow should look like this:
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth13.PNG!
