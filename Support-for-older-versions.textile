@@ -1,4 +1,4 @@
-This documentation is *OUTDATED*. It applies to Concerto releases between XXX and YYYY.
+This documentation is *OUTDATED*. It applies to Concerto releases *up to v5.beta.9 (??)*.
 
 h3. Video Tutorials for Simple Tests:
 * "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
