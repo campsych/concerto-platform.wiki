@@ -109,7 +109,7 @@ h2. Testing
 
 To test it out click *Debut test*.
 
-# showMyName branch
+# *showMyName* branch
 
 First, let's enter your name and click *show my name only* button.
 
@@ -119,7 +119,7 @@ Check your browser console. You should see something similar:
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_13.png!
 
-#_ showResponse branch
+#_ *showResponse* branch
 
 Run test again. You can refresh tab in your browser and test will restart. Let's enter your name, but this time let's click *show full response*
 
@@ -128,3 +128,9 @@ Run test again. You can refresh tab in your browser and test will restart. Let's
 Check your browser console. You should see something like this:
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_14.png!
+
+#_ *timeout* branch
+
+Restart your test again. This time do nothing. Let the timer run out. When done. Check your browser console.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_15.png!
