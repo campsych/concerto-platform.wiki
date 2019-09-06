@@ -37,11 +37,18 @@ h2. Basic How-To's
 * "Authenticate Users":https://github.com/campsych/concerto-platform/wiki/Authenticate-Users
 * "Make Your Test Available In Multiple Languages":https://github.com/campsych/concerto-platform/wiki/Translating-Tests
 
-h2. Video Tutorials for Simple Tests (*OUTDATED*):
+h2. "API":Concerto-API
+* "Creating Authorized Client":https://github.com/campsych/concerto-platform/wiki/Creating-Authorized-Client
+* "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token
+* "API Requests":https://github.com/campsych/concerto-platform/wiki/API-Requests
+
+h2. Support for older versions (OUTDATED)
+
+h3. Video Tutorials for Simple Tests:
 * "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
 * "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
 
-h2. In Depth Information and Guides on Test Creation (*OUTDATED*):
+h3. In Depth Information and Guides on Test Creation:
 * "How to check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
 * "How to validate a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
 * "How to upload items":https://github.com/campsych/concerto-platform/wiki/Item-uploading (including a video tutorial)
@@ -54,7 +61,7 @@ h2. In Depth Information and Guides on Test Creation (*OUTDATED*):
 * "How to import Concerto v4 tests into v5":https://github.com/campsych/concerto-platform/wiki/Importing-Concerto-Platform-v4-tests-into-v5
 * "How to create a button that runs JavaScript before submitting":https://github.com/campsych/concerto-platform/wiki/How-to-create-a-button-that-runs-JavaScript-before-submitting
 
-h2. Starter Content Nodes (*OUTDATED*):
+h3. Starter Content Nodes
 * "Info node":https://github.com/campsych/concerto-platform/wiki/Info-node
 * "Consent node":https://github.com/campsych/concerto-platform/wiki/Consent-node
 * "Form node":https://github.com/campsych/concerto-platform/wiki/Form-node (Demographics)
@@ -73,10 +80,6 @@ h2. Starter Content Nodes (*OUTDATED*):
 * "Get Promoted Var node":https://github.com/campsych/concerto-platform/wiki/Get-Promoted-Var-node
 * "Set Promoted Var node":https://github.com/campsych/concerto-platform/wiki/Set-Promoted-Var-node
 
-h2. Library of user created nodes (*OUTDATED*): (user-created nodes that can be imported into your Concerto)
+h3. Library of user created nodes: (user-created nodes that can be imported into your Concerto)
 * "Aurei node":https://github.com/campsych/concerto-platform/wiki/Aurei-node
 
-h2. "API":Concerto-API
-* "Creating Authorized Client":https://github.com/campsych/concerto-platform/wiki/Creating-Authorized-Client
-* "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token
-* "API Requests":https://github.com/campsych/concerto-platform/wiki/API-Requests
