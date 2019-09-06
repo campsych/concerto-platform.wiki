@@ -1,0 +1,11 @@
+Communication with user is done by showing pages during the test. On each page there can be numerous inputs that user can fill and submit with the page. Values of these inputs will be available in your test logic on submit. 
+
+By default page will be submitted when:
+* button is clicked (unless it's of *concerto-nosubmit* class)
+* template's time limit runs out
+
+Along with input's values, following data will also be send back to your test logic:
+* *buttonPressed* - name of the button pressed, that initiated submit
+* *timeTaken* - how long did the user spent on the page (in seconds)
+* *retryTimeTaken* - how long did the user spent on the page (approximation, in seconds) waiting for his internet connection to be functional again
+* *isTimeout* - *1* when page was submitted because of running out of page time limit, *0* otherwise
