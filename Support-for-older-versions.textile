@@ -12,6 +12,7 @@ h3. In Depth Information and Guides on Test Creation:
 * "How to pass a parameter in the URL":https://github.com/campsych/concerto-platform/wiki/Passing-URL-parameters
 * "How to include external JS libraries":https://github.com/campsych/concerto-platform/wiki/Including-JS-libraries (like MathJax)
 * "How to import Concerto v4 tests into v5":https://github.com/campsych/concerto-platform/wiki/Importing-Concerto-Platform-v4-tests-into-v5
+* "Upload files and use them in your tests":https://github.com/campsych/concerto-platform/wiki/Uploading-files-and-images-and-referring-to-them-in-your-code
 * "How to create a button that runs JavaScript before submitting":https://github.com/campsych/concerto-platform/wiki/How-to-create-a-button-that-runs-JavaScript-before-submitting
 
 h3. Starter Content Nodes
