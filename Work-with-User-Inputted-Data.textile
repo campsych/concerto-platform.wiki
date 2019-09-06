@@ -131,6 +131,6 @@ Check your browser console. You should see something like this:
 
 #_ *timeout* branch
 
-Restart your test again. This time do nothing. Let the timer run out. When done, check your browser console.
+Restart your test again. This time do nothing. Let the timer run out. When done, check your browser console. You should see the timeout message as below. Well done!
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_15.png!
