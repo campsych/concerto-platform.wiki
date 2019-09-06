@@ -78,13 +78,14 @@ Check *response* port checkbox, to mark it to be exposed and click *Save*.
 Your node should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_7.png!
 
-Now let's add two dynamic return ports:
+Now let's add three dynamic return ports:
 ** myName
-** timeTaken 
+** timeTaken
 
 Notice that *myName* matches exactly name attribute of text input we have on our page. *showPage* node will set the values of any dynamic return ports to the value of matching elements from *response* list.
 
 Our node should now look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_8.png!
 
 #_ Logging
 
@@ -97,3 +98,4 @@ Second one will print out full response, using native *showPage* node's *respons
 Third one will inform us that we run out of time.
 
 This is how our flow should look like by now.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_9.png!
