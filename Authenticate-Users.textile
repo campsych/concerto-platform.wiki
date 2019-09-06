@@ -18,26 +18,30 @@ Click the edit icon to edit the form fields.
 
 The default template used by this node is the in-built form template. You can also choose a different template using the dropdown if you want the login page to look different. 
 
-4. Click the Add new element button twice to add two rows to this table. We want to add two fields to the form in this case, which will be login and password. Enter the example data as shown below. For the password field, select 'Password' as the Type so that the user input is hidden on the front-end.
+4. Click the Add new element button twice to add two rows to this table. You can delete any unwanted rows (like the example 'What's your name' by clicking Delete on the right of that row or selecting it and then clicking Remove selected elements. 
+
+We want to add two fields to the form in this case, which will be login and password. Enter the example data as shown below. For the password field, select 'Password' as the Type so that the user input is hidden on the front-end.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form3.PNG!
 
 5. Add validation
-You can also validate each field if the user input needs to be in a particular format. To do this click on the edit icon in the Validation column for a given field, for example the password field. This will bring up a dialogue.
+You can also validate each field if the user input needs to be in a particular format. To do this click on the edit icon in the Validation column for a given field, for example the password field. This will bring up another dialogue called Validation - list elements.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form4.PNG!
 
-Click Add new element to add a new row and select 'Required' from the dropdown in the Type column. You can also enter a validation message here, which will be shown if the user's input for that field fails the validation test.
+Click Add new element to add a new row and select 'Required' from the dropdown in the Type column. You can also enter a validation message here in the Alert column, which will be shown if the user's input for that field fails the validation test.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form5.PNG!
 
-Click Save on the Validation dialogue, Fields dialogue and the Form dialogue to get back to the flowchart.
-
+Click Save on the Validation dialogue, Fields dialogue and the Form dialogue (3 times) to get back to the flowchart. Your flow should now look like this:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/form6.PNG!
 
 h3. Use the form for authentication
+
+If we connect up the nodes now and run the test it will just show a form which collects the information and then will end the test. But in this case we want to check that the inputted data matches a set of user accounts, so we need to add another node.
 
 # Add *authorizeUser* node
 Right click anywhere in the flowchart area and select the *authorizeUser* node from the dropdown. The menu for this node will automatically appear.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth1.PNG!
 # Choose authorisation type
-You can either directly input the data to be used for authentication logic, or select an existing Concerto data table containing the same. First of all let's try the Direct method.
+You can either directly input the data to be used for authentication logic, or select an existing Concerto data table containing the same. Let's use the Direct method for now.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth2.PNG!
 # Choose encryption type
 It is best practice in information security to store passwords and other sensitive data in encrypted format. You can choose from a selection of standard hashing (one-way encryption) algorithms from the drop-down if you know how to hash your passwords in the relevant way. For the purpose of this tutorial, just select plain (no encryption).
@@ -52,7 +56,19 @@ This will add a row to the table. Click it again to add a second row for this ex
 Every row must have a unique value in the Id column. Enter some data for login (username) and password for the two users as in the example below. These are the values that will need to be entered in order to pass the authentication step of this node. The 'Enabled' column is a boolean value which determines whether this account should be active or not. If it is unchecked then it will not be possible to pass the authentication with that user. In our example both are checked because we want both user1 and user2 to be able to access the test. 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth6.PNG!
 
-Click 'Save' on the user list dialogue and again on the authorizeUser dialogue when you're done.
+Click 'Save' on the user list dialogue and again on the authorizeUser dialogue when you're done. Your flow should look like this:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/auth7.PNG!
+
+# Expose and link parameters
+We are going to use dynamic returns to pass the values of the login and password variables from the form node to future nodes in the flow. Click on the 
+
+
+# Branch your logic
+Notice that the authorizeUser node already has two execution *out* ports which can be used for branching, based on whether the authentication has succeeded or failed. In this example, we want the authenticated user to be shown a linear test and the unauthenticated user to be shown a page with some failure text. Add a *linearTest* node by right-clicking on the flowchart, choosing linearTest from the list and clicking Save. Do the same again to add a *showPage* node. Edit the *HTML* property directly by clicking the highlighted button:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/showPage_2.png!
+
+Type 'Authentication has failed' into the editor and click Save twice to return to the flowchart. It should look like this:
+
 
 # Connect authentication in flow
 Now you need to connect the authorizeUser node we just made to your flowchart so that it is executed at the relevant point. Our node has two execution **out** ports - wherever you connect the 'authorized' port is where the execution path will go if the authentication is successful. Wherever you connect the 'unauthorized' port is where the execution path will go if the authentication is unsuccessful. 
