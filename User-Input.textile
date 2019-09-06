@@ -99,3 +99,12 @@ Third one will inform us that we run out of time.
 
 This is how our flow should look like by now.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_9.png!
+
+#_ Flow connections
+
+Let's connect it all now. When done it should look like this:
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_10.png!
+
+h2. Testing
+
+To test it out click *Debut test* and open your browser console to see output from your test logic.
