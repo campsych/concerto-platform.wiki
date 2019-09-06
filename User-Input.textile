@@ -64,7 +64,7 @@ Notice that first two matches exactly name attributes of buttons on our page.
 Your *showPage* node should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/userInput_4.png!
 
-# Expose data ports
+#_ Expose data ports
 
 Since we want to show how does native *response* return variable of *showPage* node look like, we need to expose it, as all native data ports are hidden by default to not clutter your flowchart.
 
