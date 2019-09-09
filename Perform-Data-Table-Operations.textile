@@ -117,3 +117,32 @@ Lets add one final node to log selected record. Add *log* node. Add dynamic inpu
 
 Run your test in *Debug* mode this time. You should see in your browser console, newly inserted score everytime your run the test. *SELECT* query type returns in *result* return port data frame object representing rows selected.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_19.png!
+
+h3. Code
+
+Lets now do the same thing but in code.
+
+bc.. #INSERT score
+concerto.table.query("INSERT INTO demo SET name='{{name}}', score={{score}}", params=list(
+  name="Mark",
+  score=1
+))
+insertId = concerto.table.lastInsertId()
+
+#UPDATE scores
+concerto.table.query("UPDATE demo SET score = score + {{scoreIncrement}}", params=list(
+  scoreIncrement=1
+))
+
+#DELETE too high scores
+concerto.table.query("DELETE FROM demo WHERE score > {{maxScore}}", params=list(
+  maxScore=10
+))
+
+#SELECT inserted score
+result = concerto.table.query("SELECT * FROM demo WHERE id={{insertId}}", params=list(
+  insertId=insertId
+))
+
+#log
+concerto.log(result, "selectedScore")
