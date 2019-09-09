@@ -11,3 +11,26 @@ Common data queries:
 h2. Aim
 
 We're going to create a new table in Concerto and use it in our test logic. We're going to perform all four queries above for our table by using both *dataManipulation* node and writing queries directly in code.
+
+h2. Walkthrough
+
+h3. Create table
+
+Lets start with creating data table. Switch to *Data Tables* tab.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_1.png!
+
+Clik *Add new*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_2.png!
+
+For name, enter *demo* and press *Save*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_3.png!
+
+Each table consist of *Data table structure* and *Data*. Structure defines what field each data record contains. These are your table's columns.
+Data are actual records of your data set. In other words, these are your table rows.
+
+Check your *Data table structure* by default you should have two columns defined:
+* *id* - Can't be edited or removed. Each Concerto table requires numeric *id* column with unique values.
+* *temp* - Temporary text column. You most probably want to replace it right after creating your table.
+
+Let's change *temp* column name to something more fitting. Click *Edit* next to *temp* column on the list.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_4.png!
