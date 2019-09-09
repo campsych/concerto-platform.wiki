@@ -1,9 +1,45 @@
 The Users tab in the Concerto administration panel is used to determine who has access to that Concerto instance, in other words who can create or edit test content. Users is used in this sense in these guides, and is unrelated to any participants that may have completed a test.
 
-h3. Accessibility settings
+h2. Creating/Editing/Deleting a user
 
-All tests, templates, data tables, files and so in Concerto can be referred to as objects. Any object can have several properties with regard to its accessibility:
+Go to the Users tab in the Concerto administration panel. Here you can see a list of all the user accounts with some level of access to this Concerto instance. 
 
-*public* – Can be accessed by anyone logged in to the administration panel.
-*private* – Can only be accessed by owner of the object, or super admins.
-*group* – Can be accessed by owner, users belonging to the same group as the object, or super admins.
+# Click on 'Add new' to create a new user.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user1.png!
+
+# There are four required fields - login, password, password confirmation and email. Input user1 as the login and password1 as the password for this example.
+
+h2. Accessibility settings
+
+All tests, templates, data tables, files, users, etc. in Concerto are objects that can have accessibility properties. When object accessibility is used in conjunction with user accessibility, you can make it so that certain users can only work on certain objects. 
+
+Objects have three levels of accessibility:
+** *private* - Can only be accessed by owner of the object, or super admins.
+** *group* - Can be accessed by owner, users belonging to the same group as the object, or super admins.
+** *public* - Can be accessed by anyone logged in to the administration panel.
+
+Similarly, Users can have three levels of accessibility:
+
+** *private* – User can only access objects that are owned or created by them
+** *group* – User can access all objects that belong to a defined set of groups
+** *public* – User can access all objects whose accessibility setting is set to public
+
+h2. Using groups
+Assigning objects and users to groups is an effective way to manage permissions when you have clearly defined scopes of permissions. They allow a lot of flexibility in who can access what, so the example below will help to illustrate how this might be used in a hypothetical scenario where several test developers are working on independent projects on the same instance which share some but not all resources.
+
+
+h3. Walkthrough 
+
+As an example, imagine we have 3 Concerto developers - Users A, B and C - who are developing 3 different tests. User A and B's tests have different logic but the same front-end design. User B's test and User C's test share a data table, but this contains sensitive data and is not needed by User A's test. Users A's test and User C's test both show the same image at the end of the test, but this image is not needed by User B's test. In this scenario, we want to achieve the following:
+* All users can access all templates
+* One data table can be accessed by both User B and C but no one else
+* One image can be accessed by both User A and C but no one else
+* Other than that, users cannot access any test content that is not their own
+
+
+
+
+
+h3. Super admins
+When you start a new Concerto instance there will, by default, be an admin user created with the property of 'super admin'. Super admin users can perform operations on all objects and all users without limitation. This property should be reserved or avoided altogether in line with your organisation's information security policy and the principle of least privilege. In other words, it is good practice to limit the access rights of users to the bare minimum permissions they need to perform their work. This means that if one of your user accounts is breached, it will not necessarily compromise the entire application.
+
