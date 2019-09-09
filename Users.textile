@@ -31,13 +31,19 @@ Assigning objects and users to groups is an effective way to manage permissions 
 
 h3. Walkthrough 
 
-As an example, imagine we have 3 Concerto developers - Users A, B and C - who are developing 3 different tests. User A and B's tests have different logic but the same front-end design. User B's test and User C's test share a data table, but this contains sensitive data and is not needed by User A's test. Users A's test and User C's test both show the same image at the end of the test, but this image is not needed by User B's test. In this scenario, we want to achieve the following:
+Imagine we have 3 Concerto developers - Users A, B and C - who are developing 3 different tests. User A and B's tests have different logic but the same front-end design. User B's test and User C's test share a data table, but this contains norms for scoring that are not relevant for User A's test. Users A's test and User C's test both show the same image at the end of the test, but this image is not needed by User B's test. In this scenario, we want to achieve the following:
 * All users can access all templates
 * One data table can be accessed by both User B and C but no one else
 * One image can be accessed by both User A and C but no one else
 * Other than that, users cannot access any test content that is not their own
 
+# Create 3 users
 
+# Create 3 test objects - call them testA, testB, testC 
+
+# Create 2 templates - call them templateA and templateB 
+
+# Create 1 data table - call it normtable. 
 
 
 
