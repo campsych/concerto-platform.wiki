@@ -99,3 +99,21 @@ Add *maxScore* dynamic input port to newly added node and set its default value 
 
 Run your test multiple times and check your data to see our queries in effect.
 
+h3. Selecting data
+
+Add new *dataManipulation* node. Set *Query type* to *SELECT*, table to *demo*. Leave *Where clause* as it is. We're going to override this value through data connection on flow.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_16.png!
+
+Rename newly added node to *SELECT inserted score*, expose *whereClause* native input port, expose *result* native return port. Expose also native return port named *insertId* on our *INSERT score* node.
+
+Make execution connections and connect data from *insertId* return port to *whereClause* input port. Your flow should look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_17.png!
+
+Port *whereClause* when set to numeric value, will treat it as *id* and will construct proper where clause for it.
+Return port *insertId* is only set *INSERT* queries and will always be numeric value of recently inserted record *id* value.
+
+Lets add one final node to log selected record. Add *log* node. Add dynamic input *selectedScore*, connect execution flow and connect data flow.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_18.png!
+
+Run your test in *Debug* mode this time. You should see in your browser console, newly inserted score everytime your run the test. *SELECT* query type returns in *result* return port data frame object representing rows selected.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_19.png!
