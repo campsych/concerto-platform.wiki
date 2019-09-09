@@ -41,7 +41,7 @@ Set its name to *name* and click *Save*.
 Lets add one more column. Click *Add new*.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_6.png!
 
-Enter *type* for it name and set its type to *smallint*. Click *Save* when done.
+Enter *score* for it name and set its type to *smallint*. Click *Save* when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_7.png!
 
 This is how your structure should look like by now.
@@ -59,7 +59,7 @@ Leave *SET clause* empty (unchanged). We're going to use dynamic inputs only, to
 
 Add two dynamic input ports for our *dataManipulation* node. Name them the same as columns of the table:
 * name
-* type
+* score
 
 Set newly added port default values to: *Mark* and *1* respectively, by clicking on each dynamic input port name.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_10.png! 
