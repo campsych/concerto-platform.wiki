@@ -48,3 +48,18 @@ This is how your structure should look like by now.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_8.png!
 
 Below *Data table structure*, you'll find *Table data* section. You can come back here later to see the effect of our queries on our data.
+
+h3. Inserting data
+
+Lets create a test and add *dataManipulation* node, by right-clicking flow and selecting *dataManipulation*.
+
+Node wizard should pop up. Select *INSERT* query type and select our recently added table *demo* as a table.
+Leave *SET clause* empty (unchanged). We're going to use dynamic inputs only, to set values of our record.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_9.png! 
+
+Add two dynamic input ports for our *dataManipulation* node. Name them the same as columns of the table:
+* name
+* type
+
+Set newly added port default values to: *Mark* and *1* respectively, by clicking on each dynamic input port name.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_10.png! 
