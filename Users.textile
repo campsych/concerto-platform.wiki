@@ -4,6 +4,6 @@ h3. Accessibility settings
 
 All tests, templates, data tables, files and so in Concerto can be referred to as objects. Any object can have several properties with regard to its accessibility:
 
+*public* – Can be accessed by anyone logged in to the administration panel.
 *private* – Can only be accessed by owner of the object, or super admins.
 *group* – Can be accessed by owner, users belonging to the same group as the object, or super admins.
-*public* – Can be accessed by anyone logged in to the administration panel.
