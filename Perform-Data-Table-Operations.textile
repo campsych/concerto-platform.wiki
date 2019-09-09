@@ -34,3 +34,15 @@ Check your *Data table structure* by default you should have two columns defined
 
 Let's change *temp* column name to something more fitting. Click *Edit* next to *temp* column on the list.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_4.png!
+
+Set its name to *name* and click *Save*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_5.png!
+
+Lets add one more column. Click *Add new*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_6.png!
+
+Enter *type* for it name and set its type to *smallint*. Click *Save* when done.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_7.png!
+
+This is how your structure should look like by now.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_8.png!
