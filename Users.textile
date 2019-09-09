@@ -25,6 +25,7 @@ Similarly, Users can have three levels of accessibility:
 ** *public* – User can access all objects whose accessibility setting is set to public
 
 h2. Using groups
+
 Assigning objects and users to groups is an effective way to manage permissions when you have clearly defined scopes of permissions. They allow a lot of flexibility in who can access what, so the example below will help to illustrate how this might be used in a hypothetical scenario where several test developers are working on independent projects on the same instance which share some but not all resources.
 
 
@@ -41,5 +42,6 @@ As an example, imagine we have 3 Concerto developers - Users A, B and C - who ar
 
 
 h3. Super admins
+
 When you start a new Concerto instance there will, by default, be an admin user created with the property of 'super admin'. Super admin users can perform operations on all objects and all users without limitation. This property should be reserved or avoided altogether in line with your organisation's information security policy and the principle of least privilege. In other words, it is good practice to limit the access rights of users to the bare minimum permissions they need to perform their work. This means that if one of your user accounts is breached, it will not necessarily compromise the entire application.
 
