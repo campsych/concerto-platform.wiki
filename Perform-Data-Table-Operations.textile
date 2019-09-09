@@ -1,0 +1,13 @@
+Data tables are used to store information. It can be anything from test item bank, test participants demographic info, or responses. Each data table is represented by database server table, which lets you perform all kinds of queries on your data.
+
+Every Concerto data table is required to have a column named *id* of any integer type which values should be unique for all records. It's created automatically for all Concerto data tables. You are free to design rest of your table structure as you wish.
+
+Common data queries:
+* SELECT - reading data from table
+* INSERT - adding new data records to table
+* UPDATE - changing fields of present data records
+* DELETE - removing data records
+
+h2. Aim
+
+We're going to create a new table in Concerto and use it in our test logic. We're going to perform all four queries above for our table by using both *dataManipulation* node and writing queries directly in code.
