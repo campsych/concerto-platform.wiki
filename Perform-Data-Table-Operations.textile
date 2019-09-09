@@ -83,4 +83,4 @@ Add dynamic input we used inside *Set clause*, we need to name it *scoreIncremen
 One last touch. Lets rename our *dataManipulation* nodes to something more descriptive. 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_13.png! 
 
-Run your test couple of times. You'll see that new rows, as expected are inserted, and older rows score values are getting incremented.
+Run your test couple of times. You'll see that new rows, as expected, are inserted and older rows score values are getting incremented.
