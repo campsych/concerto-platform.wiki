@@ -61,5 +61,5 @@ Add two dynamic input ports for our *dataManipulation* node. Name them the same 
 * name
 * score
 
-Set newly added port default values to: *Mark* and *1* respectively, by clicking on each dynamic input port name.
+Set newly added port default values to: *Mark* and *1* respectively, by clicking on each dynamic input port name, and connect your execution flow.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_10.png! 
