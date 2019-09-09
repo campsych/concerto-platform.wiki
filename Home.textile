@@ -33,7 +33,7 @@ h2. Basic How-To's
 * "Branch Your Test Logic":https://github.com/campsych/concerto-platform/wiki/Branch-Your-Test-Logic
 * "Pass URL Parameter As a Test Variable":https://github.com/campsych/concerto-platform/wiki/Pass-URL-Parameter-As-Test-Variable
 * "User Input":https://github.com/campsych/concerto-platform/wiki/Work-With-User-Inputted-Data
-* Perform Data Table Operations
+* "Perform Data Table Operations":https://github.com/campsych/concerto-platform/wiki/Perform-Data-Table-Operations
 * "Authenticate Users":https://github.com/campsych/concerto-platform/wiki/Authenticate-Users
 * "Check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
 * "Convert long Concerto data to wide data":https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide
