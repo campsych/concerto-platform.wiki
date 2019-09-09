@@ -63,3 +63,22 @@ Add two dynamic input ports for our *dataManipulation* node. Name them the same 
 
 Set newly added port default values to: *Mark* and *1* respectively, by clicking on each dynamic input port name, and connect your execution flow.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_10.png! 
+
+Now run the test. Each time you run it a new record will be inserted with values specified. You can check your data in *Table data* section of your data table.
+
+h3. Updating data
+
+Lets add new *dataManipulation* node. This time we want it to update our existing data. Set its *Query type* to *UPDATE* this time. Select *demo* table and change *Set clause* to:
+@score = score + {{scoreIncrement}}@
+
+Above means that for each record we want to take it's score value and add to it value of dynamic input *scoreIncrement*.
+Leave *Where clause* empty. For *UPDATE* queries it means that we don't want to filter any rows. We want to update all records.
+
+When done click *Save*. Your properties should look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_11.png! 
+
+Add dynamic input we used inside *Set clause*, we need to name it *scoreIncrement*. Set its default value to *1* and connect newly added node to execution flow. Your flow should look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_12.png! 
+
+One last touch. Lets rename our *dataManipulation* nodes to something more descriptive. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_13.png! 
