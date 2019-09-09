@@ -25,7 +25,7 @@ Clik *Add new*.
 For name, enter *demo* and press *Save*.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_3.png!
 
-Each table consist of *Data table structure* and *Data*. Structure defines what field each data record contains. These are your table's columns.
+Each table consist of *Data table structure* and *Table data*. Structure defines what field each data record contains. These are your table's columns.
 Data are actual records of your data set. In other words, these are your table rows.
 
 Check your *Data table structure* by default you should have two columns defined:
@@ -46,3 +46,5 @@ Enter *type* for it name and set its type to *smallint*. Click *Save* when done.
 
 This is how your structure should look like by now.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_8.png!
+
+Below *Data table structure*, you'll find *Table data* section. You can come back here later to see the effect of our queries on our data.
