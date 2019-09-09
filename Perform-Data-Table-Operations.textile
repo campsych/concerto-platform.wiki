@@ -84,3 +84,18 @@ One last touch. Lets rename our *dataManipulation* nodes to something more descr
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_13.png! 
 
 Run your test couple of times. You'll see that new rows, as expected, are inserted and older rows score values are getting incremented.
+
+h3. Deleting data
+
+Add new *dataManipulation* node. Set *Query type* to *DELETE*, table to *demo* and *Where clause* to:
+@score > {{maxScore}}@
+which means, that we want to delete all rows where score value are higher than value provided in *maxScore* dynamic input.
+
+This is how your node properties should look like now.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_14.png!
+
+Add *maxScore* dynamic input port to newly added node and set its default value to 10. Rename node to *DELETE too high scores* and connect your execution flow. Your flow should be like this now.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_15.png!
+
+Run your test multiple times and check your data to see our queries in effect.
+
