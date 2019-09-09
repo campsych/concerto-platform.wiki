@@ -116,6 +116,7 @@ Lets add one final node to log selected record. Add *log* node. Add dynamic inpu
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_18.png!
 
 Run your test in *Debug* mode this time. You should see in your browser console, newly inserted score everytime your run the test. *SELECT* query type returns in *result* return port data frame object representing rows selected.
+
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_19.png!
 
 h3. Code
