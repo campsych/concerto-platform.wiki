@@ -1,6 +1,6 @@
 The Users tab in the Concerto administration panel is used to determine who has access to that Concerto instance, in other words who can create or edit test content. Users is used in this sense in these guides, and is unrelated to any participants that may have completed a test.
 
-h2. Creating/Editing/Deleting a user
+h2. Creating a user
 
 Go to the Users tab in the Concerto administration panel. Here you can see a list of all the user accounts with some level of access to this Concerto instance. 
 
