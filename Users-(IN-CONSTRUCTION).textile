@@ -11,6 +11,7 @@ Go to the Users tab in the Concerto administration panel. Here you can see a lis
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user2.png!
 
 3. The newly created user will appear in the list. You can now log out by clicking the button in the top-right corner and log back in using the new user credentials (user1, password1) to check that it has worked. If you need to edit the properties of any user, just click the Edit button highlighted.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user3.png!
 
 h2. Accessibility settings
 
@@ -40,15 +41,30 @@ Imagine we have 3 Concerto developers - Users A, B and C - who are developing 3 
 * One image can be accessed by both User A and C but no one else
 * Other than that, users cannot access any test content that is not their own
 
-# Create 3 users
+1. Create the objects we'll be working with (don't worry about adding any content to them):
+* Upload 1 image to the Files tab - call it 'cat.png'
+* Create 1 data table - call it normtable 
+* Create 3 tests - call them testA, testB, testC 
+* Create 2 templates - call them templateA and templateB 
 
-# Create 3 test objects - call them testA, testB, testC 
+2. Apply 'group' attributes to your objects. We are going to accomplish what we want by assigning objects to one of three different groups - red, blue, green - and then having different users able to access one or more of these groups.
 
-# Create 2 templates - call them templateA and templateB 
+Go to the Files tab and find your file cat.png. Right-click on it to bring on the context menu and click on Permissions
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group2.png!
 
-# Create 1 data table - call it normtable. 
+This dialogue lets you control who can do what with this image. In this case we want to be strict with permissions, such that only User A and C can do anything with this file. So uncheck all the boxes except the three in-line for 'Group'. It should look like below. Then click Change to save.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group3.png!
 
 
+
+
+
+# Create 3 users - call them userA, userB, userC and set the password for all of them as 'password'
+
+
+# Set permissions for tests
+Go to the Tests tab and click Edit on testA.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group1.png!
 
 h3. Super admins
 
