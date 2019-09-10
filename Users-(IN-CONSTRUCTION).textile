@@ -4,10 +4,13 @@ h2. Creating/Editing/Deleting a user
 
 Go to the Users tab in the Concerto administration panel. Here you can see a list of all the user accounts with some level of access to this Concerto instance. 
 
-# Click on 'Add new' to create a new user.
+1. Click on 'Add new' to create a new user.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user1.png!
 
-# There are four required fields - login, password, password confirmation and email. Input user1 as the login and password1 as the password for this example.
+2. There are four required fields - login, password, password confirmation and email. Input user1 as the login and password1 as the password for this example. Click Save.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user2.png!
+
+3. The newly created user will appear in the list. You can now log out by clicking the button in the top-right corner and log back in using the new user credentials (user1, password1) to check that it has worked. If you need to edit the properties of any user, just click the Edit button highlighted.
 
 h2. Accessibility settings
 
