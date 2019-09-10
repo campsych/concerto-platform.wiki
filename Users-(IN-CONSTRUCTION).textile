@@ -15,12 +15,12 @@ Go to the Users tab in the Concerto administration panel. Here you can see a lis
 
 h2. Accessibility settings
 
-All tests, templates, data tables, files, users, etc. in Concerto are objects that can have accessibility properties. When object accessibility is used in conjunction with user accessibility, you can make it so that certain users can only work on certain objects. 
+All tests, templates, data tables, users, etc. in Concerto are objects that can have accessibility properties. When object accessibility is used in conjunction with user accessibility, you can make it so that certain users can only work on certain objects. 
 
 Objects have three levels of accessibility:
-** *private* - Can only be accessed by owner of the object, or super admins.
-** *group* - Can be accessed by owner, users belonging to the same group as the object, or super admins.
-** *public* - Can be accessed by anyone logged in to the administration panel.
+** *private* - Object can only be accessed by owner of the object, or super admins.
+** *group* - Object can be accessed by owner, users belonging to the same group as the object, or super admins.
+** *public* - Object can be accessed by anyone logged in to the administration panel.
 
 Similarly, Users can have three levels of accessibility:
 
@@ -28,45 +28,74 @@ Similarly, Users can have three levels of accessibility:
 ** *group* – User can access all objects that belong to a defined set of groups
 ** *public* – User can access all objects whose accessibility setting is set to public
 
+h3. Super admins
+
+When you start a new Concerto instance there will, by default, be an admin user created with the property of 'super admin'. Super admin users can perform operations on all objects and all users without limitation. This property should be reserved or avoided altogether in line with your organisation's information security policy and the principle of least privilege. In other words, it is good practice to limit the access rights of users to the bare minimum permissions they need to perform their work. This means that if one of your user accounts is breached, it will not necessarily compromise the entire application.
+
 h2. Using groups
 
 Assigning objects and users to groups is an effective way to manage permissions when you have clearly defined scopes of permissions. They allow a lot of flexibility in who can access what, so the example below will help to illustrate how this might be used in a hypothetical scenario where several test developers are working on independent projects on the same instance which share some but not all resources.
 
-
 h3. Walkthrough 
 
-Imagine we have 3 Concerto developers - Users A, B and C - who are developing 3 different tests. User A and B's tests have different logic but the same front-end design. User B's test and User C's test share a data table, but this contains norms for scoring that are not relevant for User A's test. Users A's test and User C's test both show the same image at the end of the test, but this image is not needed by User B's test. In this scenario, we want to achieve the following:
-* All users can access all templates
-* One data table can be accessed by both User B and C but no one else
-* One image can be accessed by both User A and C but no one else
-* Other than that, users cannot access any test content that is not their own
+Imagine we have 3 Concerto developers - Users A, B and C - who are developing 3 different tests. All users' new tests have different logic but the same front-end design for the test page. User A's test and User B's test share a data table (normTable), but this contains data that is not relevant for User C. User B's test and User C's test both show the same thank you page at the end of the test, but this is not shown or needed by User A's test. In this scenario, we want to achieve the following:
+* All users can access the testPage template
+* Only Users A and B can access the normTable data table
+* Only Users B and C can access the thankYou template
+* Other than that, users cannot access any other test content that is not their own
 
 1. Create the objects we'll be working with (don't worry about adding any content to them):
-* Upload 1 image to the Files tab - call it 'cat.png'
-* Create 1 data table - call it normtable 
-* Create 3 tests - call them testA, testB, testC 
-* Create 2 templates - call them templateA and templateB 
+* Create 1 data table - call it normTable 
+* Create 2 templates - call one of them testPage and the other one thankYou
+* Create 3 tests - call them testA, testB, testC
 
-2. Apply 'group' attributes to your objects. We are going to accomplish what we want by assigning objects to one of three different groups - red, blue, green - and then having different users able to access one or more of these groups.
+2. Apply 'group' attributes to your objects. We are going to accomplish what we want by assigning objects to one of two groups - red or green - and then having different users able to access one or more of these groups. 
 
-Go to the Files tab and find your file cat.png. Right-click on it to bring on the context menu and click on Permissions
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group2.png!
-
-This dialogue lets you control who can do what with this image. In this case we want to be strict with permissions, such that only User A and C can do anything with this file. So uncheck all the boxes except the three in-line for 'Group'. It should look like below. Then click Change to save.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group3.png!
-
-
-
-
-
-# Create 3 users - call them userA, userB, userC and set the password for all of them as 'password'
-
-
-# Set permissions for tests
-Go to the Tests tab and click Edit on testA.
+Go to the Data Tables tab and click edit on the normTable you created.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group1.png!
 
-h3. Super admins
+Change the Accessibility of this data table to *group* by selecting it from the dropdown. In the Groups field, write *red*. This means that this object will only be visible to users assigned to the red group. Click Save.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group1a.png!
 
-When you start a new Concerto instance there will, by default, be an admin user created with the property of 'super admin'. Super admin users can perform operations on all objects and all users without limitation. This property should be reserved or avoided altogether in line with your organisation's information security policy and the principle of least privilege. In other words, it is good practice to limit the access rights of users to the bare minimum permissions they need to perform their work. This means that if one of your user accounts is breached, it will not necessarily compromise the entire application.
+Go to the Templates tab and click edit on the testPage template you created. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group2.png!
+
+Change the Accessibility of this template to *public* by selecting it from the dropdown. This will mean that it is accessible by anyone logged into the admin panel. Click Save.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group3.png!
+
+Now edit the thankYou template. This time set the accessibility to *group* and in the Groups field, write *green*. Click Save. This means that this object will only be visible to users assigned to the green group.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group4.png!
+
+3. Create users
+
+Go to the Users tab and click Add new. Create a user called userA, with password 'password' and email userA@email.com. We want user A to be able to access the normTable, which is in the red group. So write *red* in the Groups field. You also need to tick all of the checkboxes except Super admin and Archived to enable this user to be able to see all tabs in Concerto. Make sure it looks as below and then click Save.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group5.png!
+
+Create another user. Call them userB, with password 'password' and email userB@email.com. We want user B to be able to access the normTable, which is in the red group, and also the thankYou template, which is in the green group. So this time write *red,green* in the Groups field. This field looks for a comma-separated list of groups to which this user should belong. Tick all the checkboxes except Super admin and Archived, make sure it looks as below and then click Save.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group6.png!
+
+Create another user. Call them userC, with password 'password' and email userC@email.com. We want user C to be able to access the thankYou template, which is in the green group. So write *green* in the Groups field. You get the idea...make sure it looks as below and then click Save.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group7.png!
+
+4. Set owners of test objects
+We want tests to only be accessible by their owners, so we need to set the Owner property for each one because in this case the test objects have been created by the admin user. Objects will be owned by the user who created them by default.
+
+Go to the Tests tab and click Edit on the testA row.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group8.png!
+
+Click on the dropdown for the Owner field and select userA to make them the owner of testA. Click Save.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group8.png!
+
+Repeat this process to make userB the owner of testB and userC the owner of testC. Save your changes and we're done. You could also have accomplished the same thing using groups, by creating new groups to which only one user belongs and assigning tests to these as relevant.
+
+
+h3. Testing
+
+1. Log out of Concerto and log in again with login *userA* and password *password*. On the Tests tab, you should see testA but not testB or test C. On the Templates tab you should see the testPage template but not the thankYou template. On the Data Tables tab you should see normTable.
+
+2. Log out and log in again with login *userB* and password *password*. On the Tests tab, you should see testB but not testA or testC. On the Templates tab you should see both testPage and thankYou. On the Data Tables tab you should see normTable.
+
+3. Log out and log in again with login *userC* and password *password*. On the Tests tab, you should see testC but not testA or testB. On the Templates tab you should see both testPage and thankYou. On the Data Tables tab you should NOT be able to see normTable.
+
+
 
