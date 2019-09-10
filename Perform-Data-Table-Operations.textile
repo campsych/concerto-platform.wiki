@@ -113,7 +113,7 @@ When the *whereClause* port is set to a numeric value, it will treat it as an *i
 Lets add one final node to log the selected record. Add a *log* node. Add a dynamic input to it called *selectedScore*, connect the execution flow and connect the data flow. Remember to save your work.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_18.png!
 
-Run your test in *Debug* mode this time. Open your browser console and you should see the newly inserted score every time you run the test. The *SELECT* query type returns in *result* return port data frame object representing rows selected.
+Run your test in *Debug* mode this time. Open your browser console and you should see the newly inserted score every time you run the test. When using the *SELECT* query type, the native *result* return port of the node will be set to the value of the *data frame* consisting of the rows that have been selected. 
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_19.png!
 
