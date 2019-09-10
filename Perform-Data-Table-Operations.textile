@@ -1,22 +1,22 @@
-Data tables are used to store information. It can be anything from test item bank, test participants demographic info, or responses. Each data table is represented by database server table, which lets you perform all kinds of queries on your data.
+Data tables are used to store information; anything from test items to demographic info or feedback text. Each data table has its corresponding table in the database server, which means you can perform all kinds of queries on your data from within Concverto.
 
-Every Concerto data table is required to have a column named *id* of any integer type which values should be unique for all records. It's created automatically for all Concerto data tables. You are free to design rest of your table structure as you wish.
+Every Concerto data table must have a column named *id* with the type 'integer' and the values of each row in this column need to be unique for all records. This column is created automatically for all Concerto data tables. You are free to design the rest of your table structure as you wish.
 
 Common data queries:
 * SELECT - reading data from table
 * INSERT - adding new data records to table
-* UPDATE - changing fields of present data records
+* UPDATE - changing fields of existing data records
 * DELETE - removing data records
 
 h2. Aim
 
-We're going to create a new table in Concerto and use it in our test logic. We're going to perform all four queries above for our table by using both *dataManipulation* node and writing queries directly in code.
+We're going to create a new table in Concerto and use it in our test logic. We're going to perform all four queries above for our table by using both the *dataManipulation* node and by writing queries directly in code.
 
 h2. Walkthrough
 
 h3. Create table
 
-Lets start with creating data table. Switch to *Data Tables* tab.
+Lets start with creating a data table. Switch to *Data Tables* tab.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_1.png!
 
 Clik *Add new*.
@@ -25,14 +25,13 @@ Clik *Add new*.
 For name, enter *demo* and press *Save*.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_3.png!
 
-Each table consist of *Data table structure* and *Table data*. Structure defines what field each data record contains. These are your table's columns.
-Data are actual records of your data set. In other words, these are your table rows.
+Each table consists of *Data table structure* and *Table data*. Structure defines what field each data record contains. These are your table's columns. Table data are the actual records of your dataset. In other words, these are the rows in your table rows.
 
-Check your *Data table structure* by default you should have two columns defined:
-* *id* - Can't be edited or removed. Each Concerto table requires numeric *id* column with unique values.
-* *temp* - Temporary text column. You most probably want to replace it right after creating your table.
+Check your *Data table structure*. By default you should have two columns defined:
+* *id* - Cannot be edited or removed. Each Concerto table requires numeric *id* column with unique values.
+* *temp* - Temporary text column. You probably want to replace this with something else once your table is created.
 
-Let's change *temp* column name to something more fitting. Click *Edit* next to *temp* column on the list.
+Let's change *temp* column name to something more relevant. Click *Edit* next to the *temp* column in the list.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_4.png!
 
 Set its name to *name* and click *Save*.
@@ -41,81 +40,80 @@ Set its name to *name* and click *Save*.
 Lets add one more column. Click *Add new*.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_6.png!
 
-Enter *score* for it name and set its type to *smallint*. Click *Save* when done.
+Enter *score* as its name and set its type to *smallint*. Click *Save* when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_7.png!
 
-This is how your structure should look like by now.
+This is how your structure should look now:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_8.png!
 
-Below *Data table structure*, you'll find *Table data* section. You can come back here later to see the effect of our queries on our data.
+Below *Data table structure*, you'll find the *Table data* section. You can come back here later to see the effect of our queries on our data.
 
 h3. Inserting data
 
-Lets create a test and add *dataManipulation* node, by right-clicking flow and selecting *dataManipulation*.
+Lets create a test and add a *dataManipulation* node, by right-clicking flow and selecting *dataManipulation*.
 
-Node wizard should pop up. Select *INSERT* query type and select our recently added table *demo* as a table.
-Leave *SET clause* empty (unchanged). We're going to use dynamic inputs only, to set values of our record.
+Node wizard should pop up. Select *INSERT* as the query type and select our recently added table *demo* as a table.
+Leave *SET clause* empty (unchanged). We're going to use dynamic inputs alone to set the values of our record.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_9.png! 
 
-Add two dynamic input ports for our *dataManipulation* node. Name them the same as columns of the table:
+Add two dynamic input ports to our *dataManipulation* node. Name them the same as the columns of the table:
 * name
 * score
 
-Set newly added port default values to: *Mark* and *1* respectively, by clicking on each dynamic input port name, and connect your execution flow.
+Set newly added port default values to: *Mark* and *1* respectively, by clicking on each dynamic input port name. Then connect your execution flow.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_10.png! 
 
-Now run the test. Each time you run it a new record will be inserted with values specified. You can check your data in *Table data* section of your data table.
+Now run the test. Each time you run it a new record will be inserted with the values specified. You can check your data in *Table data* section of your data table.
 
 h3. Updating data
 
-Lets add new *dataManipulation* node. This time we want it to update our existing data. Set its *Query type* to *UPDATE* this time. Select *demo* table and change *Set clause* to:
+Lets add a new *dataManipulation* node. This time we want it to update our existing data. Set its *Query type* to *UPDATE*. Select *demo* table and change *Set clause* to:
 @score = score + {{scoreIncrement}}@
 
-Above means that for each record we want to take it's score value and add to it value of dynamic input *scoreIncrement*.
-Leave *Where clause* empty. For *UPDATE* queries it means that we don't want to filter any rows. We want to update all records.
+The above query means that for each record, we want to take its score value and add to it the value of the dynamic input *scoreIncrement*.
+Leave the *Where clause* empty. For *UPDATE* queries, leaving the Where clause empty means that we don't want to filter out any rows and that we want to update all records.
 
-When done click *Save*. Your properties should look like this.
+When done click *Save*. Your properties should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_11.png! 
 
-Add dynamic input we used inside *Set clause*, we need to name it *scoreIncrement*. Set its default value to *1* and connect newly added node to execution flow. Your flow should look like this.
+Add the dynamic input we used inside the *Set clause* to your dataManipulation node. It needs to be named *scoreIncrement*. Set its default value to *1* and connect the newly added node to your execution flow. Your flow should look like this now:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_12.png! 
 
-One last touch. Lets rename our *dataManipulation* nodes to something more descriptive. 
+One last touch. Lets rename our *dataManipulation* nodes to something more descriptive (see below). 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_13.png! 
 
-Run your test couple of times. You'll see that new rows, as expected, are inserted and older rows score values are getting incremented.
+Run your test a couple of times. If you have followed the guide successfully then you should see that new rows are inserted and the score values of the older rows are incremented each time you run the test.
 
 h3. Deleting data
 
-Add new *dataManipulation* node. Set *Query type* to *DELETE*, table to *demo* and *Where clause* to:
+Add a new *dataManipulation* node. Set the *Query type* to *DELETE*, the table to *demo* and the *Where clause* to:
 @score > {{maxScore}}@
-which means, that we want to delete all rows where score value are higher than value provided in *maxScore* dynamic input.
+This query means that we want to delete all rows where the score value is higher than the value provided in the *maxScore* dynamic input.
 
-This is how your node properties should look like now.
+This is how your node properties should look now:.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_14.png!
 
-Add *maxScore* dynamic input port to newly added node and set its default value to 10. Rename node to *DELETE too high scores* and connect your execution flow. Your flow should be like this now.
+Add a dynamic input port called *maxScore* to your newly added dataManipulation node and set its default value to 10. Rename the node to *DELETE too high scores* and connect your execution flow. Your flow should now look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_15.png!
 
-Run your test multiple times and check your data to see our queries in effect.
+Run your test multiple times and check that the queries are operating on your data as expected. 
 
 h3. Selecting data
 
-Add new *dataManipulation* node. Set *Query type* to *SELECT*, table to *demo*. Leave *Where clause* as it is. We're going to override this value through data connection on flow.
+Add a new *dataManipulation* node. Set *Query type* to *SELECT*, table to *demo*, and leave the *Where clause* as it is. We're going to override this value by using a data connection in our flow.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_16.png!
 
-Rename newly added node to *SELECT inserted score*, expose *whereClause* native input port, expose *result* native return port. Expose also native return port named *insertId* on our *INSERT score* node.
+Rename the newly added node to *SELECT inserted score*, expose the native *whereClause* input port, and expose the native *result* return port. Finally, expose the native *insertId* return port on our *INSERT score* node.
 
-Make execution connections and connect data from *insertId* return port to *whereClause* input port. Your flow should look like this.
+Make execution connections and connect data from *insertId* return port to *whereClause* input port. Your flow should look like this now:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_17.png!
 
-Port *whereClause* when set to numeric value, will treat it as *id* and will construct proper where clause for it.
-Return port *insertId* is only set *INSERT* queries and will always be numeric value of recently inserted record *id* value.
+When the *whereClause* port is set to a numeric value, it will treat it as an *id* and construct a proper where clause for it. The *insertId* return port is only set to *INSERT* queries and will always have the numeric value of the recently inserted record *id* value.
 
-Lets add one final node to log selected record. Add *log* node. Add dynamic input *selectedScore*, connect execution flow and connect data flow.
+Lets add one final node to log the selected record. Add a *log* node. Add a dynamic input to it called *selectedScore*, connect the execution flow and connect the data flow. Remember to save your work.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_18.png!
 
-Run your test in *Debug* mode this time. You should see in your browser console, newly inserted score everytime your run the test. *SELECT* query type returns in *result* return port data frame object representing rows selected.
+Run your test in *Debug* mode this time. Open your browser console and you should see the newly inserted score every time you run the test. The *SELECT* query type returns in *result* return port data frame object representing rows selected.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dataManipulation_19.png!
 
