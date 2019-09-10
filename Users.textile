@@ -5,13 +5,13 @@ h2. Creating a user
 Go to the Users tab in the Concerto administration panel. Here you can see a list of all the user accounts with some level of access to this Concerto instance. 
 
 1. Click on 'Add new' to create a new user.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user1.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user1.PNG!
 
 2. There are four required fields - login, password, password confirmation and email. Input user1 as the login and password1 as the password for this example. Click Save.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user2.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user2.PNG!
 
 3. The newly created user will appear in the list. You can now log out by clicking the button in the top-right corner and log back in using the new user credentials (user1, password1) to check that it has worked. If you need to edit the properties of any user, just click the Edit button highlighted.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user3.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/user3.PNG!
 
 h2. Accessibility settings
 
@@ -52,36 +52,36 @@ Imagine we have 3 Concerto developers - Users A, B and C - who are developing 3 
 2. Apply 'group' attributes to your objects. We are going to accomplish what we want by assigning objects to one of two groups - red or green - and then having different users able to access one or more of these groups. 
 
 Go to the Data Tables tab and click edit on the normTable you created.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group1.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group1.PNG!
 
 Change the Accessibility of this data table to *group* by selecting it from the dropdown. In the Groups field, write *red*. This means that this object will only be visible to users assigned to the red group. Click Save.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group1a.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group1a.PNG!
 
 Go to the Templates tab and click edit on the testPage template you created. 
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group2.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group2.PNG!
 
 Change the Accessibility of this template to *public* by selecting it from the dropdown. This will mean that it is accessible by anyone logged into the admin panel. Click Save.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group3.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group3.PNG!
 
 Now edit the thankYou template. This time set the accessibility to *group* and in the Groups field, write *green*. Click Save. This means that this object will only be visible to users assigned to the green group.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group4.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group4.PNG!
 
 3. Create users
 
 Go to the Users tab and click Add new. Create a user called userA, with password 'password' and email userA@email.com. We want user A to be able to access the normTable, which is in the red group. So write *red* in the Groups field. You also need to tick all of the checkboxes except Super admin and Archived to enable this user to be able to see all tabs in Concerto. Make sure it looks as below and then click Save.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group5.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group5.PNG!
 
 Create another user. Call them userB, with password 'password' and email userB@email.com. We want user B to be able to access the normTable, which is in the red group, and also the thankYou template, which is in the green group. So this time write *red,green* in the Groups field. This field looks for a comma-separated list of groups to which this user should belong. Tick all the checkboxes except Super admin and Archived, make sure it looks as below and then click Save.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group6.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group6.PNG!
 
 Create another user. Call them userC, with password 'password' and email userC@email.com. We want user C to be able to access the thankYou template, which is in the green group. So write *green* in the Groups field. You get the idea...make sure it looks as below and then click Save.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group7.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group7.PNG!
 
 4. Set owners of test objects
 We want tests to only be accessible by their owners, so we need to set the Owner property for each one because in this case the test objects have been created by the admin user. Objects will be owned by the user who created them by default.
 
 Go to the Tests tab and click Edit on the testA row.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group8.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group8.PNG!
 
 Click on the dropdown for the Owner field and select userA to make them the owner of testA. Click Save.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/group8.png!
