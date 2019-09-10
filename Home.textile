@@ -21,7 +21,7 @@ This is a good place to start to understand the main building blocks of Concerto
 * "Data Tables":https://github.com/campsych/concerto-platform/wiki/Data-Tables
 * "Templates":https://github.com/campsych/concerto-platform/wiki/Templates
 * "Files":https://github.com/campsych/concerto-platform/wiki/Files
-* Users
+* "Users":https://github.com/campsych/concerto-platform/wiki/Users
 * Administration
 
 h2. Basic How-To's
