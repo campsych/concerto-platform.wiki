@@ -173,8 +173,10 @@ We'll add two more nodes. One will be *eval* node that will get the scores from 
 Let's start with scores interpretation node. Right click on flowchart and select *eval* to add it.
 Set below as its code:
 
-bc.. mathScore = scores$math
-biologyScore = scores$biology
+bc.. mathScore = 0
+if(!is.null(scores$math)) mathScores = scores$math
+biologyScore = 0
+if(!is.null(scores$biology)) biologyScore = scores$biology
 
 mathFeedback = if(mathScore == 2) "very good" else if(mathScore == 1) "acceptable" else "not good enough"
 biologyFeedback = if(biologyScore == 2) "very good" else if(biologyScore == 1) "acceptable" else "not good enough"
