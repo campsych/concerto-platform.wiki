@@ -1,48 +1,48 @@
-Currently there are two kinds of starter content test nodes in Concerto: *linearTest* and *CAT*.
+Currently, there are two kinds of starter content nodes that can be used to make tests in Concerto: *linearTest* and *CAT*.
 
-The difference between them is that *linearTest* doesn't use any adaptivity algorithms, which among others, means that order of test items will be predefined at node start.
+The difference between them is that *linearTest* does not use any computer-adaptive algorithms, which among other things means that the order of test items will be predefined at node start rather than selected on-the-fly by CAT algorithms.
 
 h2. Aim
 
 In this guide we're going to: 
-* create our own item bank split into different categories (traits) and using different item response types
+* create an item bank that is split into different categories (traits) and that uses different item response types
 * set scoring rules
-* set time limit for test execution
-* create response bank as data table and use it to store our responses
-* present score sum and feedback for each traits to test participant at the end of the test
+* set a time limit for test execution
+* create a data table in which to store responses to our items
+* present a feedback page showing a score sum and feedback for each trait at the end of the test
 
 h2. Walkthrough
 
-Start with creating a flowchart based test. Right click on your flowchart section and select *linearTest* node to add it.
+Start by creating a flowchart-based test. Right click anywhere in the flowchart area and select *linearTest* node to add it.
 
 h3. Item bank and Scoring
 
-When *linearTest* node is added, a new window with node wizard should pop-up. First step of *linearTest* wizard is to set test items properties. 
+When a *linearTest* node is added, a new window with node wizard should pop-up. The first step of the *linearTest* wizard is to set the properties of test items.
 
-We want to use *Direct* item bank type. This means that we will define our items directly in this node instance as opposed to having them declared in separate data table. This will also let us use wizard to set individual items properties. Make sure that *Type* parameter value is set to *Direct*.
+We want to use *Direct* item bank type. This means that we will define our items directly in this node instance as opposed to having them declared in a separate data table. This will also let us use the wizard to set the properties of individual items. Make sure that *Type* parameter value is set to *Direct*.
 
-Now click *Items* edit icon below to create your item bank.
+Now click the *Items* edit icon below to create your item bank.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_1.png!
 
 Newly added *linearTest* nodes already contain three example items to make the node runnable out of the box. 
 
-Each linear test item is described by following properties:
+Each linear test item is described by the following properties:
 * *Id* - Numeric identifier for your item. Needs to be unique.
 * *Question* - Question presented to test taker.
 * *Response Options* - Response properties. Defines response type and scoring.
 * *Order Index* - Numerical value used for item's order when your linear test's *Order* property is set to *Manual*.
 * *Trait* - Category this item belongs to. At the end of the test we'll get separate score sums for each trait.
 
-We want to set our own items, so lets start with deleting default items first. To do that click "Remove all elements". 
+We want to set our own items, so let's start by deleting the pre-loaded default items. To do that click "Remove all elements". 
 
-Our plan will be to add four items. Two of them will belong to *math* and two of them to *biology* category (trait). Thanks to traits we'll be able to get sum of scores for each category separately when the test is finished.
+Our plan will be to add four items. Two of them will belong to a trait called *math* and two of them to a trait called *biology*. Thanks to the trait category we'll be able to get a sum of scores for each category separately when the test is finished.
 
-To add new item click "Add new element".
+To add a new item click "Add new element".
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_2.png!
 
 h3. Item #1
 
-In newly added row, set following values:
+In the newly added row, set the following values:
 * Id: *1*
 * Question: *2+2*
 * Trait: *math*
