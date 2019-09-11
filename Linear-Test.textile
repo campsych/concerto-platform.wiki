@@ -15,7 +15,7 @@ h2. Walkthrough
 
 Start with creating a flowchart based test. Right click on your flowchart section and select *linearTest* node to add it.
 
-h3. Item bank 
+h3. Item bank and Scoring
 
 When *linearTest* node is added, a new window with node wizard should pop-up. First step of *linearTest* wizard is to set test items properties. 
 
@@ -109,3 +109,30 @@ In *Score Map* set *centipede* as correct value.
 
 Your *Respone Options* should look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_15.png!
+
+h3. Item #4
+
+Add another item. Set its value to:
+* Id: *4*
+* Question: *What has more eyes?*
+* Trait: *biology*
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_16.png!
+
+Now go to its *Response Options*. Set *Type* to *Options* and add following response options.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_17.png!
+
+In *Score Map* set *spider* as correct value.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_18.png!
+
+Your *Respone Options* should look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_19.png!
+
+We've now finished creating our item bank and scoring.
+
+h2. Time Limit
+
+Go to *Stopping Rules* step of *Linear Test* wizard.
+
+To set test time limit. Change value of *Limit Total Test Time* property from *0* (unlimited) to *60*. This will set time limit to 60 seconds.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_20.png!
