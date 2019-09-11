@@ -9,7 +9,7 @@ In this guide we're going to:
 * set scoring rules
 * set time limit for test execution
 * create response bank as data table and use it to store our responses
-* present score sum for each traits to test participant at the end of the test
+* present score sum and feedback for each traits to test participant at the end of the test
 
 h2. Walkthrough
 
