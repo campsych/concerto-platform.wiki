@@ -51,3 +51,16 @@ You can leave *Order Index* empty. We won't be using it, since we'll use default
 
 When set click item's *Response Options* edit icon.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_3.png!
+
+For item #1 we want to have *Open* response type. This means that test participant will be able to type his answer into text input field. Select *Open* as response's *Type* and click *Score Map* to set scoring rules.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_4.png!
+
+Each response type will return a value that we can map specific score value to. In case of *Open* response's type, value will be exact text entered by test participant. Let's add new entry in our score map. We want to map *Score* 1, to *Value* 4. Which means that whenever user will enter *4* as a response, he'll get *1* score.
+
+Our *Score Map* should look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_5.png!
+
+Our complete *Response Options* should look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_6.png!
+
+Notice *Default Score* parameter. It should be set to *0*. This means that whenever we don't have a value given by user mapped to score in our *Score Map*, then we should use value set in *Default Score* as score.
