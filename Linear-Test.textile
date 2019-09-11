@@ -163,3 +163,46 @@ Change our response table from default one to our newly created *demoResponses* 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_27.png!
 
 It's also totally fine to set response table to none for use cases when we don't need to store individual responses and are only interested in total scores.
+
+h2. Feedback
+
+We now have all settings of our test in place. Now what we want to do is to get the score when *linearTest* is finished, interpret them and show our interpretation for user. We'll interpret each trait (*math*, *biology*) separately.
+
+We'll add two more nodes. One will be *eval* node that will get the scores from *linearTest* and interpret them and the last node will be *showPage* node, that will show our interpretation to test participant.
+
+Let's start with scores interpretation node. Right click on flowchart and select *eval* to add it.
+Set below as its code:
+
+bc.. mathScore = scores$math
+biologyScore = scores$biology
+
+mathFeedback = if(mathScore == 2) "very good" else if(mathScore == 1) "acceptable" else "not good enough"
+biologyFeedback = if(biologyScore == 2) "very good" else if(biologyScore == 1) "acceptable" else "not good enough"
+
+p. We need to pass scores argument to our *eval* node for it to be usable. Expose native return port named *scores* on our *linearTest* node. It will contain a list type object with key value pairs elements. Each key in it will be named after our item's traits and values assigned will be equal to total score for each trait.
+
+Create *scores* dynamic input parameter on our *eval* node, and connect both ports. Lets also expose following variables through *eval's* node dynamic return ports:
+* mathScore
+* biologyScore
+* mathFeedback
+* biologyFeedback
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_28.png!
+
+Now, lets add *showPage* node that will show scores and feedback to user. Right click on flowchart and select *showPage* to add it.
+
+We're going to enter *HTML* we want to show directly on *showPage* instance. Paste this for HTML (in source mode):
+
+bc. <p>Your <strong>math</strong> score is: <strong>{{mathScore}}</strong>, which is {{mathFeedback}}.</p>
+<p>Your <strong>biology</strong> score is: <strong>{{biologyScore}}</strong>, which is {{biologyFeedback}}.</p>
+
+Now lets expose same dynamic input ports on *showPage* node as their dynamic return ports counterparts from *eval* node:
+* mathScore
+* biologyScore
+* mathFeedback
+* biologyFeedback
+
+Connect them when done. This is how your flow should look now.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_28.png!
+
+Last thing we need to do is connect execution.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_29.png!
