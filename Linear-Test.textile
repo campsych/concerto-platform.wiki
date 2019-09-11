@@ -52,41 +52,41 @@ You can leave *Order Index* empty. We won't be using it, since we'll use the def
 When set, click the first item's *Response Options* edit icon.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_3.png!
 
-For item #1 we want to have *Open* response type. This means that test participant will be able to type his answer into text input field. Select *Open* as response's *Type* and click *Score Map* to set scoring rules.
+For item #1 we want to have *Open* response type. This means that the test participant will be able to type his answer into an open text input field. Select *Open* as response *Type* and click *Score Map* to set scoring rules.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_4.png!
 
-Each response type will return a value that we can map specific score value to. In case of *Open* response's type, value will be exact text entered by test participant. Let's add new entry in our score map. We want to map *Score* 1, to *Value* 4. Which means that whenever user will enter *4* as a response, he'll get *1* score.
+Each response type will return a value to which we can map a specific score value. In the case of *Open* response's type, the value will be the exact text as entered by the participant. Let's add a new entry in our score map. We want to map *Score* 1 to *Value* 4, which means that whenever the user enters the value of *4* as a response, he'll get a score of *1*.
 
-Our *Score Map* should look like this.
+Our *Score Map* should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_5.png!
 
-Our complete *Response Options* should look like this.
+Our complete *Response Options* should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_6.png!
 
-Notice *Default Score* parameter. It should be set to *0*. This means that whenever we don't have a value given by user mapped to score in our *Score Map*, then we should use value set in *Default Score* as score.
+Notice the *Default Score* parameter. This means that whenever a participant enters a value that has not been specifically mapped to a score in our *Score Map*, then we should use the value set in *Default Score* as the score for that value. This parameter should be set to *0*.
 
 h3. Item #2
 
-Lets add new item. Set its values to:
+Lets add another item. Set its values to:
 * Id: *2*
 * Question: *8-5*
 * Trait: *math*
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_11.png!
 
-Now lets set its *Response Options*. This time lets set its *Type* to *Options*. This will present user with predefined by us response options from which he can choose one. When set, click on *Options* edit icon to set our options.
+Now lets set its *Response Options*. This time set its *Type* to *Options*. This will present the user with a predefined set of response options from which he can choose one option. When set, click on the *Options* edit icon to set our options.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_7.png!
 
-Lets set three possible options: 3, 13, 24. Each option consist of *Value* and *Label* field. 
+Lets set three possible options: 3, 13, 24. Each option consists of a *Value* and a *Label*. 
 
-*Value* is going to be used to reference option in our test logic and should be something simple (e.g. numeric value). It needs to be unique for this specific options list. 
+*Value* is going to be used to refer to this option in our test logic and should be something simple (e.g. a numeric value). It needs to be unique for this specific list of options.
 
-*Label* is what user will see. It can be any HTML.
+*Label* is what the user will see on screen. It can be any HTML.
 
 In our case we can use save values for both. Our options list should look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_8.png!
 
-Now lets set our *Score Map*. Correct response is *3*, so lets map it to score *1*. *0* will be used as score for all other options as this is the value of *Default Score* parameter.
+Now lets set our *Score Map*. The correct response to this item is *3*, so lets map it to score *1*. *0* will be used as the score for all other options as this is the value of the *Default Score* parameter.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_9.png!
 
 Response options for our second item should now look like this.
@@ -101,13 +101,13 @@ Add another item. Set its value to:
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_12.png!
 
-Now go to its *Response Options*. Set *Type* to *Options* and add following response options.
+Now go to its *Response Options*. Set *Type* to *Options* and add the following response options.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_13.png!
 
-In *Score Map* set *centipede* as correct value.
+In *Score Map* set *centipede* as the correct value.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_14.png!
 
-Your *Respone Options* should look like this.
+Your *Respone Options* should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_15.png!
 
 h3. Item #4
@@ -119,59 +119,59 @@ Add another item. Set its value to:
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_16.png!
 
-Now go to its *Response Options*. Set *Type* to *Options* and add following response options.
+Now go to its *Response Options*. Set *Type* to *Options* and add the following response options.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_17.png!
 
-In *Score Map* set *spider* as correct value.
+In *Score Map* set *spider* as the correct value.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_18.png!
 
-Your *Respone Options* should look like this.
+Your *Respone Options* should look like this:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_19.png!
 
-We've now finished creating our item bank and scoring.
+We've now finished creating and scoring our item bank.
 
 h2. Time Limit
 
-Go to *Stopping Rules* step of *linearTest* wizard.
+Go to the *Stopping Rules* step of the *linearTest* wizard.
 
-To set test time limit. Change value of *Limit Total Test Time* property from *0* (unlimited) to *60*. This will set time limit to 60 seconds.
+To set a time limit for the test, change the value of the *Limit Total Test Time* property from *0* (unlimited) to *60*. This will set the total time limit to 60 seconds.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_20.png!
 
 h2. Response Bank
 
-Although we could use default response table for *linearTest*, which is *linearTestResponses*, as an exercise, we'll create a new table which will be a copy of default table.
+Although we could use the default response table to store the data from our *linearTest*, which is the data table called *linearTestResponses*, as an exercise, we'll create a new table which will be a copy of the default table.
 
-Go to *Data Tables* tab in Concerto administration panel and select *Starter content* tables.
+Go to the *Data Tables* tab in Concerto administration panel and select *Starter content* tables.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_21.png!
 
-Now click *Edit* button next to *linearTestResponses* table.
+Now click the *Edit* button next to the *linearTestResponses* table.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_22.png!
 
-When in table detailed view, you should now be able to copy the table, by clicking *Copy* in bottom right corner.
+When in table detailed view, you should now be able to copy the table, by clicking *Copy* in the bottom right corner.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_23.png!
 
-You'll be prompted to enter name for your new table. Enter: *demoResponses* and click *Save*.
+You'll be prompted to enter a name for your new table. Enter: *demoResponses* as the name and click *Save*. Note that all new objects need to have a unique name.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_24.png!
 
-By copying the table, you created a new table that will have the same structure as source table. This will save us time on creating the structure from scratch. Now that we have it ready, lets go back to our flowchart. Go back to properties of our *linearTest* node by clicking node's name.
+By copying the table, you created a new table that will have the same structure as the source table. This will save us time in creating the structure from scratch. Now that we have it ready, let's go back to our flowchart. Go back to the properties of our *linearTest* node by clicking the node's name.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_25.png!
 
-Go to *Responses* step and click *Response bank* edit icon.
+Go to the *Responses* step and click *Response bank* edit icon.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_26.png!
 
-Change our response table from default one to our newly created *demoResponses* table. When changed, all mappings should be set automatically, as long as the same column names are present in table.
+Change our response table from the default one to our newly created *demoResponses* table. When changed, all mappings should be set automatically, as long as the same column names are present in table.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_27.png!
 
-It's also totally fine to set response table to none for use cases when we don't need to store individual responses and are only interested in total scores.
+It's also totally fine to set the response table to *Not Selected* for use cases where we don't need to store individual responses and we are only interested in total scores, or where your test doesn't need to collect any data at all.
 
 h2. Feedback
 
-We now have all settings of our test in place. Now what we want to do is to get the score when *linearTest* is finished, interpret them and show our interpretation for user. We'll interpret each trait (*math*, *biology*) separately.
+We now have all the main settings for our test in place. Now what we want to do is to get each participant's score when the *linearTest* is finished, interpret this score and show our interpretation for user. We'll interpret each trait (*math*, *biology*) separately.
 
-We'll add two more nodes. One will be *eval* node that will get the scores from *linearTest* and interpret them and the last node will be *showPage* node, that will show our interpretation to test participant.
+We can accomplish this using two nodes. One will be an *eval* node that will get the scores from the *linearTest* and interpret them, and the other will be a *showPage* node, which will show our interpretation to the test participant.
 
-Let's start with scores interpretation node. Right click on flowchart and select *eval* to add it.
-Set below as its code:
+Let's start with the scores interpretation node. Right click on the flowchart and select *eval* to add it.
+Set the below snippet as its code:
 
 bc.. mathScore = 0
 if(!is.null(scores$math)) mathScores = scores$math
@@ -181,32 +181,32 @@ if(!is.null(scores$biology)) biologyScore = scores$biology
 mathFeedback = if(mathScore == 2) "very good" else if(mathScore == 1) "acceptable" else "not good enough"
 biologyFeedback = if(biologyScore == 2) "very good" else if(biologyScore == 1) "acceptable" else "not good enough"
 
-p. We need to pass scores argument to our *eval* node for it to be usable. Expose native return port named *scores* on our *linearTest* node. It will contain a list type object with key value pairs elements. Each key in it will be named after our item's traits and values assigned will be equal to total score for each trait.
+p. We need to pass scores argument to our *eval* node for it to be usable. Expose the native return port named *scores* on our *linearTest* node. It will contain a list type object with key value pairs elements. Each key in it will be named after our item's traits and the values assigned will be equal to the total score for each trait.
 
-Create *scores* dynamic input parameter on our *eval* node, and connect both ports. Lets also expose following variables through *eval's* node dynamic return ports:
+Create a *scores* dynamic input parameter on our *eval* node, and connect both ports. Lets also expose the following variables through *eval's* node dynamic return ports:
 * mathScore
 * biologyScore
 * mathFeedback
 * biologyFeedback
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_28.png!
 
-Now, lets add *showPage* node that will show scores and feedback to user. Right click on flowchart and select *showPage* to add it.
+Now, lets add a *showPage* node that will show scores and feedback to user. Right click on the flowchart and select *showPage* to add it.
 
-We're going to enter *HTML* we want to show directly on *showPage* instance. Paste this for HTML (in source mode):
+We're going to enter the *HTML* we want to show directly on *showPage* instance. Paste this for HTML (in source mode):
 
 bc. <p>Your <strong>math</strong> score is: <strong>{{mathScore}}</strong>, which is {{mathFeedback}}.</p>
 <p>Your <strong>biology</strong> score is: <strong>{{biologyScore}}</strong>, which is {{biologyFeedback}}.</p>
 
-Now lets expose same dynamic input ports on *showPage* node as their dynamic return ports counterparts from *eval* node:
+Now lets expose teh same dynamic input ports on *showPage* node as their dynamic return ports counterparts from the *eval* node:
 * mathScore
 * biologyScore
 * mathFeedback
 * biologyFeedback
 
-Connect them when done. This is how your flow should look now.
+Connect them when done. This is how your flow should look now:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_29.png!
 
-Last thing we need to do is connect execution.
+The last thing we need to do is to connect the execution flow:
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_30.png!
 
-Congratulations! You just created a full Concerto test. You can run it to see how does it look like from test participant perspective. When running it, you can see how responses are getting inserted into our *demoResponses* table.
+Congratulations! You just created a full Concerto test. You can run it to see how it looks from the test participant perspective. When you run it a few times, you can also see how responses are being inserted into our *demoResponses* table.
