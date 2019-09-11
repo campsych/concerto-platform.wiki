@@ -1,0 +1,25 @@
+Currently there are two kinds of starter content test nodes in Concerto: *Linear Test* and *CAT*.
+
+The difference between them is that *Linear Test* doesn't use any adaptivity algorithms, which among others, means that order of test items will be predefined at node start.
+
+h2. Aim
+
+In this guide we're going to: 
+* create our own item bank split into different categories (traits) and using different item response types
+* set scoring rules
+* set time limit for test execution
+* create response bank as data table and use it to store our responses
+* present score sum for each traits to test participant at the end of the test
+
+h2. Walkthrough
+
+Start with creating a flowchart based test. Right click on your flowchart section and select *linearTest* node to add it.
+
+h3. Item bank 
+
+When *linearTest* node is added, a new window with node wizard should pop-up. First step of *linearTest* wizard is to set test items properties. 
+
+We want to use *Direct* item bank type. This means that we will define our items directly in this node instance as opposed to having them declared in separate data table. This will also let us use wizard to set individual items properties. Make sure that *Type* parameter value is set to *Direct*.
+
+Now click *Items* edit icon below to create your item bank.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_1.png!
