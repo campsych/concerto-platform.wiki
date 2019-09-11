@@ -1,6 +1,6 @@
-Currently there are two kinds of starter content test nodes in Concerto: *Linear Test* and *CAT*.
+Currently there are two kinds of starter content test nodes in Concerto: *linearTest* and *CAT*.
 
-The difference between them is that *Linear Test* doesn't use any adaptivity algorithms, which among others, means that order of test items will be predefined at node start.
+The difference between them is that *linearTest* doesn't use any adaptivity algorithms, which among others, means that order of test items will be predefined at node start.
 
 h2. Aim
 
@@ -26,11 +26,11 @@ Now click *Items* edit icon below to create your item bank.
 
 Newly added *linearTest* nodes already contain three example items to make the node runnable out of the box. 
 
-Each *Linear Test* item is described by following properties:
+Each linear test item is described by following properties:
 * *Id* - Numeric identifier for your item. Needs to be unique.
 * *Question* - Question presented to test taker.
 * *Response Options* - Response properties. Defines response type and scoring.
-* *Order Index* - Numerical value used for item's order when your *Linear Test's* *Order* property is set to *Manual*.
+* *Order Index* - Numerical value used for item's order when your linear test's *Order* property is set to *Manual*.
 * *Trait* - Category this item belongs to. At the end of the test we'll get separate score sums for each trait.
 
 We want to set our own items, so lets start with deleting default items first. To do that click "Remove all elements". 
@@ -47,7 +47,7 @@ In newly added row, set following values:
 * Question: *2+2*
 * Trait: *math*
 
-You can leave *Order Index* empty. We won't be using it, since we'll use default setting of *Linear Test's* *Order* property, which is random order.
+You can leave *Order Index* empty. We won't be using it, since we'll use default setting of linear test's *Order* property, which is random order.
 
 When set click item's *Response Options* edit icon.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_3.png!
@@ -132,7 +132,34 @@ We've now finished creating our item bank and scoring.
 
 h2. Time Limit
 
-Go to *Stopping Rules* step of *Linear Test* wizard.
+Go to *Stopping Rules* step of *linearTest* wizard.
 
 To set test time limit. Change value of *Limit Total Test Time* property from *0* (unlimited) to *60*. This will set time limit to 60 seconds.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_20.png!
+
+h2. Response Bank
+
+Although we could use default response table for *linearTest*, which is *linearTestResponses*, as an exercise, we'll create a new table which will be a copy of default table.
+
+Go to *Data Tables* tab in Concerto administration panel and select *Starter content* tables.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_21.png!
+
+Now click *Edit* button next to *linearTestResponses* table.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_22.png!
+
+When in table detailed view, you should now be able to copy the table, by clicking *Copy* in bottom right corner.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_23.png!
+
+You'll be prompted to enter name for your new table. Enter: *demoResponses* and click *Save*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_24.png!
+
+By copying the table, you created a new table that will have the same structure as source table. This will save us time on creating the structure from scratch. Now that we have it ready, lets go back to our flowchart. Go back to properties of our *linearTest* node by clicking node's name.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_25.png!
+
+Go to *Responses* step and click *Response bank* edit icon.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_26.png!
+
+Change our response table from default one to our newly created *demoResponses* table. When changed, all mappings should be set automatically, as long as the same column names are present in table.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_27.png!
+
+It's also totally fine to set response table to none for use cases when we don't need to store individual responses and are only interested in total scores.
