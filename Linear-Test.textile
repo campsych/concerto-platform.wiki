@@ -24,5 +24,10 @@ We want to use *Direct* item bank type. This means that we will define our items
 Now click *Items* edit icon below to create your item bank.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_1.png!
 
-Newly added *linearTest* nodes already contain three example items to make the node runnable out of the box. We want to set our own items, so lets start with deleting default items first. To do that click "Remove all elements". To add first of our own items click "Add new element".
+Newly added *linearTest* nodes already contain three example items to make the node runnable out of the box. We want to set our own items, so lets start with deleting default items first. To do that click "Remove all elements". 
+
+Our plan will be to add four items. Two of them will belong to *math* and two of them to *biology* category (trait). Thanks to traits we'll be able to get sum of scores for each category separately when the test is finished.
+
+To add first of our own items click "Add new element".
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_2.png!
+
