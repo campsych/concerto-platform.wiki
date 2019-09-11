@@ -24,10 +24,30 @@ We want to use *Direct* item bank type. This means that we will define our items
 Now click *Items* edit icon below to create your item bank.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_1.png!
 
-Newly added *linearTest* nodes already contain three example items to make the node runnable out of the box. We want to set our own items, so lets start with deleting default items first. To do that click "Remove all elements". 
+Newly added *linearTest* nodes already contain three example items to make the node runnable out of the box. 
+
+Each *Linear Test* item is described by following properties:
+* *Id* - Numeric identifier for your item. Needs to be unique.
+* *Question* - Question presented to test taker.
+* *Response Options* - Response properties. Defines response type and scoring.
+* *Order Index* - Numerical value used for item's order when your *Linear Test's* *Order* property is set to *Manual*.
+* *Trait* - Category this item belongs to. At the end of the test we'll get separate score sums for each trait.
+
+We want to set our own items, so lets start with deleting default items first. To do that click "Remove all elements". 
 
 Our plan will be to add four items. Two of them will belong to *math* and two of them to *biology* category (trait). Thanks to traits we'll be able to get sum of scores for each category separately when the test is finished.
 
-To add first of our own items click "Add new element".
+To add new item click "Add new element".
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_2.png!
 
+h3. Item #1
+
+In newly added row, set following values:
+* Id: *1*
+* Question: *2+2*
+* Trait: *math*
+
+You can leave *Order Index* empty. We won't be using it, since we'll use default setting of *Linear Test's* *Order* property, which is random order.
+
+When set click item's *Response Options* edit icon.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_3.png!
