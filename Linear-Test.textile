@@ -47,9 +47,9 @@ In the newly added row, set the following values:
 * Question: *2+2*
 * Trait: *math*
 
-You can leave *Order Index* empty. We won't be using it, since we'll use default setting of linear test's *Order* property, which is random order.
+You can leave *Order Index* empty. We won't be using it, since we'll use the default setting of the linear test's *Order* property, which is to show the items in random order.
 
-When set click item's *Response Options* edit icon.
+When set, click the first item's *Response Options* edit icon.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_3.png!
 
 For item #1 we want to have *Open* response type. This means that test participant will be able to type his answer into text input field. Select *Open* as response's *Type* and click *Score Map* to set scoring rules.
