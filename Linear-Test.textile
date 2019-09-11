@@ -64,3 +64,28 @@ Our complete *Response Options* should look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_6.png!
 
 Notice *Default Score* parameter. It should be set to *0*. This means that whenever we don't have a value given by user mapped to score in our *Score Map*, then we should use value set in *Default Score* as score.
+
+h3. Item #2
+
+Lets add new item. Set its values to:
+* Id: *2*
+* Question: *8-5*
+* Trait: *math*
+
+Now lets set its *Response Options*. This time lets set its *Type* to *Options*. This will present user with predefined by us response options from which he can choose one. When set, click on *Options* edit icon to set our options.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_7.png!
+
+Lets set three possible options: 3, 13, 24. Each option consist of *Value* and *Label* field. 
+
+*Value* is going to be used to reference option in our test logic and should be something simple (e.g. numeric value). It needs to be unique for this specific options list. 
+
+*Label* is what user will see. It can be any HTML.
+
+In our case we can use save values for both. Our options list should look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_8.png!
+
+Now lets set our *Score Map*. Correct response is *3*, so lets map it to score *1*. *0* will be used as score for all other options as this is the value of *Default Score* parameter.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_9.png!
+
+Response options for our second item should now look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_10.png!
