@@ -202,7 +202,9 @@ Now lets expose same dynamic input ports on *showPage* node as their dynamic ret
 * biologyFeedback
 
 Connect them when done. This is how your flow should look now.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_28.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_29.png!
 
 Last thing we need to do is connect execution.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_29.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_30.png!
+
+Congratulations! You just created a full Concerto test. You can run it to see how does it look like from test participant perspective. When running it, you can see how responses are getting inserted into our *demoResponses* table.
