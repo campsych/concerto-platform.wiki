@@ -72,6 +72,8 @@ Lets add new item. Set its values to:
 * Question: *8-5*
 * Trait: *math*
 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_11.png!
+
 Now lets set its *Response Options*. This time lets set its *Type* to *Options*. This will present user with predefined by us response options from which he can choose one. When set, click on *Options* edit icon to set our options.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_7.png!
 
