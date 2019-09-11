@@ -91,3 +91,21 @@ Now lets set our *Score Map*. Correct response is *3*, so lets map it to score *
 
 Response options for our second item should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_10.png!
+
+h3. Item #3
+
+Add another item. Set its value to:
+* Id: *3*
+* Question: *What has more legs?*
+* Trait: *biology*
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_12.png!
+
+Now go to its *Response Options*. Set *Type* to *Options* and add following response options.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_13.png!
+
+In *Score Map* set *centipede* as correct value.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_14.png!
+
+Your *Respone Options* should look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_15.png!
