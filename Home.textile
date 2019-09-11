@@ -41,7 +41,7 @@ h2. Basic How-To's
 
 h2. Advanced How-To's
 
-* Linear Test
+* "Linear Test":https://github.com/campsych/concerto-platform/wiki/Linear-Test
 * CAT
 * Session Resuming
 
