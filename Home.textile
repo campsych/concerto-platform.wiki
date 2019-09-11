@@ -39,6 +39,12 @@ h2. Basic How-To's
 * "Convert long Concerto data to wide data":https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide
 * "Make Your Test Available In Multiple Languages":https://github.com/campsych/concerto-platform/wiki/Translating-Tests
 
+h2. Advanced How-To's
+
+* Linear Test
+* CAT
+* Session Resuming
+
 h2. "API":Concerto-API
 * "Creating Authorized Client":https://github.com/campsych/concerto-platform/wiki/Creating-Authorized-Client
 * "Obtaining Client Access Token":https://github.com/campsych/concerto-platform/wiki/Obtaining-Client-Access-Token
