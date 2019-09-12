@@ -69,3 +69,11 @@ Now we need to add dictionary entries. Add following entries.
 
 Your data will look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_9.png!
+
+h3. Load dictionary table in test
+
+Add *translationDictionary* node right after *test start*. We're going to use default settings for node, with one exception, we want to map to different dictionary table. Click *Dictionary table* edit icon.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_10.png!
+
+Now select our newly created *demoTranslations* table.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_11.png!
