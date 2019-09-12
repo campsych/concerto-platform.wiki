@@ -77,3 +77,16 @@ Add *translationDictionary* node right after *test start*. We're going to use de
 
 Now select our newly created *demoTranslations* table.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_11.png!
+
+Connect our newly added node to our execution flow.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_12.png!
+
+h3. Set which language we want to use
+
+We're going to add input parameter to our flow test. We're going to accept values for it through URL.
+
+Go to *Test input* section and click *Add input parameter*
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_13.png!
+
+Type *lang* for name and make sure you checked *URL* option. Click *Save* when done.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_14.png!
