@@ -108,7 +108,18 @@ Replace *entryKey* above with actual entry key from your dictionary table.
 Remember text we added to questions for each of our items? Lets replace the text with directive above. We want to use *whatIs* entry for this text. Our item bank should now look like this.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_17.png!
 
-Lets go to our *showPage* node's *HTML*. Let's replace *"Your score is" text with "{{trans:yourScoreIs}}". Our whole *HTML* should now be:
+Lets go to our *showPage* node's *HTML*. Let's replace *"Your score is"* text with *"{{trans:yourScoreIs}}"*. Our whole *HTML* should now be:
 
 bc. <p>{{trans:yourScoreIs}}: {{totalScore}}</p>
 <p><strong>{{feedback}}</strong></p>
+
+h3. Translating text in our code
+
+We also might need to get our translated text directly in R code. To get it we can use following function:
+
+bc. c.trans(entryKey)
+
+Lets go to our eval node and use this function there. Replace our hardcoded strings with translated text taken from our dictionary table. Update your code to.
+
+bc. totalScore = scores$math
+feedback = if(totalScore == 3) c.trans("great") else c.trans("notGoodEnough")
