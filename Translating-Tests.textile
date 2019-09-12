@@ -1,0 +1,12 @@
+Translating a test is a process of creating a multiple variant of same test, that differs only in displayed text. Main goal when translating is to eliminate duplication and make maintaining your test much easier.
+
+Concerto starter content comes with *translationDictionary* node which does just that. It lets you define dictionaries for each language.
+
+h2. Aim
+
+We're going to create a table that will be our dictionary. The most important column in this table is *entryKey*. It's unique identifier that we will use in our test to reference dictionary entry. We're going to use dictionary where each language has its own column for translation.
+
+We will show how to use translation entries both at code level and directly in our template's source. 
+
+For demo purposes we'll define two languages for our test: English and Spanish. User will be able to select a language to use through URL parameter.
+
