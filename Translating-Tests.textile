@@ -10,3 +10,43 @@ We will show how to use translation entries both at code level and directly in o
 
 For demo purposes we'll define two languages for our test: English and Spanish. User will be able to select a language to use through URL parameter.
 
+h2. Walkthrough
+
+h3. Create a test
+
+Lets start with creating a test. Initially it won't be using translation dictionary. We'll convert it later to use when done.
+
+We want to create a linear test. We'll mostly use default settings. We'll only modify question of each item to add text to it. Then we'll add a *eval* node that will create feedback text and last node on our flowchart will be *showPage* node that will show score and feedback text to user.
+
+Start with adding *linearTest* node. Edit *Items* list.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_1.png!
+
+Prepend each item question with *What is:*
+Your item bank should look like this now.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_2.png!
+
+Now, lets add *eval* node that will create feedback text. Right click your flowchart and select *eval* to add it. Use below for *Code*:
+
+bc. totalScore = scores$math
+feedback = if(totalScore == 3) "great" else "not good enough"
+
+Expose *scores* native return port on *linearTest* node and create *scores* dynamic input port on *eval* node. Connect them when done.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_3.png!
+
+Add *showPage* node to flow. Set this for its *HTML* (in source mode):
+
+bc. <p>Your score is: {{totalScore}}</p>
+<p><strong>{{feedback}}</strong></p>
+
+Create *totalScore* and *feedback* both as dynamic return port of *eval* node and dynamic input port as *showPage* node and connect them.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_3.png!
+
+All what is left now is to connect execution flow.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_4.png!
+
+You can run your test to see if all is working fine.
+
+h3. Create dictionary table
+
+
+
