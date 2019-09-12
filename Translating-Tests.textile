@@ -39,10 +39,10 @@ bc. <p>Your score is: {{totalScore}}</p>
 <p><strong>{{feedback}}</strong></p>
 
 Create *totalScore* and *feedback* both as dynamic return port of *eval* node and dynamic input port as *showPage* node and connect them.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_3.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_4.png!
 
 All what is left now is to connect execution flow.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_4.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_5.png!
 
 You can run your test to see if all is working fine.
 
