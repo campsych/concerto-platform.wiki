@@ -98,3 +98,17 @@ Expose *language* native input port of *translationDictionary* node and connect 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_16.png!
 
 Now we are able to set the language we want to use from URL param when starting the test. We need to use language codes that will match the names of our language columns for values (*en*, *es*).
+
+h3. Inserting translations directly on templates content
+
+For all content that is going to be used on templates, we can use following directive to insert translation entry:
+*{{trans:entryKey}}*
+Replace *entryKey* above with actual entry key from your dictionary table. 
+
+Remember text we added to questions for each of our items? Lets replace the text with directive above. We want to use *whatIs* entry for this text. Our item bank should now look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_17.png!
+
+Lets go to our *showPage* node's *HTML*. Let's replace *"Your score is" text with "{{trans:yourScoreIs}}". Our whole *HTML* should now be:
+
+bc. <p>{{trans:yourScoreIs}}: {{totalScore}}</p>
+<p><strong>{{feedback}}</strong></p>
