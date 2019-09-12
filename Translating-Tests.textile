@@ -123,3 +123,10 @@ Lets go to our eval node and use this function there. Replace our hardcoded stri
 
 bc. totalScore = scores$math
 feedback = if(totalScore == 3) c.trans("great") else c.trans("notGoodEnough")
+
+h2. Testing
+
+Run your test. When no *?lang=* URL param is provided, English language will be used.
+Now add *?lang=es* to your URL. You'll see that text entries are being translated to Spanish now.
+
+You could go further from here and translate default *linearTest* template using same rules. You should be able to do it with ease now after what your just learned.
