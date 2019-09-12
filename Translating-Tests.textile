@@ -48,5 +48,24 @@ You can run your test to see if all is working fine.
 
 h3. Create dictionary table
 
+We're going to create a new table for our dictionary. We can do that by copying example *translationDictionary* table so we don't have to start from scratch.
 
+Go to *Data Tables*, select *Starter content and click *Edit* next to *translationDictionary*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_6.png!
 
+Check the table's structure. As you see it comes with *en, de, es, fr, zh* columns already. These are language codes. Let's remove *de, fr* and *zh*. For our demo, we only need *en* and *es*, which is English and Spanish.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_7.png!
+
+Click *Copy* in bottom-right corner to copy default translation table. Enter *demoTranslations* for new table name when prompted.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_8.png!
+
+Now we need to add dictionary entries. Add following entries.
+
+|_. entryKey |_. en |_. es |
+| whatIs | What is | Como es |
+| yourScoreIs | Your score is | Tu puntaje es |
+| great | great | genial |
+| notGoodEnough | not good enough | no es suficiente |
+
+Your data will look like this.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_9.png!
