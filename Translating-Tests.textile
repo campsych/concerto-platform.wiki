@@ -90,3 +90,11 @@ Go to *Test input* section and click *Add input parameter*
 
 Type *lang* for name and make sure you checked *URL* option. Click *Save* when done.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_14.png!
+
+Notice that new return port named *lang* just appeared on *test start* node. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_15.png!
+
+Expose *language* native input port of *translationDictionary* node and connect *lang* with *language*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/translation_16.png!
+
+Now we are able to set the language we want to use from URL param when starting the test. We need to use language codes that will match the names of our language columns for values (*en*, *es*).
