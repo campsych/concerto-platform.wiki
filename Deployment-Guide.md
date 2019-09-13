@@ -253,16 +253,16 @@ The app needs to be build from source files. In order to do so:
 
 1) Go to the directory where source files are downloaded and invoke Composer:
 
-    composer install --no-interaction
+        composer install --no-interaction
 
 2) With your Node Package Manager (NPM), install Bower:
 
-    npm i bower -g
+        npm i bower -g
 
 3) Then go use Bower to build front-end:
 
-    cd src/Concerto/PanelBundle/Resources/public/angularjs && bower install
-    cd src/Concerto/TestBundle/Resources/public/angularjs && bower install
+        cd src/Concerto/PanelBundle/Resources/public/angularjs && bower install
+        cd src/Concerto/TestBundle/Resources/public/angularjs && bower install
 
 At this point NodeJS, Composer and Bower are not needed in your system and your source code directory contains all the dependencies needed to run Concerto.
 
