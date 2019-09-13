@@ -218,6 +218,7 @@ Concerto requires the following things present in the system:
 -   PHP 7.x with the following extensions enabled: curl, mbstring, xml,
     zip with a PDO extenstion for a supported database of choice, i.e.
     pdo\_mysql.
+-   For building the app: [Composer](https://getcomposer.org/), [NodeJS](https://nodejs.org) - these things are not needed at runtime.
 -   R interpreter version \>= 3.5.1 with the following packages
     installed: session, jsonlite, catR, digest, rjson, httr and a DBI
     package for a supported database of choice, i.e. RMySQL
@@ -247,6 +248,23 @@ downloading the contents of a selected version tag, and freezing your
 project to this version until an update is required. Downloading --
 master branch contents is also possible but not recommended as this
 branch is always in development.
+
+The app needs to be build from source files. In order to do so:
+
+1) Go to the directory where source files are downloaded and invoke Composer:
+
+    composer install --no-interaction
+
+2) With your Node Package Manager (NPM), install Bower:
+
+    npm i bower -g
+
+3) Then go use Bower to build front-end:
+
+    cd src/Concerto/PanelBundle/Resources/public/angularjs && bower install
+    cd src/Concerto/TestBundle/Resources/public/angularjs && bower install
+
+At this point NodeJS, Composer and Bower are not needed in your system and your source code directory contains all the dependencies needed to run Concerto.
 
 To customize the configuration of Concerto itself please refer to
 section 2 of this document.
