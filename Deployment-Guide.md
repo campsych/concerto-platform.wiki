@@ -249,22 +249,22 @@ project to this version until an update is required. Downloading --
 master branch contents is also possible but not recommended as this
 branch is always in development.
 
-The app needs to be build from source files. In order to do so:
+The app needs to be build from downloaded source files. In order to do so:
 
 1) Go to the directory where source files are downloaded and invoke Composer:
 
         composer install --no-interaction
 
-2) With your Node Package Manager (NPM), install Bower:
+2) With your Node Package Manager (NPM) install Bower:
 
         npm i bower -g
 
-3) Then go use Bower to build front-end:
+3) Then use Bower to build front-end part of the application:
 
         cd src/Concerto/PanelBundle/Resources/public/angularjs && bower install
         cd src/Concerto/TestBundle/Resources/public/angularjs && bower install
 
-At this point NodeJS, Composer and Bower are not needed in your system and your source code directory contains all the dependencies needed to run Concerto.
+At this point your source code directory contains all the dependencies needed to run Concerto. NodeJS, Composer and Bower are not needed in your system but may be kept around in an event of an update.
 
 To customize the configuration of Concerto itself please refer to
 section 2 of this document.
