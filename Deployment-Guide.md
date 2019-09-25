@@ -279,7 +279,7 @@ To generate a database schema and load initial data:
 
 To import Concerto starter content:
 
-    php ./bin/console concerto:content:import --convert
+    php ./bin/console concerto:content:import --sc
 
 #### Web server configuration
 
@@ -302,11 +302,11 @@ system scheduler (e.g. cron or Windows Task Scheduler).
 To support installation of R packages through administration panel, can
 be run every minute:
 
-    php ./bin/console concerto:schedule:tick --env=dev
+    php ./bin/console concerto:schedule:tick
 
 To cleanup old sessions, can be run daily:
 
-    php ./bin/console concerto:sessions:clear --env=dev
+    php ./bin/console concerto:sessions:clear
 
 To cleanup old session logs, whenever convenient:
 
