@@ -58,15 +58,16 @@ are either self-explanatory or commented.
 The most common settings in configuration files can be overridden by
 environment variables, and these are shown below:
   
-|  Variable                             |  Default         | Description            |
-|---------------------------------------|------------------|------------------------|
-|  CONCERTO\_PASSWORD                   |  admin           | Initial admin password |
-|  DB\_HOST                             |  localhost       | Database host          |
-|  DB\_PORT                             |  3306            | Database port          |
-|  DB\_NAME                             |  concerto        | Database name          |
-|  DB\_USER                             |  concerto        | Database user          |
-|  DB\_PASSWORD                         |  changeme        | Database password      |
-|  TZ                                   |  Europe/London   | Timezone               |
+|  Variable                             |  Default         | Description                 |
+|---------------------------------------|------------------|-----------------------------|
+|  CONCERTO\_PASSWORD                   |  admin           | Initial admin password      |
+|  CONCERTO\_CONTENT\_URL               |  .               | URL to import content from  |
+|  DB\_HOST                             |  localhost       | Database host               |
+|  DB\_PORT                             |  3306            | Database port               |
+|  DB\_NAME                             |  concerto        | Database name               |
+|  DB\_USER                             |  concerto        | Database user               |
+|  DB\_PASSWORD                         |  changeme        | Database password           |
+|  TZ                                   |  Europe/London   | Timezone                    |
 
 These are only applicable when Concerto is run from within Docker container. For description of `PHP_FPM_*` ones see <https://www.php.net/manual/en/install.fpm.configuration.php>. They may be used for performance/resource usage tuning.
 
