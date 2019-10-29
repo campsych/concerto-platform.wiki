@@ -1,11 +1,12 @@
 Build process and versioning
 ============================
 
+Summary: The current stable versions belong to **5.0.x** line. For Docker this also means you can use **5.0** as a tag to always get the latest stable. If installing from source code repository just use **5.0.x** tags, whichever is the highest. Please don't confuse tags with branches (which are used for development only).
+
 Concerto is an open-source online adaptive test development platform and
 its source code repository is hosted on GitHub
 \[<https://github.com/campsych/concerto-platform>\]. The project's issue
-tracker and wiki can also be found there. The 'master' branch reflects
-the most up-to-date version of the source code.
+tracker and wiki can also be found there. 
 
 Each released version has a corresponding tag. Our versioning strategy
 is XX.YY.ZZ, where XX and YY are considered major iterations, with
@@ -19,11 +20,12 @@ where it can be tracked.
 A successful build process will result in the creation of a Docker
 container that is hosted and can be pulled from Docker Hub
 \[<https://hub.docker.com/r/campsych/concerto-platform>\]. The
-containers are tagged by version number, which corresponds to a tag in
-the source code repository.
+containers are tagged with a version number, which corresponds to a tag in
+the source code repository. That means that for any source code tag of XX.YY.ZZ 
+Docker images are created and tagged with XX, XX.YY and XX.YY.ZZ. One could 'freeze' to any of them depending on what is the desired update policy.
 
 The 'latest' tag always points to the latest build on master branch,
-which is a development branch, so we would not recommend using it in
+which is used as a development branch, so we would not recommend using it in
 production. It is best practice to freeze to a specific minor version
 tag and update it whenever needed.
 
