@@ -9,7 +9,12 @@ This could be done on your local computer or any networked machine running Linux
 1. Install **[docker](https://docs.docker.com/install/)** (v1.13 or newer). You may need to Sign Up for a DockerID.
 2. Install **[docker-compose](https://docs.docker.com/compose/install/#install-compose)** (v1.21 or newer)
 3. Download [docker-compose.yml](https://raw.githubusercontent.com/campsych/concerto-platform/master/deploy/docker-compose/docker-compose.yml) file and save to a path of your choice
-4. Start it:
+4. Edit docker-compose to use any Concerto stable release image of your choice (e.g. **5.0**). **master** or branches with ***-dev** suffix are considered unstable.
+
+       concerto:
+          image: campsych/concerto-platform:5.0
+
+5. Start it:
 
        docker-compose up -d
 
