@@ -31,3 +31,7 @@ By default dev mode can only be run from the same machine where your Concerto Pl
 </pre>
 
 **Keep in mind that making dev mode accessible to everyone is considered dangerous as it might output sensitive data!**
+
+### Checking app logs
+
+For 500 errors, you can also check application logs that are located in ./var/logs/prod.log
