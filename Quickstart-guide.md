@@ -37,7 +37,7 @@ This variant is better if you own a domain name and are familiar with how to set
 2. Once the stack is created there will be an IP address shown in the Outputs tab. Take note of it.
 3. Go to your domain registrar's panel and create or change the `A` DNS record for your domain to point to this IP address. For example, here's how to do it in [Godaddy](https://uk.godaddy.com/help/change-an-a-record-19239) or [Bluehost](https://my.bluehost.com/hosting/help/559)
 
-It can take a while until your domain resolves to Concerto with a valid certificate. Before that happens you can still access Concerto through its IP address. Note that the connection will not be encrypted until your change to DNS records has taken effect.
+It can take a while until your domain resolves to Concerto server which would allow to issue a valid certificate. Before that happens you can still access Concerto. Your web browser **will** complain though about the certificate being not issued by trusted Certificate Authority. This is normal and does not interfere with encryption of the traffic itself.
 
 Running Administration Panel
 ----------------------------
