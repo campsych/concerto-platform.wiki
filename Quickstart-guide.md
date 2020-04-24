@@ -51,6 +51,8 @@ Password: **admin**
 
 **Please ensure that you immediately change your login and password when logging in for the first time!**
 
+This does not apply if you've used CloudFormation templates on AWS. In that case the password is whatever you've set it up to be during creation of the stack.
+
 Troubleshooting
 ---------------
 
