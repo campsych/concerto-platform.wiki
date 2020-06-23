@@ -22,7 +22,7 @@ When a *linearTest* node is added, a new window with node wizard should pop-up. 
 We want to use *Direct* item bank type. This means that we will define our items directly in this node instance as opposed to having them declared in a separate data table. This will also let us use the wizard to set the properties of individual items. Make sure that *Type* parameter value is set to *Direct*.
 
 Now click the *Items* edit icon below to create your item bank.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linearTest_1.png!
+![](https://github.com/campsych/concerto-platform/blob/master/wiki/linearTest_1.png)
 
 Newly added *linearTest* nodes already contain three example items to make the node runnable out of the box. 
 
