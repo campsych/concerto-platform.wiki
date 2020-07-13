@@ -37,6 +37,7 @@ h2. Basic How-To's
 * "Authenticate Users":https://github.com/campsych/concerto-platform/wiki/Authenticate-Users
 * "Check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
 * "Convert long Concerto data to wide data":https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide
+* "Add Feedback to Tests": https://github.com/campsych/concerto-platform/wiki/Adding-feedback
 
 h2. Advanced How-To's
 
