@@ -224,7 +224,8 @@ Concerto requires the following things present in the system:
 -   For building the app: [Composer](https://getcomposer.org/), [NodeJS](https://nodejs.org) - these things are not needed at runtime.
 -   R interpreter version \>= 3.5.1 with the following packages
     installed: session, jsonlite, catR, digest, rjson, httr and a DBI
-    package for a supported database of choice, i.e. RMySQL
+    package for a supported database of choice, i.e. RMySQL. Linux version relies on `en_US.UTF8` locale to be present in the system when 
+    handling UTF-8 encoded strings.
 -   The database to be accessible over TCP/IP network.
 -   A web server with PHP support.
 
@@ -235,7 +236,7 @@ most common being:
 
 -   On Linux - Apache or Nginx as a webserver making FastCGI requests to
     PHP running through PHP-FPM, MySQL as a database.
--   On Windows -- IIS as a webservice making FastCGI requests to PHP
+-   On Windows -- IIS as a webserver making FastCGI requests to PHP
     running through PHP-FPM and Microsoft SQL as a database.
 
 These stacks are typical when hosting any PHP-based web applications, so
