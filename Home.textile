@@ -35,6 +35,7 @@ h2. Basic How-To's
 * "Handle User-Inputted Data":https://github.com/campsych/concerto-platform/wiki/Handle-User-Inputted-Data
 * "Perform Data Table Operations":https://github.com/campsych/concerto-platform/wiki/Perform-Data-Table-Operations
 * "Authenticate Users":https://github.com/campsych/concerto-platform/wiki/Authenticate-Users
+* "Session Resuming":https://github.com/campsych/concerto-platform/wiki/Session-Resuming
 * "Check for bugs":https://github.com/campsych/concerto-platform/wiki/Bug-checking
 * "Convert long Concerto data to wide data":https://github.com/campsych/concerto-platform/wiki/Convert-long-to-wide
 * "Add Feedback to Tests":https://github.com/campsych/concerto-platform/blob/master/wiki/Adding%20Feedback.pdf
