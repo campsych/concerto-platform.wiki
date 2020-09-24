@@ -24,4 +24,6 @@ Concerto nodes already use features from popular R packages. However in some cas
 
 If compilation fails for lack of resources, you may also consider temporarily scaling up your instance, compiling the package, and then downgrading it again.
 
+## API clients
+Here you can configure and manage clients that make requests to your Concerto instance via the [Concerto API](https://github.com/campsych/concerto-platform/wiki/Concerto-API). 'API Enabled' needs to be checked in Settings for this to function.
 
