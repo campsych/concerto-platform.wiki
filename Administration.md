@@ -12,3 +12,16 @@ This tab gives you access to manage how you import and export content to and fro
 
 ## Messages
 Here you can see error messages from your instance. You can also see these errors, when they occur, in your browser console while running your Concerto test in debug mode. See [here](https://github.com/campsych/concerto-platform/wiki/Bug-checking) for more info on how to check for bugs.
+
+## Usage charts
+Here you can view statistics on the number of test sessions by specific date, which can be useful for monitoring usage of your instance and informing whether you need to scale server capacity up or down or modify the session limit.
+
+## R packages
+Concerto nodes already use features from popular R packages. However in some cases you may want to install specific R packages into your instance, so that you can call them from R. You can do this here, though this feature is somewhat experimental. Note that compiling packages is a resource intensive operation and it is very inefficient to do so through R rather than through a repository with binaries. Some packages may therefore fail to compile if your server isn't powerful enough. For that reason, the recommended path to installing specific packages in your instance is instead to create a custom Docker image with these packages installed in it, and then to host this custom docker image. For example, a Dockerfile to build a custom docker image with the ggplot2 package installed would look something like this:
+
+`FROM campsych/concerto-platform:5.0`
+`RUN Rscript -e "install.packages('ggplot2')"`
+
+If compilation fails for lack of resources, you may also consider temporarily scaling up your instance, compiling the package, and then downgrading it again.
+
+
