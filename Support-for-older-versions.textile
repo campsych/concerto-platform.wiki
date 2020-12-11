@@ -26,7 +26,6 @@ h3. Starter Content Nodes
 * "Feedback node":https://github.com/campsych/concerto-platform/wiki/Feedback-node
 * "If Statement node":https://github.com/campsych/concerto-platform/wiki/If-Statement-node
 * "Save Data node":https://github.com/campsych/concerto-platform/wiki/Save-Data-node
-* "Create Graph node":https://github.com/campsych/concerto-platform/wiki/Create-Graph-node
 * "Create Template Definition node":https://github.com/campsych/concerto-platform/wiki/Create-Template-Definition-node
 * "Start Session node":https://github.com/campsych/concerto-platform/wiki/Start-Session-node
 * "Merge Lists node":https://github.com/campsych/concerto-platform/wiki/Merge-Lists-node
