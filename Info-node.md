@@ -1,3 +1,6 @@
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
+
 ### Purpose of Node
 
 Used to display a page with information on it, with a button at the bottom to continue.
