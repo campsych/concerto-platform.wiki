@@ -1,3 +1,5 @@
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
 ### Purpose of Node
 
 Variables that have been promoted by Set_Promoted_Var are available from any node in the test by using Get_Promoted_Var node.
@@ -8,4 +10,3 @@ This is useful if you set a variable at the beginning that will be used througho
 
 If you are using R code, you can also do concerto.var.get(name)
 
-### Examples
