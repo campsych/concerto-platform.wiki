@@ -6,9 +6,9 @@ You can help us in the following ways:
 
 1. You can update/improve our Wiki pages. They are editable by anyone with a (free) GitHub account, so please [contact us](https://concertoplatform.com/contact) to be added as a collaborator.
 
-2. You can create a tutorial video, like [Katelyn Johnston did](https://github.com/campsych/concerto-platform/wiki/Uploading-Items-Video-Tutorial).
+2. You can upload a tutorial video and share the link to it with the community.
 
-3. You can create your own test as node and share it with the community. It doesn't have to be a completely new node, for example you could make a functioning 100-item Big Five Questionnaire and export that as a node.
+3. You can create your own test as a node and share it with the community. It doesn't have to be a completely new node, for example you could make a functioning 100-item Big Five Questionnaire and export that.
 
 4. You can [translate the Concerto platform](https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform) to make it accessible in other languages.
 
