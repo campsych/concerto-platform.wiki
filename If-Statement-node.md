@@ -1,3 +1,5 @@
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
 ### Purpose of Node
 
 To put an if statement into the flowchart logic. The user can enter an R conditional which will be evaluated and then the relevant branch will be followed based on whether the result was TRUE or FALSE.
