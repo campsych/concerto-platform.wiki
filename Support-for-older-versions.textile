@@ -1,8 +1,8 @@
 This documentation is *OUTDATED*. It applies to Concerto releases *up to v5.0.beta.7*.
 
 h3. Video Tutorials for Simple Tests:
-* "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial
-* "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial
+* "How to create a questionnaire test":https://github.com/campsych/concerto-platform/wiki/Questionnaire-tutorial-outdated
+* "How to create a CAT test":https://github.com/campsych/concerto-platform/wiki/CAT-tutorial-outdated
 
 h3. In Depth Information and Guides on Test Creation:
 * "How to validate a field":https://github.com/campsych/concerto-platform/wiki/Field-validation
