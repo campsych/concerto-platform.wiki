@@ -1,3 +1,5 @@
+**This documentation is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
 There are two places to upload new items:
 
 1. As a data table within a specific node.
