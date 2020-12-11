@@ -1,3 +1,5 @@
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
 ### Purpose of Node
 
 To present polytomous questions (using Likert responses), one at a time, using a CAT algorithm to choose the next item and IRT to do the scoring.
