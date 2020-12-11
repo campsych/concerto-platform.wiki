@@ -1,3 +1,5 @@
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
 ### Purpose of Node
 
 To choose the template to be used in the test, and also to set its parameters. Currently the parameters are what is displayed in the header and in the footer.
