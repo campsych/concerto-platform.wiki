@@ -18,10 +18,10 @@ h3. Item bank and Scoring
 
 When an *assessment* node is added, a new window with node wizard should pop-up. The first step of the *assessment* wizard is to set the properties of test items.
 
-We want to use *Direct* item bank type. This means that we will define our items directly in this node instance as opposed to having them declared in a separate data table. This will also let us use the wizard to set the properties of individual items. Make sure that *Type* parameter value is set to *Direct*.
+We want to use *Direct* item bank type. This means that we will define our items directly in this node instance as opposed to having them declared in a separate data table. This will also let us use the wizard to set the properties of individual items. Make sure that *Type* parameter value is set to *Direct*. Set *Order* to *Random* to show items in a random order.
 
 Now click the *Items* edit icon below to create your item bank.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linear_assessment1.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linear_assessment1.1.png!
 
 Newly added *assessment* nodes already contain three example items to make the node runnable out of the box. 
 
@@ -31,6 +31,10 @@ Each linear test item is described by the following properties:
 * *Response Options* - Response properties. Defines response type and scoring.
 * *Fixed Index* - Numerical value used for item's order when your linear test's *Order* property is set to *Manual*.
 * *Trait* - Category this item belongs to. At the end of the test we'll get separate score sums for each trait.
+* *Skippable* - If selected this gives a separate option box that the participant may select if they wish to skip answering that item.
+* *Instructions* - This allows you to add optional text before the question.
+
+For this tutorial we will leave the *Skippable* and *Instructions* options blank. As the answer is not required (see *Responses* tab of the *assessment* node) a participant may skip the question anyway; the items are therefore skippable by default. 
 
 We want to set our own items, so let's start by deleting the pre-loaded default items. To do that click "Remove all elements". 
 
@@ -46,12 +50,12 @@ In the newly added row, set the following values:
 * Question: *2+2*
 * Trait: *math*
 
-You can leave *Fixed Index* empty. We won't be using it, since we'll use the default setting of the linear test's *Order* property, which is to show the items in random order.
+You can leave *Fixed Index* empty. We won't be using it, since we use *Random* of the linear test's *Order* property (selected at the beginning), which is to show the items in random order.
 
 When set, click the first item's *Response Options* edit icon.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linear_assessment3.png!
 
-For item #1 we want to have *Open* response type. This means that the test participant will be able to type his answer into an open text input field. Select *Open* as response *Type* and click *Score Map* to set scoring rules.
+For item #1 we want to have *Open* response type. This means that the test participant will be able to type their answer into an open text input field. Select *Open* as response *Type* and click *Score Map* to set scoring rules.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/linear_assessment4.png!
 
 Each response type will return a value to which we can map a specific score value. In the case of *Open* response's type, the value will be the exact text as entered by the participant. Let's add a new entry in our score map. We want to map *Score* 1 to *Value* 4, which means that whenever the user enters the value of *4* as a response, he'll get a score of *1*.
