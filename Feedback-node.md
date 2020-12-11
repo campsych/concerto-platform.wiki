@@ -1,3 +1,5 @@
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
 ### Purpose of Node
 
 Enables you to display customizable feedback for each trait depending on what score the participant obtained. The feedback node gets the traits from the questionnaire node (more specifically the 'Item Bank' part of the questionnaire node) and allows you to set several score boundaries (*'min value'* and *'max value'*) that will dictate what feedback the participant sees.
