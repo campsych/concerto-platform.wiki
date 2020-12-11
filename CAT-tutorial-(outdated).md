@@ -1,4 +1,4 @@
-**OUTDATED: only for pre-5.0.0 versions of Concerto.**
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
 
 This tutorial takes you through the process of creating a CAT test using the CAT node, along with some simple feedback.
 
