@@ -12,7 +12,7 @@ You can help us in the following ways:
 
 4. You can [translate the Concerto platform](https://github.com/campsych/concerto-platform/wiki/Translating-Concerto-Platform) to make it accessible in other languages.
 
-5. If you're a designer, you could [create a new CSS template](https://github.com/campsych/concerto-platform/wiki/Templates-introduction) to enable users to select a new look-and-feel for their test.
+5. If you're a designer, you could [create a new HTML/CSS template](https://github.com/campsych/concerto-platform/wiki/Templates) to enable users to select a new look-and-feel for their test.
 
 6. If you're a programmer and interested in creating new features for the platform then we'd love to [hear from you](https://concertoplatform.com/contact).
 
