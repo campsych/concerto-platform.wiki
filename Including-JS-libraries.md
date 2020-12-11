@@ -1,3 +1,5 @@
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
 There are plenty of external JavaScript libraries that can do neat things, like display properly formatted maths equations.
 
 ![](http://www.davidstillwell.co.uk/images/concerto/mathjax_equation.png)
