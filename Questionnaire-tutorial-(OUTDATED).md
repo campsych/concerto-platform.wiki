@@ -1,4 +1,4 @@
-This tutorial is outdated and does not apply to Concerto 5.0.x
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
 
 This tutorial takes you through the process of creating a personality questionnaire using the questionnaire node, along with some simple feedback.
 
