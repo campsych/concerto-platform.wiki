@@ -1,3 +1,5 @@
+**This tutorial is OUTDATED. It applies to Concerto releases up to v5.0.beta.7.**
+
 Concerto uses the import/export functions to allow people to share tests or templates. The hope is that people will create their own beautiful templates and share them with everyone else, or they'll create new nodes (like a node to do an Implicit Association Test, or a node to display a Big Five personality test) and that will expand the capabilities of the flow interface. It doesn't make sense if 10 Concerto users all independently create the same test, so share the wealth!
 
 ### Exporting
