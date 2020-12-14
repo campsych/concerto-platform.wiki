@@ -24,12 +24,15 @@ Under the *Data Tables* tab, click on *starter content*. By *assessment response
 Copy this data table and assign a name (e.g. CATexampleResponses) under "Name of the new object" and click "save"; this creates a new data table to store the test responses.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_2.png!
 
+Similarly, under *starter content*, find *assessmentFlatItems* and edit to open. Download this file to fill to create your own Flat Items table.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_1.1.png!
+
 Return to the *Data Tables* table, click on *User made*. Click on the green "Add new" button to create a data table that we can use for the item bank. Assign a name (e.g. CatexampleFlatItems).
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_4.png!
 
-Instead of directly inputting the items, we will be using an already created item bank using a Flat Table. "Upload CSV" allows us to upload this table into Concerto. Selecting "restructure" fits the table to the uploaded data and replaces any existing data in the table. Selecting "Header row" ensures that the column names in the table are replaced with those in the uploaded file. For our tutorial we will select both of these and "upload" our Flat items. 
+Instead of directly inputting the items, we will be using the already created item bank using a Flat Table. "Upload CSV" allows us to upload this table into Concerto; here we can upload the Flat Items document we downloaded and edited. Selecting "restructure" fits the table to the uploaded data and replaces any existing data in the table; this can be left unselected. Select the "Header row" which ensures that the column names in the table are replaced with those in the uploaded file. For our tutorial we will select only the "Header row" and "upload" our Flat items. 
 
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_5.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_5.1.png!
 
 h3. Test structure
 
