@@ -91,7 +91,7 @@ There are multiple ways to score the test. I will explain two possible ways. The
 
 h4. Theta and SEM Scoring
 
-On the *assessment* node click the red cross and under "Exposed returns" select "sem" and "theta". 
+On the *assessment* node click the red cross and under "Exposed returns" select "sem" and "theta". Note that if your CAT is measuring multiple traits, you can expose the traitTheta and traitSEM return ports to get a R list object containing key-value pairs of the theta and SEM scores for all traits. You can then filter these list objects as needed.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_27.png!
 
 On the *showPage* node click the blue cross and under "Dynamic input" add "theta" and "sem" separately.
@@ -100,18 +100,18 @@ On the *showPage* node click the blue cross and under "Dynamic input" add "theta
 Then connect the "sem" and "theta" nodes on the *assessment* node and the *showPage* nodes.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_26.png!
 
-On the *showPage* we're going to enter the *Content* we want to show on the *showPage* instance:
+On the *showPage* node we're going to enter the *Content* we want to show on the *showPage* instance:
 
 
 bc. Thank you for participating in the test. Your scores are as follows: 
 Theta: {{theta}}
 SEM: {{sem}}
 
-Note that if your test has multiple traits, you can expose the traitThetas and traitSEM returns to get a R list object containing key-value pairs of the theta and SEM scores for all traits.
+
 
 h4. Scoring using the Scoring Node
 
-Instead of using the Theta and Sem scoring described above, we can use a scoring node to transform the score into a different format. On the test flow chart page, right click and add a *Scoring* node between the *assessment* and *showPage* nodes. 
+Instead of using the Theta and Sem scoring described above, we could also use a scoring node to transform the score into a different format. On the test flow chart page, right click and add a *Scoring* node between the *assessment* and *showPage* nodes. 
 
 On the *assessment* node, click the red cross and under "Exposed returns" select "theta" as mentioned previously.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_14.png!
