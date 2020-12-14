@@ -107,6 +107,8 @@ bc. Thank you for participating in the test. Your scores are as follows:
 Theta: {{theta}}
 SEM: {{sem}}
 
+Note that if your test has multiple traits, you can expose the traitThetas and traitSEM returns to get a R list object containing key-value pairs of the theta and SEM scores for all traits.
+
 h4. Scoring using the Scoring Node
 
 Instead of using the Theta and Sem scoring described above, we can use a scoring node to transform the score into a different format. On the test flow chart page, right click and add a *Scoring* node between the *assessment* and *showPage* nodes. 
