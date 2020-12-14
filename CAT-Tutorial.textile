@@ -14,22 +14,26 @@ In this guide we're going to:
 
 h2. Walkthrough
 
-Start by creating a flowchart-based test.
+h3. Create item bank
 
-h3. Create item bank and responses table 
+Under the *Data Tables* tab, click on *starter content*. Find *assessmentFlatItems* and edit to open. Create a copy of it and give it a new name (e.g. 'CATexampleFlatItems'.
 
-Under the *Data Tables* tab, click on *starter content*. Find *assessmentFlatItems* and edit to open. Create a copy of it and give it a new name (e.g. 'CATexampleFlatItems'. Download this data table to a .csv, input your items into it, and upload it, checking 'Header row'. This will mean you have your own items in a Flat table.
+[[add a screenshot of data tables tab with the 'Edit' button of assessmentFlatItems highlighted]].
+
+
+
+Download this data table to a .csv and input your items into it. Make sure to save your item bank file with UTF-8 Encoding. [[Add a link here to the Flat Item table tutorial, when we have it]]
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_1.1.png!
 
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_4.png!
-
+Once your item bank is ready, upload it to your data table, checking 'Header row'. This will mean you have your own items in a Flat table.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_5.1.png!
 
+h3. Create responses table
 
-We also need a table to store our responses. Under the Data Tables tab, make a copy of the *assessmentResponses* table in the same way. 
+You can use the default assessmentResponses table to store responses to your CAT, if you want to. However in this case we will create a new table. Under the Data Tables tab, make a copy of the *assessmentResponses* table. 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_1.png!
 
-Give your new responses table a name (e.g. CATexampleResponses) under "Name of the new object" and click "save"; this creates a new data table to store the test responses.
+Give your new responses table a name (e.g. CATexampleResponses) under "Name of the new object" and click "save"; this creates a new data table that we can later tell our assessment node to use for storing the test responses.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_2.png!
 
 
