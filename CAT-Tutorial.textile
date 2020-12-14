@@ -77,9 +77,9 @@ Under the *Responses* tab, select the following:
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_11.png!
 
-Under the *Templates* tab, fill in the test title and instructions for the test. 
+Under the *Templates* tab, you can optionally tell the test to show a title, and other visual elements such as the instructions field (which can also be set from the 'instructions' column of your flat item table). 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_12.png!
-Also, make sure that "Show page info" is not selected. 
+Also, make sure that "Show page info" is not selected. This prevents page numbers being shown, which is normally a good idea with CAT since the exact length of the test is not known in advance.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_13.png!
 
 Save all settings to return to the flow chart test structure. 
