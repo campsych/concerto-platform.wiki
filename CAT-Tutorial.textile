@@ -1,0 +1,144 @@
+h1. **Computer Adaptive Test Tutorial**
+
+This tutorial goes through the process of creating a computer adaptive test. This tutorial assumes basic knowledge of item response theory and computer adaptive testing. 
+
+h2. Aim
+
+In this guide we're going to: 
+* upload an item bank using a Flat Table
+* create a data table in which to store responses to our items
+* create the test format for our CAT
+* set an item-limit for test execution
+* set the scoring properties of the test
+* present a feedback page showing the score and feedback
+
+h2. Walkthrough
+
+Start by creating a flowchart-based test.
+
+h3. Item bank and data table 
+
+Under the *Data Tables* tab, click on *starter content*. By *assessment responses* click edit.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_1.png!
+
+Copy this data table and assign a name (e.g. CATexampleResponses) under "Name of the new object" and click "save"; this creates a new data table to store the test responses.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_2.png!
+
+Return to the *Data Tables* table, click on *User made*. Click on the green "Add new" button to create a data table that we can use for the item bank. Assign a name (e.g. CatexampleFlatItems).
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_4.png!
+
+Instead of directly inputting the items, we will be using an already created item bank using a Flat Table. "Upload CSV" allows us to upload this table into Concerto. Selecting "restructure" fits the table to the uploaded data and replaces any existing data in the table. Selecting "Header row" ensures that the column names in the table are replaced with those in the uploaded file. For our tutorial we will select both of these and "upload" our Flat items. 
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_5.png!
+
+h3. Test structure
+
+Return to the *Test* tab and click "edit" to open the flow chart test. Between the start and end nodes, right click and select the *showPage* node.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_6.png!
+
+Click the 3 lines next to "showPage" to open the *showPage* node. Fill in the *Title* and *Content*. This may include a brief overview of the test, terms and conditions and/or instructions. Save the changes to return to the test flowchart page.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_7.png!
+
+Using right click again, select the *assessment* node and open it to edit. Set *Type* to "Flat table" which allows us to use the data table we uploaded.  Set *Order* to *CAT*. This means that the order of the items will be decided based on algorithms; after an item is answered the next item will be selected based on an individual's response and the amount of information each other item can tell us next. 
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_8.png!
+
+Under *Flat Table*, the top option (*Table*) should be changed to select the item data bank (e.g. CATexampleFlatItems). For the rest of the settings here, we will use the default settings already filled in.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_9.png!
+
+In the *assessment* node under the *Stopping Rules* tab, we can limit either the time allowed for each item or test, or restrict the test to a certain number of items, to prevent the test from taking too long. It must be noted that the shorter the test time or less items answered, then the less accurate the test is likely to be. Here, for this tutorial, we will "Limit Number of Items" to 4. This means that after answering 4 questions, the test will finish and a score will be calculated from the items answered by the participant.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_10.png!
+
+Under the *Responses* tab, select the following: 
+* "Require responses" ensures that an individual cannot skip a question. 
+* "Calculate theta": Theta is used to represent the ability of an individual.
+* "Calculate SEM": SEM is the standard error measurement.
+* Under "Response Bank" set the first option, "Table", to the data table you created for responses (e.g. CATexampleResponses).
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_11.png!
+
+Under the *Templates* tab, fill in the test title and instructions for the test. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_12.png!
+Also, make sure that "Show page info" is not selected. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_13.png!
+
+Save all settings to return to the flow chart test structure. 
+
+
+h3. Scoring
+
+There are multiple ways to score the test. I will explain two possible ways. The first involves using the raw Theta and SEM scores, whereas the second involves adding a scoring node to calculate the score. For both methods you need to create a *showPage* node by right clicking and selecting the *showPage* option. This is where feedback or scores will be relayed to the participant.
+
+h4. Theta and SEM Scoring
+
+On the *assessment* node click the red cross and under "Exposed returns" select "sem" and "theta". 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_27.png!
+
+On the *showPage* node click the blue cross and under "Dynamic input" add "theta" and "sem" separately.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_28.png!
+
+Then connect the "sem" and "theta" nodes on the *assessment* node and the *showPage* nodes.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_26.png!
+
+On the *showPage* we're going to enter the *Content* we want to show on the *showPage* instance:
+
+
+bc. Thank you for participating in the test. Your scores are as follows: 
+Theta: {{theta}}
+SEM: {{sem}}
+
+h4. Scoring using the Scoring Node
+
+Instead of using the Theta and Sem scoring described above, we can use a scoring node to transform the score into a different format. On the test flow chart page, right click and add a *Scoring* node between the *assessment* and *showPage* nodes. 
+
+On the *assessment* node, click the red cross and under "Exposed returns" select "theta" as mentioned previously.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_14.png!
+
+Open the *scoring* node. Under *Score Type* there are different ways of transforming the score. We will use the *IQ* scoring type. Set "Mean" to 0 and "Standard Deviation" to 1. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_15.png!
+The *feedback* tab of the *scoring* node allows you to specify the feedback to be given. If you choose to provide feedback, such as by using ranges of scores, then you will need to create a further output from this node for feedback. However, for this tutorial we will use the default of "No feedback". Save the settings to return to the flowchart test structure.
+
+On the *scoring* node, check the blue plus sign and under "Exposed inputs" select *rawScore*. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_16.png!
+
+Connect the *assessment* node *theta* output to the *scoring* node *rawScore* input.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_17.png!
+
+Then on the *scoring node* add an output by selecting the red plus sign and select "score" under "exposed returns". 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_18.png!
+
+Also, add an input (by clicking the blue plus sign) on the *showPage* node and under "Dynamic input" add "IQ" and save. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_22.png!
+
+Connect the *score* output of the scoring node with the *IQ* input on the *showPage*. 
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_23.png!
+
+The score on the output page will be to a high degree of accuracy (to multiple decimal places) so to round the score, click on the link between the score output and IQ input and change the code to 1 decimal place: 
+
+bc. round(score,1)
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_24.png!
+
+
+
+
+On the *showPage* node, fill in the *Title* of the test and under *Content* HTML section you can write comments and return the participants score by writing: 
+
+bc. Thank you for completing the test. 
+Your estimated score is {{IQ}}.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_19.png!
+
+Note: Depending on which scoring method you use and the name of it, you return the scores as follows: {{score}}
+
+The *Button Label* text may be deleted as this is the final page of the test. 
+
+
+Connect together the different nodes to get a complete test. The test using the IQ scoring system would look as follows: 
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_25.png!
+
