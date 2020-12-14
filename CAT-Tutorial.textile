@@ -50,11 +50,11 @@ Fill in the *Title* and *Content*. This may include a brief overview of the test
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_7.png!
 
-Using right click again, create an *assessment* node. In the items tab, set *Type* to "Flat table". This tells the node to expect items in the flat table format. Under 'Flat Table', choose the data table you created that contains your items (e.g. CATexampleFlatItems).
+Using right click again, create an *assessment* node. In the items tab, set *Type* to "Flat table". This tells the node to expect items in the flat table format. Set *Order* to *CAT*, which tells the assessment node to use the CAT algorithms. After an item is answered, the node will use the IRT parameters in your flat item table, and the CAT settings you have specified, to calculate the individual's theta score and the standard error of measurement and choose the next item accordingly.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_9.png!
 
-Set *Order* to *CAT*, which tells the assessment node to use the CAT algorithms. After an item is answered, the node will use the IRT parameters in your flat item table, and the CAT settings you have specified, to calculate the individual's theta score and the standard error of measurement and choose the next item accordingly.
+Under 'Flat Table', choose the data table you created that contains your items (e.g. CATexampleFlatItems).
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_8.png!
 
