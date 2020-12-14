@@ -42,15 +42,15 @@ Give your new responses table a name (e.g. CATexampleResponses) under "Name of t
 
 h3. Test structure
 
-Return to the *Test* tab and click "edit" to open the flow chart test. Between the start and end nodes, right click and select the *showPage* node.
+Go to the *Test* tab and create a new test. We want to add an intro page to our test, so right click to add a *showPage* node.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_6.png!
 
-Click the 3 lines next to "showPage" to open the *showPage* node. Fill in the *Title* and *Content*. This may include a brief overview of the test, terms and conditions and/or instructions. Save the changes to return to the test flowchart page.
+Fill in the *Title* and *Content*. This may include a brief overview of the test, terms and conditions and/or instructions. Save the changes to return to the test flowchart page.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_7.png!
 
-Using right click again, select the *assessment* node and open it to edit. Set *Type* to "Flat table" which allows us to use the data table we uploaded.  Set *Order* to *CAT*. This means that the order of the items will be decided based on algorithms; after an item is answered the next item will be selected based on an individual's response and the amount of information each other item can tell us next. 
+Using right click again, create an *assessment* node. In the items tab, set *Type* to "Flat table" which allows us to use the data table we uploaded.  Set *Order* to *CAT*. This means that the order of the items will be decided based on algorithms; after an item is answered the next item will be selected based on an individual's response and the amount of information each other item can tell us next. 
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_8.png!
 
