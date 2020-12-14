@@ -50,14 +50,21 @@ Fill in the *Title* and *Content*. This may include a brief overview of the test
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_7.png!
 
-Using right click again, create an *assessment* node. In the items tab, set *Type* to "Flat table" which allows us to use the data table we uploaded.  Set *Order* to *CAT*. This means that the order of the items will be decided based on algorithms; after an item is answered the next item will be selected based on an individual's response and the amount of information each other item can tell us next. 
+Using right click again, create an *assessment* node. In the items tab, set *Type* to "Flat table". This tells the node to expect items in the flat table format. Under 'Flat Table', choose the data table you created that contains your items (e.g. CATexampleFlatItems).
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_9.png!
+
+Set *Order* to *CAT*, which tells the assessment node to use the CAT algorithms. After an item is answered, the node will use the IRT parameters in your flat item table, and the CAT settings you have specified, to calculate the individual's theta score and the standard error of measurement and choose the next item accordingly.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_8.png!
 
-Under *Flat Table*, the top option (*Table*) should be changed to select the item data bank (e.g. CATexampleFlatItems). For the rest of the settings here, we will use the default settings already filled in.
-!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_9.png!
+h3. CAT Options
 
-In the *assessment* node under the *Stopping Rules* tab, we can limit either the time allowed for each item or test, or restrict the test to a certain number of items, to prevent the test from taking too long. It must be noted that the shorter the test time or less items answered, then the less accurate the test is likely to be. Here, for this tutorial, we will "Limit Number of Items" to 4. This means that after answering 4 questions, the test will finish and a score will be calculated from the items answered by the participant.
+There are many settings in the CAT Options tab which you can use to customise how your CAT works. In this case we will just leave the settings to use the default.
+
+[[add screenshot here of the CAT Options tab]]
+
+Under the *Stopping Rules* tab, we can limit either the time allowed for each item or test, or restrict the test to a certain number of items, to prevent the test from taking too long. It must be noted that the shorter the test time or less items answered, then the less accurate the test is likely to be. Here, for this tutorial, we will "Limit Number of Items" to 4. This means that after answering 4 questions, the test will finish and a score will be calculated from the items answered by the participant.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_10.png!
 
