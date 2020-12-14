@@ -70,10 +70,10 @@ Under the *Stopping Rules* tab, we can limit either the time allowed for each it
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_10.png!
 
 Under the *Responses* tab, select the following: 
-* "Require responses" ensures that an individual cannot skip a question. 
-* "Calculate theta": Theta is used to represent the ability of an individual.
+* Under "Response Bank" set the first option, "Table", to the data table you created for storing responses (e.g. CATexampleResponses).
+*"Calculate theta": Theta is used to represent the ability of an individual.
 * "Calculate SEM": SEM is the standard error measurement.
-* Under "Response Bank" set the first option, "Table", to the data table you created for responses (e.g. CATexampleResponses).
+* "Require responses" ensures that an individual cannot skip a question. This is optional.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_11.png!
 
