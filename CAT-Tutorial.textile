@@ -142,3 +142,4 @@ Connect together the different nodes to get a complete test. The test using the 
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_25.png!
 
+You have now completed a full test! You can then run your test to check it works. After running the test a few times, you can also check the data table to see how the data is saved.
