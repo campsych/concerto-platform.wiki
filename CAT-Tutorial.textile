@@ -18,7 +18,8 @@ h3. Create item bank
 
 Under the *Data Tables* tab, click on *starter content*. Find *assessmentFlatItems* and edit to open. Create a copy of it and give it a new name (e.g. 'CATexampleFlatItems'.
 
-[[add a screenshot of data tables tab with the 'Edit' button of assessmentFlatItems highlighted]].
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_29.png!
 
 
 
@@ -63,7 +64,9 @@ h3. CAT Options
 
 There are many settings in the CAT Options tab which you can use to customise how your CAT works. In this case we will just leave the settings to use the default.
 
-[[add screenshot here of the CAT Options tab]]
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_30.png!
+
 
 Under the *Stopping Rules* tab, we can limit either the time allowed for each item or test, or restrict the test to a certain number of items, to prevent the test from taking too long. It must be noted that the shorter the test time or less items answered, then the less accurate the test is likely to be. Here, for this tutorial, we will "Limit Number of Items" to 4. This means that after answering 4 questions, the test will finish and a score will be calculated from the items answered by the participant.
 
