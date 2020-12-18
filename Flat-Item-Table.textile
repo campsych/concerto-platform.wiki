@@ -1,0 +1,26 @@
+h1. **Flat Item Table Information**
+
+This page goes through different Flat Item Tables you may need to make for the different tests.
+
+h2. Aim
+
+In this guide we're going to: 
+* Learn how to create a Flat Item table for CAT
+* Understanding the different column headings
+
+h2. Dichotomous CAT Flat Item Table
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dichotomousCATFlatItemTable.png!
+
+**id** : Each item should have a unique item id.
+**fixed index** : This should be filled in with the order of the items unless you specify a random order when developing the test.
+**trait** : Specify which trait each item belongs to. This is particularly needed if you want to create whole trait scores.
+**p1** : Discrimination parameter
+**p2** : Difficulty parameter
+**p3** : Guessing parameter
+**p4** : Inattention parameter
+**response label* : If possible answers are given then this is the content visible to the participant for each answer. 
+**response value**: This is the value of the answer. In this example case, the questions require one correct response, so the response value is the correct answer. 
+**response score** : This is the score given for the response i.e. 1 if correct, 0 if incorrect for a dichotomous CAT test. 
+**type** : This specifies the type of response. Here, "open" requires the participant to type in a correct response, whereas "options" would require participants to choose from the different options given. 
+**skippable**: Allows you to specify whether each item can be skipped. If left blank the options specified in the test development process will apply to all items. 
+**instructions** : Optional text.
