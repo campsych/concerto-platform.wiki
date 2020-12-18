@@ -12,15 +12,15 @@ h2. Dichotomous CAT Flat Item Table
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dichotomousCATFlatItemTable.png!
 
 **id** : Each item should have a unique item id.
-**fixed index** : This should be filled in with the order of the items unless you specify a random order when developing the test.
+**fixedIndex** : This should be filled in with the order of the items unless you specify a random order when developing the test.
 **trait** : Specify which trait each item belongs to. This is particularly needed if you want to create whole trait scores.
 **p1** : Discrimination parameter
 **p2** : Difficulty parameter
 **p3** : Guessing parameter
 **p4** : Inattention parameter
-**response label* : If possible answers are given then this is the content visible to the participant for each answer. 
-**response value**: This is the value of the answer. In this example case, the questions require one correct response, so the response value is the correct answer. 
-**response score** : This is the score given for the response i.e. 1 if correct, 0 if incorrect for a dichotomous CAT test. 
-**type** : This specifies the type of response. Here, "open" requires the participant to type in a correct response, whereas "options" would require participants to choose from the different options given. 
-**skippable**: Allows you to specify whether each item can be skipped. If left blank the options specified in the test development process will apply to all items. 
-**instructions** : Optional text.
+**responseLabel1** : If possible answers are given then this is the content visible to the participant for each answer. 
+**responseValue1**: This is the value of the answer. In this example case, the questions require one correct response, so the response value is the correct answer. 
+**responseScore** : This is the score given for the response i.e. 1 if correct, 0 if incorrect for a dichotomous CAT test. 
+**type** : This specifies the item format. Built-in item formats are response options or open text input. Setting this value to "open" for a question means that you want the user to enter free text. Setting it to "options" means you want to show response options based on the values of your columns that define response options (e.g. responseLabel1, responseLabel2, etc) 
+**skippable**: Allows you to specify whether a given item can be skipped. If left blank, the options specified in the test development process will apply to all items. 
+**instructions** : Optional text field which can be shown in the top left of the default test page. This can be used for example to show a sentence of instructions that applies to the whole page, such as 'Please answer all of the questions below'.
