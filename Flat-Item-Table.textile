@@ -20,17 +20,20 @@ h2. Example Flat Item Table
 **id** : Each item should have a unique item id.
 **fixedIndex** : This column can be used when you want to fix the order in which items are shown. It should contain indices. In the assessment node you can specify that fixed index should be used if that's the case, or you can leave it blank when using 'manual' or 'random' question order, or CAT
 **trait** : Specify which trait each item belongs to. This is required if you want to calculate trait scores with the assessment node
-**p1** : Discrimination (a) parameter
-**p2** : Difficulty (b) parameter
-**p3** : Guessing (c) parameter
+**p1** : Discrimination parameter
+**p2** : Difficulty parameter
+**p3** : Guessing parameter
 **p4** : Inattention (d) parameter
 **responseLabelN** : HTML to show in the response option button. This can be any HTML. If you want to show an image as a response option then you need to use its full path (e.g. <img source="/bundles/concertopanel/files/images/myImage.png">
 **responseValueN**: This is the value sent to the database if the given response option is selected and submitted by the user.
-**responseScoreN** : This is the score value of a given response option. For example this score would be 0 for incorrect response options, or 1 for the correct response option. 
-**type** : This specifies the item format. Built-in item formats are response options or open text input. Setting this value to "open" for a question means that you want the user to enter free text. Setting it to "options" means you want to show response options based on the values of your columns that define response options (e.g. responseLabel1, responseLabel2, etc) 
+**responseScoreN** : This is the score value of a given response option. For example this score would be 0 for incorrect response options, or 1 for the correct response option in a dichotomous test. Or in a personality test you might score 5 likert scale options as 0-4 from 'Strongly Disagree' to 'Strongly Agree'
+**type** : This specifies the item format. The built-in item formats are response options or open text input. Setting this value to "options" means you want to show response options based on the values of your columns that define response options (e.g. responseLabel1, responseLabel2, etc). Setting this value to "open" for a question means that you want the user to enter free text. 
 **skippable**: Allows you to specify whether a given item can be skipped. If left blank, the options specified in the test development process will apply to all items. 
 **instructions** : Optional text field which can be shown in the top left of the default test page. This can be used for example to show a sentence of instructions that applies to the whole page, such as 'Please answer all of the questions below'.
 
-h2. Flat table method in assessment node
+h2. Additional flat table fields
+You can also add additional columns to your flat table and use them to perform further functions in the assessment node. The new columns can have any name, you just need to map them within the assessment node. Functions, with example column names, include:
 
-* responseLabel - 
+* randomOptions - boolean value of whether to randomise the order in which response options are shown.
+* responseIndexN - imagine you want one of your six options to always appear 'first' in order, and the remaining five options to appear in random order. You could set the value of the column responseIndex1 to '1' to achieve this. You can fix the index of any number of response options you want
+
