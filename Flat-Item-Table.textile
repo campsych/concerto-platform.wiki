@@ -14,7 +14,8 @@ The flat table is one method of passing items to an assessment node. It is usefu
 
 h2. Example Flat Item Table
 
-[download .csv here]
+[download .csv here] (https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/assessmentFlatItems2-example.csv)
+
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dichotomousCATFlatItemTable.png!
 
 * **id** : Each item should have a unique item id.
