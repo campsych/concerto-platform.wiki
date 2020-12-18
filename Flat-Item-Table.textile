@@ -1,6 +1,6 @@
 h1. **Flat Item Table Information**
 
-This page goes through different Flat Item Tables you may need to make for the different tests.
+This page explains how to create and store your item bank as a Flat Table and how this method works in the assessment node.
 
 h2. Aim
 
