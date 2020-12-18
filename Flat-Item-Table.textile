@@ -39,6 +39,6 @@ You can also add additional columns to your flat table and use them to perform f
 * optionsColumnNumber - numeric value for how many columns to show response options in. This can be useful, for example, if you have 8 response options as images and you want to show them in two rows rather than a single row, in which case you would set this value to '4'
 * responseIndexN - imagine you want one of your six options to always appear 'first' in order, and the remaining five options to appear in random order. You could set the value of the column responseIndex1 to '1' to achieve this. You can fix the index of any number of response options you want
 * gracelyScale - boolean value of whether to show a gracely scale as the item type
-* painMannequinGender - 
+* painMannequinGender - [TBC data format] gender of the pain mannequin - male, female, unisex
 * painMannequinMultiMarks - boolean value of whether to allow multiple marks to be made on the pain mannequin item type
 
