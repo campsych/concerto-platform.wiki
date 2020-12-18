@@ -6,21 +6,30 @@ h2. Aim
 
 In this guide we're going to: 
 * Learn how to create a Flat Item table for CAT
-* Understanding the different column headings
+* Understand the different variables and column names used
 
-h2. Dichotomous CAT Flat Item Table
+h2. How does it work?
+The flat table is one method of passing items to an assessment node. It is useful when you don't want to write JSON, as it splits all of the properties of a question into separate columns. The starter content table called assessmentFlatItems can be used as a starting point, but you can also delete columns from it that you don't need, and you can add extra columns which will be automatically mapped by Concerto provided you follow the naming convention. For example, the starter content table has 4 response options, but if you want to add a fifth, then you would add columns called responseLabel5,responseValue5,responseScore5 and (optionally) responseTrait5. Then, in the assessment node, you only need to map the first column containing response options (i.e. responeLabel1) and the remainder will automatically be processed. In the guide below, we refer to responseLabelN where N just means the index of that response option:
+
+h2. Example Flat Item Table
+
+[download .csv here]
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dichotomousCATFlatItemTable.png!
 
 **id** : Each item should have a unique item id.
-**fixedIndex** : This should be filled in with the order of the items unless you specify a random order when developing the test.
-**trait** : Specify which trait each item belongs to. This is particularly needed if you want to create whole trait scores.
-**p1** : Discrimination parameter
-**p2** : Difficulty parameter
-**p3** : Guessing parameter
-**p4** : Inattention parameter
-**responseLabel1** : If possible answers are given then this is the content visible to the participant for each answer. 
-**responseValue1**: This is the value of the answer. In this example case, the questions require one correct response, so the response value is the correct answer. 
-**responseScore** : This is the score given for the response i.e. 1 if correct, 0 if incorrect for a dichotomous CAT test. 
+**fixedIndex** : This column can be used when you want to fix the order in which items are shown. It should contain indices. In the assessment node you can specify that fixed index should be used if that's the case, or you can leave it blank when using 'manual' or 'random' question order, or CAT
+**trait** : Specify which trait each item belongs to. This is required if you want to calculate trait scores with the assessment node
+**p1** : Discrimination (a) parameter
+**p2** : Difficulty (b) parameter
+**p3** : Guessing (c) parameter
+**p4** : Inattention (d) parameter
+**responseLabelN** : HTML to show in the response option button. This can be any HTML. If you want to show an image as a response option then you need to use its full path (e.g. <img source="/bundles/concertopanel/files/images/myImage.png">
+**responseValueN**: This is the value sent to the database if the given response option is selected and submitted by the user.
+**responseScoreN** : This is the score value of a given response option. For example this score would be 0 for incorrect response options, or 1 for the correct response option. 
 **type** : This specifies the item format. Built-in item formats are response options or open text input. Setting this value to "open" for a question means that you want the user to enter free text. Setting it to "options" means you want to show response options based on the values of your columns that define response options (e.g. responseLabel1, responseLabel2, etc) 
 **skippable**: Allows you to specify whether a given item can be skipped. If left blank, the options specified in the test development process will apply to all items. 
 **instructions** : Optional text field which can be shown in the top left of the default test page. This can be used for example to show a sentence of instructions that applies to the whole page, such as 'Please answer all of the questions below'.
+
+h2. Flat table method in assessment node
+
+* responseLabel - 
