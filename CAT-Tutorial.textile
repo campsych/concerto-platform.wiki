@@ -16,14 +16,14 @@ h2. Walkthrough
 
 h3. Create item bank
 
-Under the *Data Tables* tab, click on *starter content*. Find *assessmentFlatItems* and edit to open. Create a copy of it and give it a new name (e.g. 'CATexampleFlatItems'.
+Under the *Data Tables* tab, click on *starter content*. Find *assessmentFlatItems* and edit to open. Create a copy of it and give it a new name (e.g. 'CATexampleFlatItems').
 
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_29.png!
 
 
 
-Download this data table to a .csv and input your items into it. Make sure to save your item bank file with UTF-8 Encoding. [[Add a link here to the Flat Item table tutorial, when we have it]]
+Download this data table to a .csv and input your items into it. Make sure to save your item bank file with UTF-8 Encoding. "Flat Item table tutorial.":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_1.1.png!
 
 Once your item bank is ready, upload it to your data table, checking 'Header row'. This will mean you have your own items in a Flat table.
