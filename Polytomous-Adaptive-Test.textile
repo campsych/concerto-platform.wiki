@@ -1,0 +1,122 @@
+h1. **Computer Adaptive Test Tutorial: Polytomous adaptive test**
+
+This tutorial goes through the process of creating a polytomous adaptive test. This tutorial assumes basic knowledge of item response theory and computer adaptive testing. 
+
+h2. Aim
+
+In this guide we're going to: 
+* upload an item bank using a Flat Table
+* create a data table in which to store responses to our items
+* create the test format for our polytomous CAT
+* set an minimum accuracy for test execution
+* set the scoring properties of the test
+* present a feedback page showing the score and feedback
+
+h2. Walkthrough
+
+h3. Create item bank
+
+Under the *Data Tables* tab, click on *starter content*. Find *assessmentFlatItems* and edit to open. Create a copy of it and give it a new name (e.g. 'ExamplepolytomousCATFlatItems').
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_29.png!
+
+
+
+Download this data table to a .csv and input your items into it. Make sure to save your item bank file with UTF-8 Encoding. "Flat Item table tutorial.":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_1.1.png!
+
+Once your item bank is ready, upload it to your data table, checking 'Header row'. This will mean you have your own items in a Flat table.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_5.1.png!
+
+h3. Create responses table
+
+You can use the default assessmentResponses table to store responses to your CAT, if you want to. However in this case we will create a new table. Under the Data Tables tab, make a copy of the *assessmentResponses* table. 
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_1.png!
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_2.png!
+
+Give your new responses table a name (e.g. ExamplepolytomousCATResponses) under "Name of the new object" and click "save"; this creates a new data table that we can later tell our assessment node to use for storing the test responses.
+
+h3. Test structure
+
+Go to the *Test* tab and create a new test. 
+
+Using right click again, create an *assessment* node. In the items tab, set *Type* to *Flat table*. This tells the node to expect items in the flat table format. Set *Order* to *CAT*, which tells the assessment node to use the CAT algorithms. After an item is answered, the node will use the IRT parameters in your flat item table, and the CAT settings you have specified, to calculate the individual's theta score and the standard error of measurement and choose the next item accordingly.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_1.png!
+
+Click the Edit icon under *Flat Table* and choose the data table you created that contains your items (e.g. ExamplepolytomousCATFlatItems).
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_2.png!
+
+h3. CAT Settings and Options
+
+Under the *Stopping Rules* tab, we can limit either the time allowed for each item or test, restrict the test to a certain number of items to prevent the test from taking too long, or specify a minimum level of accuracy to be achieved before the test stops. It must be noted that the shorter the test time or less items answered, then the less accurate the test is likely to be. Here, for this tutorial, we will set "Minimum Accuracy" to 0.5 and "Minimum Accuracy-Minimum Items" to 3. This means that after 3 items the test will stop once our minimum level of accuracy has been achieved.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_3.png!
+
+There are many settings in the CAT Options tab which you can use to customise how your CAT works. In this case we will use the Graded Response Model (i.e. set "Model" to GRM) which is appropriate for a polytomous test. Set the "Next item criterion" to MFI, the "Next item randomesque" to 1 and the "Scoring method" to BM.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_4.png!
+
+Under the *Responses* tab, select the following: 
+* "Require responses" ensures that an individual cannot skip a question. This is optional.
+* Under "Response Bank" set the first option, "Table", to the data table you created for storing responses (e.g. ExamplepolytomousCATResponses).
+* "Calculate theta": Theta is used to represent the ability of an individual.
+* "Calculate SEM": SEM is the standard error measurement.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_5.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_6.png!
+
+Under the *Templates* tab, you can optionally tell the test to show a title, and other visual elements such as the instructions field (which can also be set from the 'instructions' column of your flat item table). 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_7.png!
+Also, make sure that "Show page info" is not selected. This prevents page numbers being shown, which is normally a good idea with CAT since the exact length of the test is not known in advance.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_13.png!
+
+Save all settings to return to the flow chart test structure. 
+
+
+h3. Scoring
+
+On the *assessment* node click the red cross and under "Exposed returns" select "sem" and "theta". Note that if your CAT is measuring multiple traits, you can expose the traitTheta and traitSEM return ports to get a R list object containing key-value pairs of the theta and SEM scores for all traits. You can then filter these list objects as needed.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_8.png!
+
+Then, on the test flow chart page, right click and add a *Scoring* node between the *assessment* and *showPage* nodes. By opening the scoring node, you can choose the type of score that will be calculated. For this test, we will set "Scoring Type" to percentile and set the mean as 0 and the standard deviation as 1.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_9.png!
+
+Back on the flow chart test structure page, on the scoring node you can set an input (by clicking the left blue cross) and an output (by clicking the right red cross). When adding the input, select "rawScore" from the "Exposed inputs section" and save.  
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_10.png!
+
+Create an output on the scoring node called "score" and save to return to the test format. 
+
+Connect the "theta" from the assessment node to the "rawScore" on the scoring node.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_11.png!
+
+On the *showPage* node click the blue cross and under "Dynamic input" add "theta", "sem" and "percent" separately.
+
+Then connect the "sem" and "theta" nodes on the *assessment* node and the *showPage* nodes. Also, connect the "score" from the *scoring* node to the "percent" on the *showPage* node.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_13.png!
+
+The score on the output page will be to a high degree of accuracy (to multiple decimal places) so to round the score, click on the link between the score output and IQ input and change the code to 1 decimal place: 
+
+bc. round(score,1)
+
+
+
+On the *showPage* node we're going to enter the *Content* we want to show on the *showPage* instance:
+
+
+bc. Thank you for participating in the test. Your scores are as follows: 
+Theta: {{theta}}
+SEM: {{sem}}
+Your score is higher than {{percent}}% of the general population.
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_12.png!
+The *Button Label* text may be deleted as this is the final page of the test. Save and return to the test flowchart screen.
+
+Finally, connect the test up using the *in* and *out* ports as shown. 
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_14.png!
+
+You have now completed a full polytomous adaptive test! You can then run your test to check it works. After running the test a few times, you can also check the data table to see how the data is saved.
+
