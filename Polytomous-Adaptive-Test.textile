@@ -97,7 +97,7 @@ On the *showPage* node click the blue cross and under "Dynamic input" add "theta
 Then connect the "sem" and "theta" nodes on the *assessment* node and the *showPage* nodes. Also, connect the "score" from the *scoring* node to the "percent" on the *showPage* node.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_13.png!
 
-The score on the output page will be to a high degree of accuracy (to multiple decimal places) so to round the score, click on the link between the score output and IQ input and change the code to 1 decimal place: 
+The score on the output page will be to a high degree of accuracy (to multiple decimal places) so to round the score, click on the link between the score output and show page input and change the code to 1 decimal place: 
 
 bc. round(score,1)
 
