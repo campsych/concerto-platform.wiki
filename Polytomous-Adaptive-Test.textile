@@ -92,7 +92,7 @@ Create an output on the scoring node called "score" and save to return to the te
 Connect the "theta" from the assessment node to the "rawScore" on the scoring node.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_11.png!
 
-On the *showPage* node click the blue cross and under "Dynamic input" add "theta", "sem" and "percent" separately.
+On the *showPage* node click the blue cross and under "Dynamic input" add "Theta", "SEM" and "Percent" separately.
 
 Then connect the "sem" and "theta" nodes on the *assessment* node and the *showPage* nodes. Also, connect the "score" from the *scoring* node to the "percent" on the *showPage* node.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_13.png!
