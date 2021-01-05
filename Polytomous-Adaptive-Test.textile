@@ -107,9 +107,9 @@ On the *showPage* node we're going to enter the *Content* we want to show on the
 
 
 bc. Thank you for participating in the test. Your scores are as follows: 
-Theta: {{theta}}
-SEM: {{sem}}
-Your score is higher than {{percent}}% of the general population.
+Theta: {{Theta}}
+SEM: {{SEM}}
+Your score is higher than {{Percent}}% of the general population.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_12.png!
 The *Button Label* text may be deleted as this is the final page of the test. Save and return to the test flowchart screen.
