@@ -29,6 +29,7 @@ h2. Basic How-To's
 * "Show Page":https://github.com/campsych/concerto-platform/wiki/Show-Page
 * "Execute Custom R Code":https://github.com/campsych/concerto-platform/wiki/Execute-Custom-R-Code
 * "Pass Test Variables Between Nodes":https://github.com/campsych/concerto-platform/wiki/Pass-Test-Variables-Between-Nodes
+* "Using Flat Item Table Method":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table
 * "Run a Sub-Test":https://github.com/campsych/concerto-platform/wiki/Run-a-Sub-Test
 * "Branch Your Test Logic":https://github.com/campsych/concerto-platform/wiki/Branch-Your-Test-Logic
 * "Pass URL Parameter As a Test Variable":https://github.com/campsych/concerto-platform/wiki/Pass-URL-Parameter-As-Test-Variable
@@ -43,6 +44,8 @@ h2. Basic How-To's
 h2. Advanced How-To's
 
 * "Linear Test":https://github.com/campsych/concerto-platform/wiki/Linear-Test
+* "Computer Adaptive Test":https://github.com/campsych/concerto-platform/wiki/CAT-Tutorial
+* "Polytomous CAT":https://github.com/campsych/concerto-platform/wiki/Polytomous-Adaptive-Test
 * "Make Your Test Available In Multiple Languages":https://github.com/campsych/concerto-platform/wiki/Translating-Tests
 
 h2. "API":Concerto-API
