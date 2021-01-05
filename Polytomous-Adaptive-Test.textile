@@ -1,6 +1,6 @@
 h1. **Computer Adaptive Test Tutorial: Polytomous adaptive test**
 
-This tutorial goes through the process of creating a polytomous adaptive test. This tutorial assumes basic knowledge of item response theory and computer adaptive testing. 
+This tutorial goes through the process of creating a polytomous adaptive test. This tutorial assumes basic knowledge of item response theory and computer adaptive testing and familiarity with the "Flat Item Table method":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table for more info.
 
 h2. Aim
 
@@ -8,9 +8,9 @@ In this guide we're going to:
 * upload an item bank using a Flat Table
 * create a data table in which to store responses to our items
 * create the test format for our polytomous CAT
-* set an minimum accuracy for test execution
+* set a minimum accuracy level that the CAT must reach before stopping
 * set the scoring properties of the test
-* present a feedback page showing the score and feedback
+* present a feedback page showing the results of the CAT
 
 h2. Walkthrough
 
@@ -51,18 +51,18 @@ Click the Edit icon under *Flat Table* and choose the data table you created tha
 
 h3. CAT Settings and Options
 
-Under the *Stopping Rules* tab, we can limit either the time allowed for each item or test, restrict the test to a certain number of items to prevent the test from taking too long, or specify a minimum level of accuracy to be achieved before the test stops. It must be noted that the shorter the test time or less items answered, then the less accurate the test is likely to be. Here, for this tutorial, we will set "Minimum Accuracy" to 0.5 and "Minimum Accuracy-Minimum Items" to 3. This means that after 3 items the test will stop once our minimum level of accuracy has been achieved.
+Under the *Stopping Rules* tab, we can set criteria that must be satisfied before the CAT stops asking questions. The relationship between the different stopping rules is OR, meaning that the test will stop when any one of the specified rules has been met. Note that the shorter the test time and the fewer items that have been answered, the less accurate the final measurement of ability is likely to be. For this tutorial, we will set "Minimum Accuracy" (represented by standard error of measurement) to 0.5 and "Limit Number of Items" to 3. This means that the test will stop EITHER when the standard error of measurement has reached 0.5 OR when 3 items have been administered.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_3.png!
 
-There are many settings in the CAT Options tab which you can use to customise how your CAT works. In this case we will use the Graded Response Model (i.e. set "Model" to GRM) which is appropriate for a polytomous test. Set the "Next item criterion" to MFI, the "Next item randomesque" to 1 and the "Scoring method" to BM.
+There are many settings in the CAT Options tab which you can use to customise how your CAT works. In this case we will use the Graded Response Model (i.e. set "Model" to GRM) which is appropriate for a polytomous test. Set the "Next item criterion" to MFI (Maximum Fisher Information), the "Next item randomesque" to 1 and the "Scoring method" to BM (Bayes-Modal Estimator).
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_4.png!
 
 Under the *Responses* tab, select the following: 
 * "Require responses" ensures that an individual cannot skip a question. This is optional.
 * Under "Response Bank" set the first option, "Table", to the data table you created for storing responses (e.g. ExamplepolytomousCATResponses).
-* "Calculate theta": Theta is used to represent the ability of an individual.
-* "Calculate SEM": SEM is the standard error measurement.
+* "Calculate theta": Theta is used to represent the ability of an individual. This tells the node to output theta value.
+* "Calculate SEM": SEM is the standard error measurement. This tells the node to output sem value.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_5.png!
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_6.png!
@@ -80,7 +80,7 @@ h3. Scoring
 On the *assessment* node click the red cross and under "Exposed returns" select "sem" and "theta". Note that if your CAT is measuring multiple traits, you can expose the traitTheta and traitSEM return ports to get a R list object containing key-value pairs of the theta and SEM scores for all traits. You can then filter these list objects as needed.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_8.png!
 
-Then, on the test flow chart page, right click and add a *Scoring* node between the *assessment* and *showPage* nodes. By opening the scoring node, you can choose the type of score that will be calculated. For this test, we will set "Scoring Type" to percentile and set the mean as 0 and the standard deviation as 1.
+In this tutorial we'd like to convert our theta score to a percentile. We could do this using the pnorm() function in R, or we can use the scoring node. On the test flow chart page, right click and add a *Scoring* node between the *assessment* and *showPage* nodes. Set "Scoring Type" to percentile, the mean as 0 and the standard deviation as 1.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_9.png!
 
@@ -97,7 +97,7 @@ On the *showPage* node click the blue cross and under "Dynamic input" add "theta
 Then connect the "sem" and "theta" nodes on the *assessment* node and the *showPage* nodes. Also, connect the "score" from the *scoring* node to the "percent" on the *showPage* node.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_13.png!
 
-The score on the output page will be to a high degree of accuracy (to multiple decimal places) so to round the score, click on the link between the score output and show page input and change the code to 1 decimal place: 
+The score on the output page will be to a high degree of accuracy ( multiple decimal places) so we want to round it in this case. To do so, click on the hamburger icon on the line that links the score output with the show page input and enter the following R code, to round the value to 1 decimal place: 
 
 bc. round(score,1)
 
@@ -118,5 +118,5 @@ Finally, connect the test up using the *in* and *out* ports as shown.
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CAT_polytomous_14.png!
 
-You have now completed a full polytomous adaptive test! You can then run your test to check it works. After running the test a few times, you can also check the data table to see how the data is saved.
+You have now created a polytomous computer-adaptive test! You can then run your test to check it works. After running the test a few times, you can also check the data table to see how the data is saved.
 
