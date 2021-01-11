@@ -1,0 +1,115 @@
+h1. **20-item Big 5 Personality Test Tutorial**
+
+This tutorial outlines the process of creativity a 20-item big 5 personality test (the Mini-IPIP). Whilst basic knowledge of psychometrics is assumed, the tutorial results in a linear personality test that is ready to use.
+
+h2. Aim
+
+In this guide we're going to: 
+* Create and upload an item bank using a Flat Table
+* Create a data table in which to store responses to our items
+* Create the test format for our big-5 personality test
+* Understand how to score a multi-factor personality test
+* Present a feedback page showing the score and feedback
+
+h2. Walkthrough
+
+h3. Create item bank
+
+Under the *Data Tables* tab, click on *starter content*. Find *assessmentFlatItems* and edit to open. Create a copy of it and give it a new name (e.g. 'MiniIPIPFlatItems').
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_1.png!
+
+
+Download this data table to a .csv and input your items into it. Make sure to save your item bank file with UTF-8 Encoding. "Flat Item table tutorial.":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table. 
+
+Once your item bank is ready, upload it to your data table, checking 'Header row'. The default downloaded item table contains four response options. However, as this test uses five response options for each item, the Flat Item table is of a slightly different format. Therefore, checking ‘Restructure’ fits our items in the data table. This will mean you have your own items in a Flat table. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_16.png!
+It is important to make sure that whilst the number of response options in the Flat Item table may change from the default, all other columns should be included in the adapted Flat Item table for the test to work.
+
+h3. Create responses table
+
+You can use the default assessmentResponses table to store responses to your test, if you want to. However, in this case we will create a new table. Under the Data Tables tab, make a copy of the *assessmentResponses* table. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_1.png!
+
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_2.png!
+
+Give your new responses table a name (e.g. MiniIPIPResponses) under "Name of the new object" and click "save"; this creates a new data table that we can later tell our assessment node to use for storing the test responses.
+
+h3. Test structure
+
+Go to the *Test* tab and create a new test. Click “Edit” to open the test flow chart test structure. 
+Right click to add an optional *set* node.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_3.png!
+
+On the *set* node click the left blue cross. Add a “Dynamic input” called “title”. This will allow you to copy the title across the other nodes. Then click on “title” on the *set* node. Select the “Default value as text” box and fill in the title in the “Default value” box. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_4.png!
+You can also set a logo in a similar manner.
+
+Right click to add a *showPage* node and under “Content” you can fill in the instructions for the test. If using the data for the Mini-IPIP make sure to include the following reference:
+
+bc. References 
+Donnellan, M.B., Oswald, F.L., Baird, B.M., & Lucas, R.E. (2006). The mini-IPIP scales: Tiny-yet-effective measures of the Big Five factors of personality. Psychological Assessment, 18, 192-203
+
+
+Using right click again, create an *assessment* node.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_5.png!
+In the items tab, set *Type* to *Flat table*. This tells the node to expect items in the flat table format.
+Set *Order* to *Random*, which tells the assessment node to show the items in a random order. You can also choose how many items are displayed on each page of the test by filling in *Items Per Page*.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_6.png!
+Click the Edit icon under *Flat Table* and choose the data table you created that contains your items (e.g. MiniIPIPFlatItems).
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_7.png!
+
+h3. Test Options
+
+There are many settings in that can be used to customise how the test works. In this case we will just leave the settings under the ‘CAT Options’ tab as default. Under the ‘Stopping Rules’ tab you can limit the number of items or time taken for the test. However, we will leave these as default for the purpose of this test; all items will be administered. 
+
+Under the *Responses* tab, select the following: 
+* "Require responses" ensures that an individual cannot skip a question. This is optional.
+* Under "Response Bank" set the first option, "Table", to the data table you created for storing responses (e.g. MiniIPIPResponses).
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_8.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_9.png!
+
+Under the *Templates* tab, you can add extra instructions under the instructions field (which can also be set from the 'instructions' column of your flat item table). Also, the "Show page info" enables the pages to be numbered which shows the test-taker how many pages they have to complete the test. 
+Save all settings to return to the flow chart test structure.
+
+For both the *showPage* and *assessment* nodes, add inputs by clicking the left blue cross and selecting “title” from the “Exposed inputs”. 
+Back in the flow chart test structure click on “title” on the aforementioned nodes. Select “Flow variable pointer”. This allows the title from the set page to be carried on through the other nodes. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_10.png!
+Again, this can be repeated for any other variables you set on the *set* node. 
+
+h3. Scoring and Feedback
+
+On the *assessment* node, click on the red cross on the right side to add a score output. Under “Exposed returns” select “traitScores” and save to return to test flow chart structure. 
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_12.png!
+
+Create a *showPage* node by right clicking and selecting the *showPage* option. This is where feedback or scores will be relayed to the participant.
+For this tutorial, the big Five personality traits, so “responseTraits” we can assign values of “O” for openness, “C” for conscientiousness, “E” for extraversion, “A” for agreeableness and “N” for neuroticism. So, to provide individual response trait scores, on the *showPage* node, add individual “Dynamic inputs” (by clicking the blue left cross on the node) called “O”, “C”, “E”, “A”, “N”.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_16.png!
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_14.png!
+Make sure that each input has an initial default score of zero. To do this, click on the input letter on the *showPage* node. Set the “Default value” as “0” and select the “Default value as text” box.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_18.png!
+
+Open the *showPage* node, fill in the *Title* of the test and under “Content” you can present the feedback using code like the following:
+
+bc. Your scores are: 
+Openness: {{O}}
+Conscientiousness: {{C}}
+Extraversion: {{E}}
+Agreeableness: {{A}}
+Neuroticism: {{N}}
+
+The *Button Label* text may be deleted as this is the final page of the test.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_13.png!
+
+Connect the “traitScores” on the *assessment* node to the five individual trait inputs on the *showPage* node. On the connections, click the three green lines to assign the correct trait scores to each trait. For example, for agreeableness (A), write
+
+bc. traitScores$agreeableness
+
+Repeat this labelling for the other traits.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_15.png!
+
+Add “title” as an “Exposed input” on the *showPage* node, as with previous nodes, and select “title”. Then select the “Flow variable pointer”. 
+Finally, connect together the nodes to complete the test.
+!https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/Mini_IPIP_17.png!
+
+You have now completed a full test! You can then run your test to check it works. After running the test a few times, you can also check the data table to see how the data is saved.
