@@ -39,13 +39,13 @@ You can use the default assessmentResponses table to store responses to your tes
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATassessment_2.png!
 
 Give your new responses table a name (e.g. ipsativeResponses) under "Name of the new object" and click "save"; this creates a new data table that we can later tell our assessment node to use for storing the test responses.
-If you wish to store already calculated trait scores as you go, you may choose to create a separate data table to store the trait scores separate from the individual item responses; this can be helpful for the scoring and feedback. To do this, find the “data” table and copy and save under a new name (e.g. “ipsativedata”).
+If you wish to store already calculated trait scores as you go, you may choose to create a separate data table to store the trait scores separately from the individual item responses; this can be helpful for the scoring and feedback. To do this, find the starter content “data” table , copy it and save under a new name (e.g. “ipsativedata”).
 
 
 h3. Test structure
 
 Go to the *Test* tab and create a new test. 
-Using right click again, create an *assessment* node.
+Right click to create an *assessment* node.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_5.png!
 In the items tab, set *Type* to *Flat table*. This tells the node to expect items in the flat table format.
 Set *Order* to *Random*, which tells the assessment node to show the items in a random order. 
@@ -56,14 +56,15 @@ Click the Edit icon under *Flat Table* and choose the data table you created tha
 
 h3. Test Options
 
-There are many settings in that can be used to customise how the test works. In this case we will just leave the settings under the ‘CAT Options’ tab as default. Under the ‘Stopping Rules’ tab you can limit the number of items or time taken for the test. However, we will leave these as default for the purpose of this test; all items will be administered. 
+There are many settings with which to customise how the test works. In this case we will just leave the settings under the ‘CAT Options’ tab as default. Under the ‘Stopping Rules’ tab you can limit the number of items or time taken for the test. However, we will leave these as default for the purpose of this test; all items will be administered. 
 
 Under the *Responses* tab, select the following: 
 * "Require responses" ensures that an individual cannot skip a question. This is optional.
 * Under "Response Bank" set the first option, "Table", to the data table you created for storing responses (e.g. ipsativeResponses).
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_8.1.png!
 
-Under the *Templates* tab, you can optionally tell the test to show a title, and other visual elements such as the instructions field (which can also be set from the 'instructions' column of your flat item table). Also, the "Show page info" enables the pages to be numbered which shows the test-taker how many pages they have to complete the test. 
+Under the *Templates* tab, you can optionally tell the test to show a title, and other visual elements such as the instructions field (which can also be set from the 'instructions' column of your flat item table). Also, the "Show page info" enables the pages to be numbered which shows the test-taker how many pages they have to complete the test. You can uncheck this if your test is an ipsative CAT.
+
 Save all settings to return to the flow chart test structure.
 
 
@@ -85,8 +86,8 @@ Connect the *assessment* node’s “traitScores” to the *saveData* node’s �
 
 h3. Scores or Feedback
 
-Create a *showPage* node by right clicking and selecting the *showPage* option. This is where feedback or scores will be relayed to the participant.
-For this set tutorial, items revolved round the big Five personality traits, so “responseTraits” were assigned values of “O” for openness, “C” for conscientiousness, “E” for extraversion, “A” for agreeableness and “N” for neuroticism. So, to provide individual response trait scores, on the *showPage* node, add individual “Dynamic inputs” (by clicking the blue left cross on the node) called “O”, “C”, “E”, “A”, “N”.
+Right-click to add a *showPage* node. This is where feedback or scores will be relayed to the participant.
+For this tutorial, our ipsative items were based on the Big Five personality traits, so “responseTraits” were assigned values of “O” for openness, “C” for conscientiousness, “E” for extraversion, “A” for agreeableness and “N” for neuroticism. So, to provide individual response trait scores, on the *showPage* node, add five “Dynamic inputs” to your showPage node (by clicking the blue left cross). Call them “O”, “C”, “E”, “A”, “N”.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_16.png!
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_17.png!
 Make sure that each input has an initial default score of zero. To do this, click on the input letter on the *showPage* node. Set the “Default value” as “0” and select the “Default value as text” box.
@@ -104,19 +105,19 @@ Neuroticism: {{N}}
 The *Button Label* text may be deleted as this is the final page of the test.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_15.png!
 
-Connect the “traitScores” on the *assessment* node to the five individual trait inputs on the *showPage* node. On the connections, click the three green lines to assign the correct trait scores to each trait. For example, for agreeableness (A), write
+The traitScores output on the assessment node contains an R list object with calculated total scores for all traits in the responseTrait column of your item table. We can use this object and filter it in order to obtain the separate trait scores. Connect the “traitScores” on the *assessment* node to the five individual trait inputs on the *showPage* node. On the connections, click the hamburger icon to assign the correct trait scores to each trait. For example, for agreeableness (A), write
 
 bc. traitScores$A
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_19.png!
 Repeat this labelling for the other traits.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_20.png!
-In this format, the *saveData* node is merely for saving the trait scores in a separate data table for analysis. However, further amendments may be made by adding a *scoring* node following the *saveData* node. The trait scores can then be linked to different feedback statements. Although this is not explored in this tutorial. 
+In this format, the *saveData* node is merely for saving the trait scores in a separate data table for analysis. However, further amendments may be made by adding a *scoring* node following the *saveData* node. The trait scores can then be linked to different feedback statements. There is a separate tutorial on "adding feedback to tests":https://github.com/campsych/concerto-platform/blob/master/wiki/Adding%20Feedback.pdf.
 
-Finally, connect together the different nodes to get a complete test. This test completed will appear as follows: 
+Finally, connect together the execution flow of all the nodes to get a complete test: 
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_21.png!
 
-You have now completed a full test! You can then run your test to check it works. After running the test a few times, you can also check the data table to see how the data is saved.
+You have now made an ipsative test! After running the test a few times, you can also check the data table to see how the data is saved.
 
-It must be noted that this tutorial test is useful for intra-individual assessment as it will tell you which of the traits/ factors you are stronger in compared to the other factors. However, it is less helpful in interindividual assessment (i.e. comparing one individual against another) without using more complex scoring methods.
+It must be noted that this tutorial test is useful for within-persons analysis as it will tell you which of the traits/ factors a given participant is stronger in compared to the other factors. However, it is less helpful in between-persons analysis (i.e. comparing one individual against another) without using more complex scoring methods.
