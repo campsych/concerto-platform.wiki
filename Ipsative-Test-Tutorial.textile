@@ -1,13 +1,11 @@
-h1. **Ipsative Test Tutorial**
-
-This tutorial goes through the process of how to make a simple ipsative test (sometimes known as a forced-choice test). Basic knowledge of psychometrics is assumed, alongside an awareness of how basic Concerto features may be adapted to suit your specific test. 
+This tutorial demonstrates the process of creating a simple ipsative test (sometimes known as a forced-choice test). Basic knowledge of psychometrics is assumed, alongside an awareness of how basic Concerto features may be adapted to suit your specific test. 
 
 h2. Aim
 
 In this guide we're going to: 
 * Create and upload an item bank using a Flat Table
 * Create a data table in which to store responses to our items
-* Create the test format for our ipsative test
+* Create our ipsative test using the flowchart nodes
 * Understand how to score a multi-trait/ multi-factor ipsative test
 * Present a feedback page showing the score and feedback
 
@@ -20,17 +18,18 @@ Under the *Data Tables* tab, click on *starter content*. Find *assessmentFlatIte
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_1.png!
 
 
-Download this data table to a .csv and input your items into it. Make sure to save your item bank file with UTF-8 Encoding. "Flat Item table tutorial.":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table. 
-For an ipsative test tutorial where the individuals are given a limited number of response options (default is 4 options) to select the response that most represents them. In this case, a score of one is assigned for each response option, but each response option represents a different factor/ trait. Therefore, the different columns would be filled out as followed: 
-* *responseLabelN*: Each label should be a unique response option.
-* *responseValueN*: Again, this numeric value should be unique as is a numerical representation of the response.
-* *responseScoreN*: A value of “1” could be assigned. This mean if an individual picks this option, a point will be recorded for the trait of the given response option. 
+Download this data table to a .csv and input your items. Make sure to save your item bank file with UTF-8 Encoding. "Flat Item table tutorial.":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table. 
+
+The kind of ipsative test we are going to make here is one where individuals are given a limited number of response options and have to select the response that most represents them. In this case, a score of one is assigned for each response option, but each response option represents a different factor/ trait. Therefore, the different columns would be filled out as followed: 
+* *responseLabelN*: Each label should be a unique response option. For example, responseLabel1 should contain the text to show on the button for the first response option
+* *responseValueN*: What value to save to the database for a given response option. For example, this might be a numeric representation of the response.
+* *responseScoreN*: Numeric score  value of the response option. For example, if a score of “1” is assigned then it means that if an individual picks this option, a score of 1 will be recorded for the trait to which that response option belongs
 * *responseTraitN*: Each response may measure a different trait or factor; ensure the correct trait is assigned to each response option.
 
 Once your item bank is ready, upload it to your data table, checking 'Header row'. This will mean you have your own items in a Flat table.
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/ipsative_3.png!
 
-Note: The default Flat table has four response options. If you want more or less (e.g. 3 or 5) you can delete or add to the four response columns mentioned previously. If you amend the Flat Table, when you upload it you will have to also select the ‘Restructure’ box. 
+Note: The default Flat table has four response options. If you want more or fewer (e.g. 3 or 5) you can delete or add to the four response columns mentioned previously. Remember that the structure of the csv you are uploading needs to match the structure of the data table. Therefore if you're adding columns, for example, remember to add them to the data table before you upload your file. Clicking 'Restructure' is not recommended because it will overwrite the format settings of your data columns (i.e. change them to text).
 
 h3. Create responses table
 
