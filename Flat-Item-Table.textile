@@ -21,7 +21,7 @@ h2. Example Flat Item Table
 * **id** : Each item should have a unique item id.
 * **fixedIndex** : This column can be used when you want to fix the order in which items are shown. It should contain indices. In the assessment node you can specify that fixed index should be used if that's the case, or you can leave it blank when using 'manual' or 'random' question order, or CAT
 * **trait** : Specify which trait each item belongs to. This is required if you want to calculate trait scores with the assessment node
-* **question**: content of the question. This can be any HTML. If you want to show an image as the question then you need to use its full path (e.g. "<img source="/bundles/concertopanel/files/images/myImage.png"/>")
+* **question**: content of the question. This can be any HTML. If you want to show an image as the question then you need to use its full path (e.g. '<img source="/bundles/concertopanel/files/images/myImage.png"/>')
 * **p1** : Discrimination parameter
 * **p2** : Difficulty parameter
 * **p3** : Guessing parameter
