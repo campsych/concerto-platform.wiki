@@ -1,6 +1,4 @@
-h1. **20-item Big 5 Personality Test Tutorial**
-
-This tutorial outlines the process of creativity a 20-item big 5 personality test (the Mini-IPIP). Whilst basic knowledge of psychometrics is assumed, the tutorial results in a linear personality test that is ready to use.
+This tutorial outlines the process of creating a 20-item big 5 personality test (the Mini-IPIP) in Concerto. Whilst basic knowledge of psychometrics is assumed, the tutorial results in a linear personality test that is ready to use.
 
 h2. Aim
 
