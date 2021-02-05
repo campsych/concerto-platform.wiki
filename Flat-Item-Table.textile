@@ -9,7 +9,7 @@ In this guide we're going to:
 * Learn how to create a Flat Item table and use it in an assessment node
 
 h2. Resources
-*"Download Example Item Bank in Flat Table Format":https://github.com/campsych/concerto-platform/raw/master/wiki/CATexample2FlatItems.zip as .csv
+"Download Example Item Bank in Flat Table Format":https://github.com/campsych/concerto-platform/raw/master/wiki/CATexample2FlatItems.zip as .csv
 
 h2. How does Flat Table method work?
 
