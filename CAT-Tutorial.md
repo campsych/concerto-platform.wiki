@@ -13,7 +13,7 @@ In this guide we're going to:
 * present a feedback page showing the score and feedback
 
 h2. Resources
-* <a href="https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATexample2FlatItems.csv">Example item bank</a> as .csv
+* <a href="https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/CATexample2FlatItems.csv" download="aaa.csv">Example item bank</a> as .csv
 * "Download this test":https://github.com/campsych/concerto-platform/raw/master/wiki/demoCAT.concerto.zip as .yml
 
 h2. Walkthrough
