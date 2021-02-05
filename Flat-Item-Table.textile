@@ -16,9 +16,7 @@ h2. How does Flat Table method work?
 
 The flat table is one method of passing items to an assessment node. It is useful when you don't want to write JSON, as it splits all of the properties of a question into separate columns. The starter content table called assessmentFlatItems can be used as a starting point, but you can also delete columns from it that you don't need, and you can add extra columns which will be automatically mapped by Concerto provided you follow the naming convention. For example, the starter content table has 4 response options, but if you want to add a fifth, then you would add columns called responseLabel5,responseValue5,responseScore5 and (optionally) responseTrait5. Then, in the assessment node, you only need to map the first column containing response options (i.e. responeLabel1) and the remainder will automatically be processed. In the guide below, we refer to responseLabelN where N just means the index of that response option:
 
-h2. Example Flat Item Table
-
-Example .csv "here":https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/assessmentFlatItems2-example.csv
+h2. Variables
 
 !https://raw.githubusercontent.com/campsych/concerto-platform/master/wiki/dichotomousCATFlatItemTable.png!
 
