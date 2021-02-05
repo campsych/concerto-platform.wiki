@@ -11,8 +11,8 @@ In this guide we're going to:
 * present a feedback page showing the results of the CAT
 
 h2. Resources
-* Example item bank as .csv
-* "Download this test":https://github.com/campsych/concerto-platform/raw/master/wiki/demoIpsative.concerto.zip as .yml
+* "Download Item Bank":https://github.com/campsych/concerto-platform/raw/master/wiki/polyCATFlatItems.zip as .csv
+* "Download polytomous CAT":https://github.com/campsych/concerto-platform/raw/master/wiki/demoIpsative.concerto.zip as .yml (v5.0.20)
 
 h2. Walkthrough
 
