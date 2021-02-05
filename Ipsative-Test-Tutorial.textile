@@ -10,7 +10,7 @@ In this guide we're going to:
 * Present a feedback page showing the score and feedback
 
 h2. Resources
-* "Download Item Bank":https://github.com/campsych/concerto-platform/blob/master/wiki/ipsativeFlatItems.zip as .csv
+* "Download Item Bank":https://github.com/campsych/concerto-platform/raw/master/wiki/ipsativeFlatItems.zip as .csv
 * "Download Ipsative Test":https://github.com/campsych/concerto-platform/raw/master/wiki/demoIpsative.concerto.zip as .yml (v5.0.20)
 
 h2. Walkthrough
