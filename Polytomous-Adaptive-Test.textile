@@ -14,7 +14,7 @@ In this guide we're going to:
 
 h2. Resources
 * Example item bank as .csv
-*"Download this test":https://github.com/campsych/concerto-platform/raw/master/wiki/demoIpsative.concerto.zip as .yml
+* "Download this test":https://github.com/campsych/concerto-platform/raw/master/wiki/demoIpsative.concerto.zip as .yml
 
 h2. Walkthrough
 
