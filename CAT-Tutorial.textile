@@ -12,6 +12,10 @@ In this guide we're going to:
 * set the scoring properties of the test
 * present a feedback page showing the score and feedback
 
+h2. Resources
+* <a href="https://github.com/campsych/concerto-platform/blob/master/wiki/CATExampleFlatItems.csv" download="CATExampleFlatItems.csv">Example item bank</a> as .csv
+* Download this test as .yml
+
 h2. Walkthrough
 
 h3. Create item bank
