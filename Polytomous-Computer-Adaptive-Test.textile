@@ -12,7 +12,7 @@ In this guide we're going to:
 
 h2. Resources
 * "Download Item Bank":https://github.com/campsych/concerto-platform/raw/master/wiki/polyCATFlatItems.zip as .csv
-* "Download polytomous CAT":https://github.com/campsych/concerto-platform/raw/master/wiki/demoIpsative.concerto.zip as .yml (v5.0.20)
+* "Download polytomous CAT":https://github.com/campsych/concerto-platform/raw/master/wiki/demoPolyCat.concerto.zip as .yml (v5.0.20)
 
 h2. Walkthrough
 
