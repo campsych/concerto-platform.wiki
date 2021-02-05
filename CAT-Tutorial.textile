@@ -14,7 +14,7 @@ In this guide we're going to:
 
 h2. Resources
 * <a href="https://github.com/campsych/concerto-platform/blob/master/wiki/CATExampleFlatItems.csv" download="CATExampleFlatItems.csv">Example item bank</a> as .csv
-* Download this test as .yml
+* "Download this test":https://github.com/campsych/concerto-platform/blob/master/wiki/demoCAT.concerto.zip as .yml
 
 h2. Walkthrough
 
