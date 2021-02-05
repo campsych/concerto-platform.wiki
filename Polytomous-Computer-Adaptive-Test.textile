@@ -1,6 +1,4 @@
-h1. **Computer Adaptive Test Tutorial: Polytomous adaptive test**
-
-This tutorial goes through the process of creating a polytomous adaptive test. This tutorial assumes basic knowledge of item response theory and computer adaptive testing and familiarity with the "Flat Item Table method":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table for more info.
+This tutorial goes through the process of creating a polytomous CAT. This tutorial assumes basic knowledge of item response theory and computer adaptive testing and familiarity with the "Flat Item Table method":https://github.com/campsych/concerto-platform/wiki/Flat-Item-Table for more info.
 
 h2. Aim
 
