@@ -12,6 +12,10 @@ In this guide we're going to:
 * set the scoring properties of the test
 * present a feedback page showing the results of the CAT
 
+h2. Resources
+* Example item bank as .csv
+*"Download this test":https://github.com/campsych/concerto-platform/raw/master/wiki/demoIpsative.concerto.zip as .yml
+
 h2. Walkthrough
 
 h3. Create item bank
