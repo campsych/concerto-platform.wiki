@@ -47,6 +47,7 @@ h2. Advanced How-To's
 * "Computer Adaptive Test":https://github.com/campsych/concerto-platform/wiki/CAT-Tutorial
 * "Polytomous CAT":https://github.com/campsych/concerto-platform/wiki/Polytomous-Computer-Adaptive-Test
 * "Ipsative Test":https://github.com/campsych/concerto-platform/wiki/Ipsative-Test-Tutorial
+* "20-Item Personality Test*:https://github.com/campsych/concerto-platform/wiki/Big-5-Personality-Test-(20-item)-Tutorial
 * "Make Your Test Available In Multiple Languages":https://github.com/campsych/concerto-platform/wiki/Translating-Tests
 
 h2. "API":Concerto-API
