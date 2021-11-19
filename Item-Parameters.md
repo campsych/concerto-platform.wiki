@@ -6,10 +6,11 @@ Here is an example of how to make current theta and current sem visible on your 
 
 1) Create a new test of type 'code'. Since your test will just be two lines of R code, there's no need to use the flowchart method:
 
+![](https://github.com/campsych/concerto-platform/blob/master/wiki/params1.png)
 
 2) On the 'test inputs' dialog, add two input parameters called 'theta' and 'sem':
 
-
+![](https://github.com/campsych/concerto-platform/blob/master/wiki/params2.png)
 
 3) In test logic, add the following R code:
 `params$theta = theta
@@ -17,16 +18,19 @@ params$sem = sem`
 
 Then, under the 'test outputs' dialog, add an output parameter called 'params' and Save.
 
-
+![](https://github.com/campsych/concerto-platform/blob/master/wiki/params3.png)
 
 4) Go to the assessment node that's running the test where you want to show these properties. Find the 'Item Template Params' setting in the 'Modules' tab and set it to use the 'itemParams' test you just created:
 
+![](https://github.com/campsych/concerto-platform/blob/master/wiki/params4.png)
 
 5) Now, you can call these item parameters through curly brackets from your test template (i.e. whichever template you are using to show your items).
 
+![](https://github.com/campsych/concerto-platform/blob/master/wiki/params5.png)
 
 6) The end result looks like this:
 
+![](https://github.com/campsych/concerto-platform/blob/master/wiki/params6.png)
 
 You can extend this example to show any of the following item parameters:
 
