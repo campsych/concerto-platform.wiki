@@ -14,8 +14,7 @@ Here is an example of how to make current theta and current sem visible on your 
 
 3) In test logic, add the following R code:
 
-`params$theta = theta`
-`params$sem = sem`
+`params$theta = theta  params$sem = sem`
 
 Then, under the 'test outputs' dialog, add an output parameter called 'params' and Save.
 
@@ -44,6 +43,6 @@ You can extend this example to show any of the following item parameters:
 * theta
 * traitScores
 
-Do so by adding each additional parameter as a test input to your itemParams test, and adding corresponding lines to your R code. For example you could add a test input parameter called traitScores and then add this line to your R code: `params$traitScores = traitScores`
+Do so by adding each additional parameter as a test input to your itemParams test, and adding corresponding lines to your R code. For example you could add a test input parameter called traitScores and then add this line to your R code: `params$traitScores = traitScores`. You can also use this method to expose any custom variables too, for example if you want to perform queries to your database and expose the obtained variable in your test template.
 
 
