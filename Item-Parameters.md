@@ -13,6 +13,7 @@ Here is an example of how to make current theta and current sem visible on your 
 ![](https://github.com/campsych/concerto-platform/blob/master/wiki/params2.png)
 
 3) In test logic, add the following R code:
+
 `params$theta = theta
 params$sem = sem`
 
