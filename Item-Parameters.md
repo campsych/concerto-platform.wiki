@@ -34,14 +34,14 @@ Then, under the 'test outputs' dialog, add an output parameter called 'params' a
 
 You can extend this example to show any of the following item parameters:
 
-items
-itemsAdministered
-params
-scores
-sem
-settings
-theta
-traitScores
+* items
+* itemsAdministered
+* params
+* scores
+* sem
+* settings
+* theta
+* traitScores
 
 Do so by adding each additional parameter as a test input to your itemParams test, and adding corresponding lines to your R code. For example you could add a test input parameter called traitScores and then add this line to your R code: `params$traitScores = traitScores`
 
