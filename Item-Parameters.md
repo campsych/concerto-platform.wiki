@@ -14,8 +14,8 @@ Here is an example of how to make current theta and current sem visible on your 
 
 3) In test logic, add the following R code:
 
-`params$theta = theta
-params$sem = sem`
+```params$theta = theta
+params$sem = sem```
 
 Then, under the 'test outputs' dialog, add an output parameter called 'params' and Save.
 
