@@ -24,3 +24,4 @@ Please note that in order to access Debug mode, you have to be logged into Conce
 
 Concerto also keeps a log of errors in the 'Messages' section of the 'Administration' tab:
 
+![](https://github.com/campsych/concerto-platform/blob/master/wiki/bugMessages.png)
