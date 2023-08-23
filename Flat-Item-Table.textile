@@ -34,7 +34,7 @@ h2. Variables
 * **skippable**: Allows you to specify whether a given item can be skipped. If left blank, the options specified in the test development process will apply to all items. 
 * **instructions** : Optional text field which can be shown in the top left of the default test page. This can be used for example to show a sentence of instructions that applies to the whole page, such as 'Please answer all of the questions below'.
 
-h2. Additional flat table fields
+h2. Optional variables
 
 You can also add additional columns to your flat table and use them to perform further functions in the assessment node. The new columns can have any name, you just need to map them within the assessment node. Functions, with example column names, include:
 * randomOptions - boolean value of whether to randomise the order in which response options are shown.
@@ -43,4 +43,3 @@ You can also add additional columns to your flat table and use them to perform f
 * gracelyScale - boolean value of whether to show a gracely scale as the item type
 * painMannequinGender - gender of the pain mannequin. possible values are: male OR female
 * painMannequinMultiMarks - boolean value of whether to allow multiple marks to be made on the pain mannequin item type
-
